@@ -22,7 +22,7 @@ TrainCraft aims to let someone plan and buy a journey without building a central
 |Keep Nostr optional. Reusing a public key can link visits. Avoid publishing travel details to relays or using a signing key as a tracking identifier.
 
 |Replayed sign-in
-|Use an external signer and established verification libraries. Bind a short-lived, single-use challenge to the host and request. Each instance verifies its own session. Never request the private key.
+|Require an external signer for optional Nostr sign-in on web, iOS and Android. Verify a fresh, single-use proof for this host and request. Never accept an nsec, raw private key or seed phrase. Keep guest access if signing fails.
 
 |Payment without a ticket
 |Require independent confirmation of fulfilment. Resolve conflicting events with the retailer before showing a retry or refund outcome.

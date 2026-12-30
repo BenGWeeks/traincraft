@@ -6,6 +6,8 @@ TrainCraft is a community effort to build an independent, open-source rail app f
 
 Follow the [project goals](README.md#our-goals). Keep each clone independently runnable without TrainCraft accounts or central infrastructure. Protect guest access. Keep names, journey histories and identity keys out of application logs and analytics. Where a fare needs passenger details, design for direct handoff to an authorised retailer. Keep Bitcoin over Lightning as the only planned launch checkout method. Assume no government contract or funding.
 
+**Identity and sharing.** Make guest access the default. Require an external signer for any Nostr authentication or posting on web, iOS and Android. Never ask for, import, scan, store, log or transmit a passenger’s nsec, raw private key or seed phrase. No key-entry fallback. Preserve the guest journey after cancellation. Present an editable preview and require explicit consent before sharing.
+
 ## Choose one feature
 
 When asked to contribute without a specific task, read [the backlog](docs/backlog.md) and list [ready, unassigned issues](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee). With GitHub CLI, run `gh issue list --label ready --search "no:assignee"` and `gh issue view NUMBER --comments`. Check for linked pull requests and skip claimed or blocked work.

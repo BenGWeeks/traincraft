@@ -15,6 +15,10 @@ The website and native app share TypeScript. The browser demo already has simula
 | Departure boards | [Sample API #34](https://github.com/BenGWeeks/traincraft/issues/34) · [Shared status #3](https://github.com/BenGWeeks/traincraft/issues/3) | [Native board #35](https://github.com/BenGWeeks/traincraft/issues/35) · [Destination filter #2](https://github.com/BenGWeeks/traincraft/issues/2) |
 | Journey and fares | [Web search #22](https://github.com/BenGWeeks/traincraft/issues/22) | [Native comparison #36](https://github.com/BenGWeeks/traincraft/issues/36) |
 | Simulated payment | [Lightning #33](https://github.com/BenGWeeks/traincraft/issues/33) | [Native checkout #37](https://github.com/BenGWeeks/traincraft/issues/37) |
+| Optional external signer | [Browser #38](https://github.com/BenGWeeks/traincraft/issues/38) | [iOS and Android #39](https://github.com/BenGWeeks/traincraft/issues/39) |
+| Share your ride | [Nostr, X and browser sharing #40](https://github.com/BenGWeeks/traincraft/issues/40) | [Native share sheet #40](https://github.com/BenGWeeks/traincraft/issues/40) |
+
+Allow passengers to plan and check out as guests. Offer a signer only when someone asks to connect a Nostr identity. Share a journey only after an explicit preview and confirmation. Keep precise locations, times and ticket data out of public drafts by default.
 
 ## Public GBR tender
 

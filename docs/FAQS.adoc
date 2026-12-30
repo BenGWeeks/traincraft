@@ -16,7 +16,7 @@ The project favours an alternative to government-issued currency. A wallet can p
 
 === Could I use the same Nostr identity on another instance?
 
-That is a proposal. A compatible signer could authorise separate requests to separate hosts using https://github.com/nostr-protocol/nips/blob/master/98.md[NIP-98]. Keep guest access available. Reusing an identity must never grant another host automatic access to a booking or ticket.
+We propose optional sign-in through an external signer using https://github.com/nostr-protocol/nips/blob/master/98.md[NIP-98]. Keep your private key in your signer. Each host checks a separate proof. A guest can skip this altogether. Reusing an identity never grants another host access to tickets.
 
 === Who handles support?
 
