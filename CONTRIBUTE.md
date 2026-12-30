@@ -6,7 +6,7 @@
 
 1. [Pick a ready, unassigned issue](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee) from the [backlog](docs/backlog.md). Check comments and linked pull requests for work in progress. Skip anything labelled `blocked`.
 2. Post `/claim` on its own. Wait for GitHub to assign you and apply `in progress`. An agent can do this through your GitHub account with your permission. Use one issue per branch.
-3. Test the acceptance criteria. Link your pull request with `Fixes #123` when it covers the whole issue.
+3. Test the acceptance criteria. Use `Fixes #123` for a complete fix or `Refs #123` for partial work. Replace 123 with your TrainCraft issue number.
 
 ### Claims last 48 hours
 
@@ -64,9 +64,22 @@ Describe your result in the PR template. Keep automated results separate and lis
 
 1. Fork the project, clone your fork and create a branch for one change. Agree the scope of large changes on the issue first.
 2. Use Node.js 24 and Bun 1.4.4. Run the commands below from the repository root.
-3. Add a focused test or explain how someone can verify the change. Screenshots help with visual changes. Include keyboard and small-screen checks where relevant.
-4. After [local validation](#validate-locally), open a pull request against `main`. Use a title like `feat(app): find stations by code`, `fix: handle late payments` or `docs: explain cycle reservations`. Write at least 40 characters covering the change and your checks. Link an issue with `Fixes #123` when appropriate.
-5. Invite feedback. A first-time contributor is as welcome to test a change as its author.
+3. Add a focused test or explain how someone can verify the change. Include keyboard and small-screen checks where relevant.
+4. After [local validation](#validate-locally), open a pull request against `main`. Use a title like `feat(app): find stations by code`, `fix: handle late payments` or `docs: explain cycle reservations`.
+
+Keep the headings in the [pull request template](.github/PULL_REQUEST_TEMPLATE.md). The **PR evidence** check runs when you open, edit or update the PR.
+
+| Section | What to include |
+| --- | --- |
+| Summary | Explain what changed and why in at least 40 characters. |
+| Related issue | Put `Fixes #123` or `Refs #123` on its own line. CI verifies the number belongs to an issue in this repository. |
+| Local validation by the contributor | Tick the box after trying the change yourself. Describe the environment, steps and result in at least 20 characters. Identify any gaps. |
+| Automated checks | List commands and results. Explain skipped checks. |
+| Screenshots | Paste a screenshot of the local web or native UI with synthetic data. GitHub image uploads and HTTPS image links in Markdown or HTML work. For non-visual changes, write `N/A —` and a reason of at least 10 characters. |
+
+CI checks UI file paths, including renames. A web or native component, stylesheet or image change needs a screenshot regardless of the PR title. Reviewers check that the image shows the change and the test steps make sense. Dependabot updates skip the contributor evidence fields.
+
+Merges into `main` require **PR evidence**, **Secret scan** and **Test web and bundle mobile**. Only a repository administrator can override a failed check through a pull request. Deployment follows the merge.
 
 ```sh
 bun install --frozen-lockfile --ignore-scripts
@@ -75,6 +88,7 @@ bun run dev:demo                # interactive web demo instead of the holding pa
 bun run build:demo && bun run e2e:demo
 bun run mobile                  # Expo, in another terminal
 bun run test                    # fast shared tests
+node --test .github/scripts/*.test.mjs  # issue claims and pull request checks
 bun run format                  # apply formatting
 bun run check                   # formatting, lint, types, coverage and web export
 bunx playwright install chromium

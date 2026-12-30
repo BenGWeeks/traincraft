@@ -47,7 +47,7 @@ jobs:
         with:
           bun-version: 1.4.4
       - run: bun install --frozen-lockfile --ignore-scripts
-      - run: node --test .github/scripts/claim.test.mjs
+      - run: node --test .github/scripts/*.test.mjs
       - name: Format, lint, types, unit coverage and web export
         run: bun run check
       - name: Bundle iOS and Android

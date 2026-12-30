@@ -9,7 +9,7 @@ bun run check
 bun run e2e
 bun run build:demo
 bun run e2e:demo
-node --test .github/scripts/claim.test.mjs
+node --test .github/scripts/*.test.mjs
 ----
 
 === What to check
@@ -26,7 +26,7 @@ node --test .github/scripts/claim.test.mjs
 
 === Contributor sign-off
 
-Before opening a pull request, the contributor tries the changed flow on a local build. An agent starts it, gives the contributor steps and waits for confirmation. Record the environment, result and any gaps separately from automated checks.
+Before opening a pull request, the contributor tries the change locally. The agent provides steps and waits for confirmation. Link the issue with `Fixes #123` or `Refs #123`. Record local results separately from automated checks. Attach a screenshot for UI changes or explain why none applies.
 
 === Release checks
 

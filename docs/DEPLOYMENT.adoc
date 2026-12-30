@@ -11,7 +11,7 @@ The two Azure Static Web Apps use separate hostnames and static exports. The bui
 
 === Build and release
 
-. GitHub Actions checks the repository, bundles the mobile clients and tests both browser experiences. Pull requests need no Azure credentials.
+. Changes to main go through a pull request. GitHub requires PR evidence, Secret scan and Test web and bundle mobile. Only a repository administrator can override a failure through the PR. These checks need no Azure credentials.
 . On main, CI saves the tested website and demo as separate artefacts. The website deployment uses the production environment. A release check compares Azure's response with the tested HTML.
 . The demo uses a separate release from an authorised workstation. Install the Azure CLI and Static Web Apps CLI, sign in and confirm the intended subscription and resource group. Set AZURE_SUBSCRIPTION and AZURE_RESOURCE_GROUP for the session.
 

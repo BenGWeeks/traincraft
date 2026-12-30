@@ -22,7 +22,9 @@ Start issue titles with exactly one prefix matching the type label, `[FEATURE]`,
 
 Run the affected experience locally. Give the contributor the local URL or simulator instructions, the steps to try and the expected result. Leave the build running for their review. Ask them to check the changed behaviour and wait for their explicit confirmation before opening a PR, including a draft. If the change has no UI, show the relevant local command, output or rendered document for review.
 
-Record exactly what the contributor confirmed and which checks you ran separately. Never mark the human check complete based on automated tests, a screenshot alone or your own review. Follow [local validation](CONTRIBUTE.md#validate-locally).
+Use the [PR template](.github/PULL_REQUEST_TEMPLATE.md). Link the real TrainCraft issue with `Fixes #123` or `Refs #123` for partial work. Record exactly what the contributor confirmed and which checks you ran separately. Never mark the human check complete based on automated tests, a screenshot alone or your own review. Attach a screenshot of the local web or native UI using synthetic data. For non-visual changes, explain why in the Screenshots section. Follow [local validation](CONTRIBUTE.md#validate-locally).
+
+Submit changes to `main` through a pull request. Resolve failed checks. Leave any decision to override a failure to a repository administrator.
 
 ## Project map
 
@@ -37,6 +39,7 @@ Record exactly what the contributor confirmed and which checks you ran separatel
 Use Node 24 and Bun 1.4.4. Install with `bun install --frozen-lockfile --ignore-scripts`. Keep one Bun lockfile. Use `bun run dev` for the web and `bun run mobile` for the app.
 
 - Run `bun run test` for the station and checkout examples.
+- Run `node --test .github/scripts/*.test.mjs` for issue claims and PR validation.
 - Run `bun run check` before submitting code. It checks formatting, lint, strict types, shared coverage and the static web build.
 - Run `bunx playwright install chromium` once. Run `bun run e2e` against the fresh export for desktop and mobile. Run `bun run build:demo && bun run e2e:demo` for the interactive example.
 - Run `bun run bundle` for app or shared changes. This exports JavaScript bundles. Say explicitly whether a device was tested.

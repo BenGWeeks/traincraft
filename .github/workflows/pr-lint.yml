@@ -1,24 +1,31 @@
 name: PR lint
 on:
   pull_request:
-    types: [opened, edited, synchronize, reopened]
-permissions: {}
+    branches: [main]
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+concurrency:
+  group: pr-lint-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 jobs:
-  title:
-    name: Title and description
+  evidence:
+    name: PR evidence
     runs-on: ubuntu-24.04
-    timeout-minutes: 2
+    timeout-minutes: 3
     steps:
-      - name: Check the title and description without checking out contributor code
+      - name: Load the validator from the base commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+      - name: Check the issue, local validation, test results and screenshots
         env:
-          TITLE: ${{ github.event.pull_request.title }}
-          BODY: ${{ github.event.pull_request.body }}
-        run: |
-          if ! grep -Eq '^(feat|fix|docs|chore|ci|test|build|perf|style|refactor|deps)(\([a-zA-Z0-9_./-]+\))?!?: .+' <<< "$TITLE"; then
-            echo '::error::Use a title such as "feat(app): show station codes".'
-            exit 1
-          fi
-          if (( ${#BODY} < 40 )); then
-            echo '::error::Describe what changed and how you checked it in at least 40 characters.'
-            exit 1
-          fi
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/pr-lint.mjs
