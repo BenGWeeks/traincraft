@@ -29,7 +29,7 @@ We’re bringing passengers, railway staff, accessibility advocates, designers a
 
 The website is a holding page. The [React Native starter](app/App.tsx) searches 2,610 station entries locally and opens National Rail’s live departures in a browser. The [checkout simulation](shared/checkout.ts) demonstrates why payment and ticket issuance need separate confirmations.
 
-The plan is to accept Bitcoin only at first, over the Lightning Network. We have no live checkout or authority to issue tickets. We need a retail agreement that supports this payment model, sterling settlement and a reliable refund process. Never send funds to test TrainCraft.
+We plan to launch with [Bitcoin over Lightning](docs/data.md#why-lightning-at-launch) as the only payment method. Passengers could pay peer to peer without a card processor. We have no live checkout or authority to issue tickets. We need a retail agreement that supports this payment model, sterling settlement and a reliable refund process. Never send funds to test TrainCraft.
 
 ## What we can build together
 
@@ -39,7 +39,7 @@ The plan is to accept Bitcoin only at first, over the Lightning Network. We have
 | Fares people understand | Bring two tickets for the same journey with different restrictions. Explain when each is valid using a public source. |
 | Accessible journeys | Test station selection with a screen reader. Sketch how a passenger can follow an assistance request through a change of train. |
 | Ticket sales | Help evaluate accredited retail partners, including whether they will support a Lightning-only checkout. |
-| Payments and aftercare | Test late settlement, duplicate notifications, a failed booking after payment and recovery without a second charge. |
+| Payments and aftercare | [Simulate a Lightning payment](https://github.com/BenGWeeks/traincraft/issues/33). Test late settlement, duplicate notifications, a failed booking after payment and recovery without a second charge. |
 
 **[Pick a ready issue](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aopen+is%3Aissue+label%3Aready+no%3Aassignee)** · [Feature backlog](docs/backlog.md) · [Trainline comparison](docs/trainline.md) · [Work with an agent](CONTRIBUTE.md#work-on-one-issue)
 

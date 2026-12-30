@@ -20,6 +20,12 @@ The [December notice](sources/120045-2026.md#phasing) describes a managed servic
 | Get help after purchase | [Changes, refunds and Delay Repay #13](https://github.com/BenGWeeks/traincraft/issues/13) |
 | Keep the service running | [Outage handling #19](https://github.com/BenGWeeks/traincraft/issues/19) |
 
+## Bitcoin over Lightning
+
+[Build the Lightning payment step #33](https://github.com/BenGWeeks/traincraft/issues/33) between [fare review #21](https://github.com/BenGWeeks/traincraft/issues/21) and [order status #11](https://github.com/BenGWeeks/traincraft/issues/11). Bitcoin over Lightning is TrainCraft’s only planned payment method at launch. A passenger can pay the retailer peer to peer without a card processor. [Why we chose this and what it costs](data.md#why-lightning-at-launch).
+
+Use offline examples only. Show the fare in pounds, the amount in satoshis and when the quote expires. A payment confirmation alone never means a ticket has been issued.
+
 ## Additional passenger needs
 
 The [Trainline review](trainline.md) suggests [split tickets #15](https://github.com/BenGWeeks/traincraft/issues/15), [season comparisons #16](https://github.com/BenGWeeks/traincraft/issues/16) and [Advance ticket alerts #17](https://github.com/BenGWeeks/traincraft/issues/17). Our [enquiry routing proposal #18](https://github.com/BenGWeeks/traincraft/issues/18) covers general help. The notice specifies post-sale support and leaves ownership of general enquiries, staffing and response times unclear.

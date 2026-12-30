@@ -44,3 +44,17 @@ For an independent retailer, consult the September 2026 Third Party Investor Lic
 - **[Security before a pilot](https://www.raildeliverygroup.com/our-services/retail-commercial/how-to-become-a-retailer/settlement-and-bonding.html)** includes a mandate and a bond, guarantee or equivalent security. RDG says security typically represents six to eight weeks of sales.
 
 Passenger payment and industry settlement are separate. The public terms do not establish that a Bitcoin-only checkout would be accepted. The [offline simulation](../shared/checkout.ts) has no real invoice, exchange rate or authority to issue tickets. Payment confirmation starts the fulfilment step. Late settlement or fulfilment failure leads to refund review.
+
+## Why Lightning at launch
+
+TrainCraft plans to accept Bitcoin only, over the [Lightning Network](https://lightning.network/). Passengers could pay the retailer peer to peer from their wallets. That lets us launch without a card processor, a card merchant account or a form that collects card details. This is our design choice, separate from the GBR tender.
+
+Online card processing can cost roughly **1–3% plus a fixed fee** per payment. These published examples illustrate the range. Actual rates vary by card and merchant agreement.
+
+| Published UK online rate | Percentage and fixed fee | Cost on a £50 fare |
+| --- | --- | --- |
+| [Stripe, standard UK card](https://stripe.com/gb/pricing) | 1.5% + 20p | 95p |
+| [Square, UK card](https://squareup.com/gb/en/pricing) | 1.4% + 25p | 95p |
+| [Square, non-UK card](https://squareup.com/gb/en/pricing) | 2.5% + 25p | £1.50 |
+
+Lightning avoids the card processing fee. We still need to account for routing fees, receiving liquidity, infrastructure, conversion to sterling and refunds before estimating savings. Rail settlement remains separate. The [checkout feature](https://github.com/BenGWeeks/traincraft/issues/33) uses simulated payments only.
