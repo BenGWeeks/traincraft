@@ -27,7 +27,7 @@
 - **Private.** Your searches stay on your device. We won’t build a central database of passenger profiles that could be exposed in a breach. Retailers still need a record of each sale to issue tickets and handle refunds.
 - **Decentralised.** Anyone can [run their own TrainCraft](docs/INSTALLATION.adoc) without relying on our servers or asking us for an account. Each host can choose its own data and retail partners.
 - **Independent.** We’re building TrainCraft without government contracts or taxpayer funding.
-- **Bitcoin only at launch.** We want an alternative to government-issued fiat money. Our plan is to let passengers pay peer to peer over [Lightning](docs/data.md#why-lightning-at-launch), even where rail partners require settlement in pounds.
+- **Sound money.** We’re building an alternative to government-funded software, paid for with an alternative to government-issued money.
 
 ## Bring one journey you know well
 
@@ -39,7 +39,7 @@ Can you take the next train if you miss a connection at York? Can you reserve a 
 
 The [interactive demo](https://demo.thetraincraft.com) lets you compare sample trains between Cambridge, Stevenage and London King’s Cross, then simulate a Lightning payment and ticket issuance. It needs no account, personal details or wallet. The [React Native starter](app/App.tsx) searches 2,610 station entries locally and opens National Rail’s live departures in a browser. The [checkout simulation](shared/checkout.ts) demonstrates why payment and ticket issuance need separate confirmations.
 
-We have no authority to issue tickets. A retail partner must agree to [Lightning payments](docs/data.md#why-lightning-at-launch), settlement and refunds before live sales. Never send funds to test TrainCraft.
+We plan to accept [Bitcoin over Lightning](docs/data.md#why-lightning-at-launch) as the only payment method at launch. We have no authority to issue tickets. A retail partner must agree to the payment method, sterling settlement and refunds before live sales. Never send funds to test TrainCraft.
 
 [Try the sample departure API](docs/data.md#sample-departure-boards) without an account. It covers 1–7 January 2027 with fictional station boards for every hour. [Browse the native app features](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+label%3Anative).
 
