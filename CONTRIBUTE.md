@@ -21,15 +21,17 @@
 
 ## Open an issue
 
-[Search first](https://github.com/BenGWeeks/traincraft/issues). Use one template per issue. GitHub applies the matching type label. Maintainers add `ready` when work can start or `blocked` with a reason.
+[Search first](https://github.com/BenGWeeks/traincraft/issues). Use **Feature** for a new capability, **Bug** for something that fails today and **Enhancement** to improve an existing capability.
 
-| Template and label | When to use it | Standard layout |
+Keep the title prefix that GitHub fills in. If you use a CLI or an agent, include the same prefix and type label. Maintainers add `ready` when work can start or `blocked` with a reason.
+
+| Template and label | Example title | Standard layout |
 | --- | --- | --- |
-| [Feature](https://github.com/BenGWeeks/traincraft/issues/new?template=feature.md) · `feature` | A new capability | Passenger need → Scope → Acceptance criteria |
-| [Bug](https://github.com/BenGWeeks/traincraft/issues/new?template=bug.md) · `bug` | Something fails today | Environment → Steps to reproduce → Expected result → Actual result |
-| [Enhancement](https://github.com/BenGWeeks/traincraft/issues/new?template=enhancement.md) · `enhancement` | Improve an existing capability | Current behaviour → Proposed improvement → Acceptance criteria |
+| [Feature](https://github.com/BenGWeeks/traincraft/issues/new?template=feature.md) · `feature` | `[FEATURE] Journey Planner (Web)` | Passenger need → Scope → Acceptance criteria |
+| [Bug](https://github.com/BenGWeeks/traincraft/issues/new?template=bug.md) · `bug` | `[BUG] Swapping stations clears the return date` | Environment → Steps to reproduce → Expected result → Actual result |
+| [Enhancement](https://github.com/BenGWeeks/traincraft/issues/new?template=enhancement.md) · `enhancement` | `[ENHANCEMENT] Filter mobile departures by destination` | Current behaviour → Proposed improvement → Acceptance criteria |
 
-Use a short title such as “Explain whether I can take the next train”. Give one concrete example and leave out private details.
+Follow [T-Minus-15](https://github.com/T-Minus-15/book/blob/main/appendices/feature-metadata.adoc) for feature titles. Name the screen or capability in a few words. Add a platform when it distinguishes two issues. For shared technical work, use `[FEATURE] Enabler: Sample Departure Board API`. Put the passenger need, benefit and a concrete example in the body. Leave out private details.
 
 ## Five ways to join in
 

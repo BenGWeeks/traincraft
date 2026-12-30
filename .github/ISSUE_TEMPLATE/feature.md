@@ -1,10 +1,13 @@
 ---
 name: Feature
 about: Add a capability or share a journey TrainCraft should support
+title: "[FEATURE] "
 labels: "feature"
 ---
 
-<!-- Use a specific title. Omit personal data, booking references, tickets and credentials. -->
+<!-- Keep [FEATURE] and name the screen or capability, e.g. [FEATURE] Journey Planner.
+For shared technical work, use [FEATURE] Enabler: Sample Departure Board API.
+Omit personal data, booking references, tickets and credentials. -->
 
 ## Passenger need
 

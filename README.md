@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://thetraincraft.com">Website</a> ·
   <a href="https://demo.thetraincraft.com">Try the demo</a> ·
+  <a href="https://demo.thetraincraft.com/traincraft-demo.apk">Android APK</a> ·
   <a href="CONTRIBUTE.md">Get involved</a> ·
   <a href="https://github.com/BenGWeeks/traincraft/issues/new/choose">Share a journey</a> ·
   <a href="docs/brief.md">Original tender</a> ·
@@ -20,6 +21,10 @@
 
 [![CI](https://github.com/BenGWeeks/traincraft/actions/workflows/ci.yml/badge.svg)](https://github.com/BenGWeeks/traincraft/actions/workflows/ci.yml)
 [![Code licence MIT](https://img.shields.io/badge/code-MIT-9DFF0A)](LICENSE)
+
+<p align="center">
+  <a href="https://demo.thetraincraft.com"><img src="docs/images/demo/journey-planner.png" width="100%" alt="Try the TrainCraft web demo. The journey planner shows two adults travelling from Cambridge to London King’s Cross on 1 January 2027."></a>
+</p>
 
 ## Our goals
 
@@ -39,7 +44,12 @@ Can you take the next train if you miss a connection at York? Can you reserve a 
 
 The [web demo](https://demo.thetraincraft.com) and [React Native app](app/App.tsx) let guests plan a single or return between six sample stations for 1–7 January 2027. Choose direct trains or compare connections, add children and a demo Railcard, check fare conditions and select a seat preference. Both stop at review. No account, wallet, reservation or payment is involved.
 
-**Try it** with two adults from Cambridge to London King’s Cross on 1 January. Pick the 09:32 connection and Flexible. The review should show £43.00 and a fictional equivalent of 43,000 sats. Select **Change trains** to compare alternatives.
+**[Try the sample journey](https://demo.thetraincraft.com)** with two adults from Cambridge to London King’s Cross on 1 January. Pick the 09:32 connection and Flexible. The review should show £43.00 and a fictional equivalent of 43,000 sats. Select **Change trains** to compare alternatives.
+
+<p align="center">
+  <a href="docs/images/demo/compare-fares.png"><img src="docs/images/demo/compare-fares.png" width="40%" alt="Mobile web demo in dark mode. The 09:32 train includes a 12-minute change at Stevenage. Advance costs £28 and Flexible costs £43 for two adults."></a>
+  <a href="docs/images/demo/trip-review.png"><img src="docs/images/demo/trip-review.png" width="39.2%" alt="Mobile web demo in light mode. The trip review shows the £43 Flexible total, an example Lightning conversion and a notice that payments are disabled."></a>
+</p>
 
 The native app also searches 2,610 station entries locally and opens National Rail’s live departures in a browser on request. The [checkout simulation](shared/checkout.ts) runs in developer tests only.
 

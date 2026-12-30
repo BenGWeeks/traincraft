@@ -1,10 +1,12 @@
 ---
 name: Enhancement
 about: Improve an existing capability
+title: "[ENHANCEMENT] "
 labels: "enhancement"
 ---
 
-<!-- Use a specific title. Omit personal data, booking references, tickets and credentials. -->
+<!-- Keep [ENHANCEMENT] and name the improvement, e.g. [ENHANCEMENT] Filter mobile departures by destination.
+Omit personal data, booking references, tickets and credentials. -->
 
 ## Current behaviour
 

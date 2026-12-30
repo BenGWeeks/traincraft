@@ -1,10 +1,12 @@
 ---
 name: Bug
 about: Report something that fails today
+title: "[BUG] "
 labels: "bug"
 ---
 
-<!-- Use a specific title. Omit personal data, booking references, tickets and credentials. -->
+<!-- Keep [BUG] and describe the failure, e.g. [BUG] Swapping stations clears the return date.
+Omit personal data, booking references, tickets and credentials. -->
 
 ## Environment
 

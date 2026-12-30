@@ -16,6 +16,8 @@ When asked to contribute without a specific task, read [the backlog](docs/backlo
 
 With permission, comment `/claim` from the contributor’s account and confirm the assignment. [Renew or release](CONTRIBUTE.md#claims-last-48-hours) within 48 hours. Follow the selected issue’s scope and acceptance criteria. Use a branch and synthetic fixtures. Report tests and gaps to the contributor. Get their permission before posting, claiming work or opening a pull request. Follow the [three issue templates](CONTRIBUTE.md#open-an-issue) for new work.
 
+Start issue titles with exactly one prefix matching the type label, `[FEATURE]`, `[BUG]` or `[ENHANCEMENT]`. Use the T-Minus-15 screen or capability name for features, such as `[FEATURE] Journey Planner (Web)`. Use `[FEATURE] Enabler: Sample Departure Board API` for a shared technical capability. Keep user stories and acceptance criteria out of titles. Pull requests use the [separate PR convention](CONTRIBUTE.md#send-a-change).
+
 ## Before opening a pull request
 
 Run the affected experience locally. Give the contributor the local URL or simulator instructions, the steps to try and the expected result. Leave the build running for their review. Ask them to check the changed behaviour and wait for their explicit confirmation before opening a PR, including a draft. If the change has no UI, show the relevant local command, output or rendered document for review.
