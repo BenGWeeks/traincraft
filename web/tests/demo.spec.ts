@@ -1,7 +1,5 @@
 import { test, expect } from "@playwright/test";
-test("compare sample fares and complete a simulated trip", async ({
-  page,
-}, info) => {
+test("compare sample fares and stop before payment", async ({ page }, info) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Plan a journey",
@@ -19,12 +17,57 @@ test("compare sample fares and complete a simulated trip", async ({
   await page.screenshot({ path: info.outputPath("fares.png"), fullPage: true });
   await page.getByText("Review trip · £43.00").click();
   await expect(page.getByText(/43,000 sats/)).toBeVisible();
-  await page.getByText("Simulate payment", { exact: true }).click();
-  await expect(page.getByText(/still pending/)).toBeVisible();
-  await page.getByText("Simulate ticket issuance").click();
-  await expect(page.getByText(/Not valid for travel/)).toBeVisible();
+  await expect(page.getByRole("status")).toContainText("Payments are disabled");
+  await expect(
+    page.getByRole("button", { name: /pay|issue|book/i }),
+  ).toHaveCount(0);
   await page.getByText("Start again").click();
-  await expect(page.getByLabel("Passengers")).toHaveValue("2");
+  await expect(page.getByLabel("Passengers")).toHaveValue("1");
+});
+test("compare a return and keep private selections in memory", async ({
+  page,
+}, info) => {
+  await page.goto("/");
+  const requests: string[] = [];
+  page.on("request", (r) => {
+    if (
+      ["xhr", "fetch", "document"].includes(r.resourceType()) ||
+      r.method() !== "GET"
+    )
+      requests.push(r.url());
+  });
+  await page.getByRole("button", { name: "Return" }).click();
+  await page.getByLabel("Outward date").selectOption("2027-01-04");
+  await expect(page.locator("form").getByRole("alert")).toContainText(
+    "return date",
+  );
+  await page.getByLabel("Return date").selectOption("2027-01-04");
+  await page.getByLabel("Return after").selectOption("9");
+  await expect(page.locator("form").getByRole("alert")).toContainText(
+    "after arrival",
+  );
+  await page.getByLabel("Return after").selectOption("10");
+  await page.getByLabel("Passengers").selectOption("2");
+  await page.getByLabel("Children").selectOption("1");
+  await page.getByLabel(/Railcard/).check();
+  await page.getByText("Find trains").click();
+  await page.getByText("09:32 – 10:47").click();
+  await expect(
+    page.getByRole("group", { name: /Return/ }).getByRole("radio"),
+  ).toHaveCount(1);
+  await page.getByLabel("Seat preference").selectOption("1");
+  await page.getByText("Review trip · £63.91").click();
+  await expect(page.getByText(/Window/)).toBeVisible();
+  await expect(page.getByText(/63,910 sats/)).toBeVisible();
+  await page.screenshot({
+    path: info.outputPath("review.png"),
+    fullPage: true,
+  });
+  await page.getByText("Change trains").click();
+  await expect(page.getByLabel("Seat preference")).toHaveValue("1");
+  await page.getByText("Edit search").click();
+  await expect(page.getByLabel("Children")).toHaveValue("1");
+  expect(requests).toEqual([]);
 });
 test("reverse, validate stations and recover from failures", async ({
   page,
@@ -44,15 +87,7 @@ test("reverse, validate stations and recover from failures", async ({
   await page.screenshot({ path: info.outputPath("night.png"), fullPage: true });
   await page.getByText("Find trains").click();
   await page.getByText(/Review trip/).click();
-  await page.getByText("Simulate an expired quote").click();
-  await page.getByRole("button", { name: "Choose a new quote" }).click();
-  await page.getByText(/Review trip/).click();
-  await page.getByText("Simulate payment", { exact: true }).click();
-  await page.getByText("Simulate failed issuance").click();
-  await expect(page.getByText(/Do not pay again/)).toBeVisible();
-  await expect(page.getByText("Simulate payment", { exact: true })).toHaveCount(
-    0,
-  );
+  await expect(page.getByRole("status")).toContainText("no ticket");
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,

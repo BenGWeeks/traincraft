@@ -8,7 +8,7 @@ Choose one issue. Check its current labels, comments and dependencies on GitHub.
 
 ## Web and native work
 
-The website and native app share TypeScript. The browser demo already has simulated checkout. The Expo starter currently searches stations and opens National Rail boards.
+The website and native app share sample journey planning, fares and departure boards. Both stop at review. Payment simulations are developer tests only. The app also opens National Rail boards.
 
 | Experience | Browser and shared work | iOS and Android |
 | --- | --- | --- |

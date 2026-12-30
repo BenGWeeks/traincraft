@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { dateLabel } from "../../shared/journeys";
 import { TrainFront } from "lucide-react";
 import {
   boardPath,
@@ -12,11 +13,13 @@ import {
 export function SampleDepartures({
   from,
   hour,
+  date: initialDate,
 }: {
   from: Station;
   hour: number;
+  date: string;
 }) {
-  const [date, setDate] = useState("2027-01-01");
+  const [date, setDate] = useState(initialDate);
   const board = sampleBoard(from, date, hour);
   const { services } = readBoard(board, Date.parse(board.generatedAt));
   return (
@@ -42,20 +45,13 @@ export function SampleDepartures({
         >
           {sampleDates.map((d) => (
             <option key={d} value={d}>
-              {new Date(d).toLocaleDateString("en-GB", {
-                weekday: "short",
-                day: "numeric",
-                month: "short",
-                year: "numeric",
-                timeZone: "Europe/London",
-              })}
+              {dateLabel(d)}
             </option>
           ))}
         </select>
       </div>
       <p className="mt-2 text-sm text-slate-300">
-        All destinations from your selected station. Fictional data for testing
-        only.
+        Separate sample services from your selected station. For testing only.
       </p>
       <table className="mt-4 w-full text-left text-sm tabular-nums">
         <thead className="text-xs text-slate-300">

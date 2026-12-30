@@ -10,7 +10,7 @@ const title = demo
   ? "TrainCraft — Journey demo"
   : "TrainCraft — No tender required.";
 const description = demo
-  ? "Explore fictional journeys, fares and a simulated Lightning payment. No tickets or real payments."
+  ? "Explore fictional journeys, compare fares and review your trip. No tickets or real payments."
   : "Join passengers, railway staff and developers building an independent, open-source rail app for Great Britain.";
 const image = {
   url: new URL("/social-preview.png", site).href,

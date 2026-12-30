@@ -8,7 +8,12 @@ import { buttonVariants } from "../components/ui/button";
 const repository = "https://github.com/BenGWeeks/traincraft";
 
 export default function Home() {
-  if (process.env.TRAINCRAFT_DEMO === "1") return <JourneyDemo />;
+  if (process.env.TRAINCRAFT_DEMO === "1")
+    return (
+      <JourneyDemo
+        androidDownload={process.env.TRAINCRAFT_ANDROID_DEMO === "1"}
+      />
+    );
   return (
     <main>
       <div className="hero relative isolate flex min-h-svh flex-col overflow-hidden">
@@ -92,7 +97,7 @@ export default function Home() {
               <a href="https://demo.thetraincraft.com">
                 Try the interactive demo
               </a>{" "}
-              with sample fares and simulated payments.{" "}
+              with sample fares and a final trip review.{" "}
               <a href={repository + "/issues/new?template=feature.md"}>
                 Share a journey
               </a>{" "}

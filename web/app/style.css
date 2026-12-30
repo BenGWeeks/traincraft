@@ -261,3 +261,9 @@ h1 {
     max-width: 55%;
   }
 }
+.journey form label.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}

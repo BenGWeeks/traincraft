@@ -4,6 +4,9 @@ export const stations = {
   CBG: "Cambridge",
   KGX: "London King’s Cross",
   SVG: "Stevenage",
+  PBO: "Peterborough",
+  YRK: "York",
+  LDS: "Leeds",
 };
 export type Station = keyof typeof stations;
 export const sampleDates = Array.from(
@@ -57,6 +60,24 @@ const routes: Record<Station, Route[]> = {
     ["EDB", "Edinburgh Waverley", "GR", "4"],
     ["LDS", "Leeds", "GR", "1"],
     ["PBO", "Peterborough", "GN", "10"],
+  ],
+  PBO: [
+    ["KGX", stations.KGX, "GR", "1"],
+    ["YRK", stations.YRK, "GR", "4"],
+    ["LDS", stations.LDS, "GR", "5"],
+    ["CBG", stations.CBG, "LE", "7"],
+  ],
+  YRK: [
+    ["KGX", stations.KGX, "GR", "3"],
+    ["LDS", stations.LDS, "GR", "5"],
+    ["EDB", "Edinburgh Waverley", "GR", "9"],
+    ["PBO", stations.PBO, "GR", "3"],
+  ],
+  LDS: [
+    ["KGX", stations.KGX, "GR", "8"],
+    ["YRK", stations.YRK, "GR", "9"],
+    ["EDB", "Edinburgh Waverley", "GR", "7"],
+    ["PBO", stations.PBO, "GR", "8"],
   ],
   SVG: [
     ["KGX", stations.KGX, "GN", "1"],

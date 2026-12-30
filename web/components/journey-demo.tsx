@@ -1,90 +1,83 @@
 "use client";
-
 import Image from "next/image";
 import { useRef, useState } from "react";
 import {
   ArrowLeftRight,
   ArrowRight,
   ArrowLeft,
-  Check,
   Ticket,
   Zap,
+  TrainFront,
 } from "lucide-react";
-import { simulateCheckout, type DemoState } from "../../shared/checkout";
 import { ThemeToggle } from "./theme-toggle";
-
-import { stations, type Station } from "../../shared/sample-board";
+import { stations, sampleDates, type Station } from "../../shared/sample-board";
+import {
+  codes,
+  hours,
+  seats,
+  defaultSearch,
+  initialChoice,
+  plan,
+  cash,
+  times,
+  dateLabel,
+  passengers,
+  cost,
+  detail,
+  fares,
+  type Search,
+  type Train,
+} from "../../shared/journeys";
 import { SampleDepartures } from "./sample-departures";
-const codes = Object.keys(stations) as Station[];
-const order: Station[] = ["CBG", "SVG", "KGX"];
-const fares = [
-  {
-    name: "Advance",
-    note: "Only the selected train. You can’t take a later service.",
-    extra: 0,
-  },
-  {
-    name: "Flexible",
-    note: "Take any of the sample trains on this route on the same day.",
-    extra: 750,
-  },
-] as const;
-const cash = (pence: number) => "£" + (pence / 100).toFixed(2);
-function times(minutes: number) {
-  return [Math.floor(minutes / 60) % 24, minutes % 60]
-    .map((n) => String(n).padStart(2, "0"))
-    .join(":");
-}
-function journeys(from: Station, to: Station, hour: number) {
-  const full = Math.abs(order.indexOf(from) - order.indexOf(to)) === 2;
-  return [8, 32, 54].map((offset, i) => {
-    const leave = hour * 60 + offset;
-    const change = full && i === 1;
-    const duration = full ? [52, 75, 58][i]! : 32 + i * 3;
-    return {
-      depart: times(leave),
-      arrive: times(leave + duration),
-      duration,
-      change,
-      price: (full ? 1400 : 700) + [350, 0, 150][i]!,
-      stop: times(leave + 30),
-      resume: times(leave + 42),
-    };
-  });
-}
 const primary =
   "inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3.5 font-bold text-slate-950 hover:bg-brand-hover";
 const muted = "text-slate-600 dark:text-slate-300";
 const card =
   "rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-900";
-type Step = "search" | "fares" | "checkout" | "result";
 
-export function JourneyDemo() {
-  const [from, setFrom] = useState<Station>("CBG");
-  const [to, setTo] = useState<Station>("KGX");
-  const [hour, setHour] = useState(9);
-  const [party, setParty] = useState(1);
+const titles = {
+  search: "Plan a journey",
+  fares: "Choose your trains",
+  checkout: "Review your trip",
+};
+type Step = keyof typeof titles;
+
+function field<T extends string | number>(
+  label: string,
+  value: T,
+  options: readonly T[],
+  change: (value: T) => void,
+  format: (value: T) => string = String,
+) {
+  return (
+    <label>
+      {label}
+      <select
+        value={value}
+        onChange={(e) => change(options[e.target.selectedIndex]!)}
+      >
+        {options.map((item) => (
+          <option key={item} value={item}>
+            {format(item)}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+}
+const stationName = (c: Station) => stations[c] + " (" + c + ")";
+const timeName = (h: number) => times(h * 60);
+
+export function JourneyDemo({ androidDownload }: { androidDownload: boolean }) {
+  const [q, setQuery] = useState(defaultSearch);
+  const [c, setChoice] = useState(initialChoice);
   const [step, setStep] = useState<Step>("search");
-  const [train, setTrain] = useState(0);
-  const [fare, setFare] = useState<0 | 1>(0);
-  const [status, setStatus] = useState<DemoState>("awaiting-payment");
   const heading = useRef<HTMLHeadingElement>(null);
-  const options = journeys(from, to, hour);
-  const selected = options[train]!;
-  const total = (selected.price + fares[fare].extra) * party;
-  const titles = {
-    search: "Plan a journey",
-    fares: "Choose a train",
-    checkout: "Review your trip",
-    result:
-      status === "issued"
-        ? "Demo complete"
-        : status === "paid"
-          ? "Payment simulated"
-          : status === "expired"
-            ? "Quote expired"
-            : "Refund review",
-  };
+  function update(change: Partial<Search>) {
+    setQuery({ ...q, ...change });
+    setChoice(initialChoice);
+  }
+  const { outward, returns, error, legs, total, totalFor, sats } = plan(q, c);
   function go(next: Step) {
     setStep(next);
     requestAnimationFrame(() => {
@@ -92,34 +85,44 @@ export function JourneyDemo() {
       window.scrollTo(0, 0);
     });
   }
-  function finish(
-    event:
-      | "payment-confirmed"
-      | "invoice-expired"
-      | "ticket-issued"
-      | "issue-failed",
-  ) {
-    setStatus((s) => simulateCheckout(s, event));
-    go("result");
-  }
-  function station(
-    label: string,
-    value: Station,
-    set: (code: Station) => void,
-  ) {
+
+  function trainList(title: string, options: Train[], key: "out" | "back") {
+    const first = options[0];
+    if (!first) return null;
     return (
-      <label>
-        {label}
-        <select value={value} onChange={(e) => set(e.target.value as Station)}>
-          {codes.map((c) => (
-            <option key={c} value={c}>
-              {stations[c]} ({c})
-            </option>
-          ))}
-        </select>
-      </label>
+      <fieldset className="mt-5 space-y-2">
+        <legend className="mb-2 font-bold">
+          {title} · {first.from} → {first.to} · {dateLabel(first.date)}
+        </legend>
+        {options.map((trip, i) => (
+          <label key={trip.depart} className="choice">
+            <input
+              type="radio"
+              name={key}
+              checked={c[key] === i}
+              onChange={() =>
+                setChoice(
+                  key === "out" ? { ...c, out: i, back: 0 } : { ...c, back: i },
+                )
+              }
+            />
+            <span>
+              <strong className="text-lg tracking-tight tabular-nums sm:text-xl">
+                {trip.depart} – {trip.arrive}
+              </strong>
+              <span className={"block text-sm " + muted}>{detail(trip)}</span>
+            </span>
+            <strong className="ml-auto">{cash(cost(trip, q, c.fare))}</strong>
+          </label>
+        ))}
+      </fieldset>
     );
   }
+  const warning = error && (
+    <p role="alert" className="mt-3 font-medium text-red-700 dark:text-red-300">
+      {error}
+    </p>
+  );
   return (
     <main className="journey min-h-svh bg-slate-50 pb-10 dark:bg-gray-950">
       <div className="hero relative isolate overflow-hidden">
@@ -144,7 +147,8 @@ export function JourneyDemo() {
         </header>
         <div className="mx-auto max-w-5xl px-5 pt-8 pb-32 sm:pb-24">
           <p className="mb-2 text-xs font-bold uppercase tracking-widest">
-            Demo · Single journey
+            Demo · {q.returning ? "Return" : "Single"} ·{" "}
+            {step === "search" ? "1–7 January 2027" : dateLabel(q.date)}
           </p>
           <h1
             ref={heading}
@@ -161,273 +165,287 @@ export function JourneyDemo() {
             <Ticket size={19} className="shrink-0" />
             Sample times and fares. No real payments or tickets.
           </p>
+
           {step === "search" ? (
             <form
               onSubmit={(e) => {
                 e.preventDefault();
-                if (from !== to) {
-                  setTrain(0);
-                  setFare(0);
-                  go("fares");
-                }
+                if (!error) go("fares");
               }}
             >
+              <div className="mb-4 flex w-fit gap-1 rounded-full bg-slate-100 p-1 dark:bg-slate-800">
+                {["Single", "Return"].map((name, i) => (
+                  <button
+                    type="button"
+                    key={name}
+                    aria-pressed={q.returning === Boolean(i)}
+                    className="rounded-full px-6 py-2 text-sm font-bold aria-pressed:bg-slate-950 aria-pressed:text-white dark:aria-pressed:bg-brand dark:aria-pressed:text-slate-950"
+                    onClick={() => update({ returning: Boolean(i) })}
+                  >
+                    {name}
+                  </button>
+                ))}
+              </div>
               <div className="relative grid gap-4 sm:grid-cols-[1fr_auto_1fr] sm:items-end">
-                {station("From", from, setFrom)}
+                {field(
+                  "From",
+                  q.from,
+                  codes,
+                  (from) => update({ from }),
+                  stationName,
+                )}
                 <button
                   type="button"
                   aria-label="Swap stations"
-                  onClick={() => {
-                    setFrom(to);
-                    setTo(from);
-                  }}
-                  className="absolute right-0 top-[78px] flex size-10 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-900 sm:static sm:mb-1"
+                  onClick={() => update({ from: q.to, to: q.from })}
+                  className="absolute right-4 top-[66px] flex size-10 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-900 sm:static sm:mb-1"
                 >
                   <ArrowLeftRight size={18} />
                 </button>
-                {station("To", to, setTo)}
+                {field("To", q.to, codes, (to) => update({ to }), stationName)}
               </div>
-              {from === to && (
-                <p role="alert" className="mt-2 text-red-700 dark:text-red-300">
-                  Choose two different stations.
-                </p>
-              )}
-              <div className="mt-5 grid gap-4 sm:grid-cols-[1fr_1fr_1.1fr] sm:items-end">
-                <label>
-                  Depart after
-                  <select
-                    value={hour}
-                    onChange={(e) => setHour(Number(e.target.value))}
-                  >
-                    {Array.from({ length: 15 }, (_, i) => i + 6).map((h) => (
-                      <option key={h} value={h}>
-                        {times(h * 60)}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label>
-                  Passengers
-                  <select
-                    value={party}
-                    onChange={(e) => setParty(Number(e.target.value))}
-                  >
-                    {[1, 2, 3, 4].map((n) => (
-                      <option key={n} value={n}>
-                        {n} adult{n > 1 ? "s" : ""}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <button className={primary} disabled={from === to}>
-                  Find trains <ArrowRight size={18} />
-                </button>
+              <div className="mt-4 grid grid-cols-[1.55fr_1fr] gap-3 sm:grid-cols-4">
+                {field(
+                  "Outward date",
+                  q.date,
+                  sampleDates,
+                  (date) => update({ date }),
+                  dateLabel,
+                )}
+                {field(
+                  "Depart after",
+                  q.hour,
+                  hours,
+                  (hour) => update({ hour }),
+                  timeName,
+                )}
+                {q.returning && (
+                  <>
+                    {field(
+                      "Return date",
+                      q.backDate,
+                      sampleDates,
+                      (backDate) => update({ backDate }),
+                      dateLabel,
+                    )}
+                    {field(
+                      "Return after",
+                      q.backHour,
+                      hours,
+                      (backHour) => update({ backHour }),
+                      timeName,
+                    )}
+                  </>
+                )}
+                {field(
+                  "Passengers",
+                  q.party,
+                  [1, 2, 3, 4],
+                  (party) => update({ party }),
+                  (n) => n + " adult" + (n === 1 ? "" : "s"),
+                )}
+                {field("Children", q.children, [0, 1, 2, 3, 4], (children) =>
+                  update({ children }),
+                )}
+                {q.returning && (
+                  <div className="col-span-2 self-center text-sm">
+                    Each child pays half the sample adult fare. Return journeys
+                    combine two singles.
+                  </div>
+                )}
               </div>
-              <p className={muted + " mt-5 text-sm"}>
-                Try Cambridge, Stevenage or London King’s Cross in either
-                direction.
-              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <label className="check">
+                  <input
+                    type="checkbox"
+                    checked={q.direct}
+                    onChange={(e) => update({ direct: e.target.checked })}
+                  />
+                  Direct trains only
+                </label>
+                <label className="check">
+                  <input
+                    type="checkbox"
+                    checked={q.railcard}
+                    onChange={(e) => update({ railcard: e.target.checked })}
+                  />
+                  Demo Railcard · ⅓ off one adult
+                </label>
+                <div className="w-full sm:ml-auto sm:w-60">
+                  <button className={primary} disabled={!!error}>
+                    Find trains <ArrowRight size={18} />
+                  </button>
+                </div>
+              </div>
+              {warning}
             </form>
           ) : (
             <>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <h2 className="text-lg font-bold tracking-tight sm:text-2xl">
-                    {stations[from]} → {stations[to]}
+                    {stations[q.from]} {q.returning ? "↔" : "→"}{" "}
+                    {stations[q.to]}
                   </h2>
                   <p className={muted + " mt-1 text-sm"}>
-                    {party} adult{party > 1 ? "s" : ""} ·{" "}
-                    {step === "fares"
-                      ? "After " + times(hour * 60)
-                      : selected.depart +
-                        " – " +
-                        selected.arrive +
-                        " · " +
-                        fares[fare].name}
+                    {passengers(q)} · Standard class
                   </p>
                 </div>
-                {step !== "result" && (
-                  <button
-                    className="flex items-center gap-1 text-sm font-semibold underline"
-                    onClick={() => go(step === "fares" ? "search" : "fares")}
-                  >
-                    <ArrowLeft size={15} />
-                    {step === "fares" ? "Edit search" : "Change train"}
-                  </button>
-                )}
+                <button
+                  className="flex items-center gap-1 text-sm font-semibold underline"
+                  onClick={() => go(step === "fares" ? "search" : "fares")}
+                >
+                  <ArrowLeft size={15} />
+                  {step === "fares" ? "Edit search" : "Change trains"}
+                </button>
               </div>
               {step === "fares" ? (
                 <>
-                  <fieldset className="mt-5 space-y-2">
-                    <legend className="sr-only">Train times</legend>
-                    {options.map((trip, i) => (
-                      <label key={trip.depart} className="choice">
-                        <input
-                          type="radio"
-                          name="train"
-                          checked={i === train}
-                          onChange={() => setTrain(i)}
-                        />
-                        <span>
-                          <strong className="text-xl tracking-tight tabular-nums">
-                            {trip.depart} – {trip.arrive}
-                          </strong>
-                          <span className={"block text-sm " + muted}>
-                            {trip.duration} min ·{" "}
-                            {trip.change ? "1 change" : "Direct"}
-                          </span>
-                          {trip.change && train === i && (
-                            <span className="block text-sm">
-                              Stevenage {trip.stop} – {trip.resume} · 12 min
-                              transfer
+                  {trainList("Outward", outward, "out")}
+                  {trainList("Return", returns, "back")}
+                  {warning}
+                  {error ? (
+                    <button
+                      className={primary + " mt-4"}
+                      onClick={() => go("search")}
+                    >
+                      Edit return time
+                    </button>
+                  ) : (
+                    <>
+                      <fieldset className="mt-6 grid gap-3 sm:grid-cols-2">
+                        <legend className="mb-2 font-bold">
+                          Ticket flexibility · whole trip
+                        </legend>
+                        {fares.map((f, i) => (
+                          <label key={f.name} className="choice">
+                            <input
+                              type="radio"
+                              name="fare"
+                              checked={c.fare === i}
+                              onChange={() => setChoice({ ...c, fare: i })}
+                            />
+                            <span>
+                              <strong>
+                                {f.name} · {cash(totalFor(i))}
+                              </strong>
+                              <span className={"block text-sm " + muted}>
+                                {f.note}
+                              </span>
                             </span>
-                          )}
+                          </label>
+                        ))}
+                      </fieldset>
+                      <div className="mt-6 flex flex-wrap items-center gap-3">
+                        <label className="text-sm font-semibold">
+                          Seat preference{" "}
+                          <select
+                            className="ml-1 rounded-lg border border-slate-400 bg-white px-2 py-3 dark:bg-slate-800"
+                            value={c.seat}
+                            onChange={(e) =>
+                              setChoice({ ...c, seat: Number(e.target.value) })
+                            }
+                          >
+                            {seats.map((name, i) => (
+                              <option key={name} value={i}>
+                                {name}
+                              </option>
+                            ))}
+                          </select>
+                        </label>
+                        <span className={"text-sm " + muted}>
+                          No seat is reserved.
                         </span>
-                        <span className="ml-auto font-bold">
-                          {cash((trip.price + fares[fare].extra) * party)}
-                        </span>
-                      </label>
-                    ))}
-                  </fieldset>
-                  <fieldset className="mb-5 mt-6 grid gap-3 sm:grid-cols-2">
-                    <legend className="mb-2 font-bold">
-                      Ticket flexibility
-                    </legend>
-                    {fares.map((f, i) => (
-                      <label key={f.name} className="choice">
-                        <input
-                          type="radio"
-                          name="fare"
-                          checked={fare === i}
-                          onChange={() => setFare(i === 1 ? 1 : 0)}
-                        />
-                        <span>
-                          <strong>
-                            {f.name} ·{" "}
-                            {cash((selected.price + f.extra) * party)}
-                          </strong>
-                          <span className={"block text-sm " + muted}>
-                            {f.note}
-                          </span>
-                        </span>
-                      </label>
-                    ))}
-                  </fieldset>
-                  <button
-                    className={primary}
-                    onClick={() => {
-                      setStatus("awaiting-payment");
-                      go("checkout");
-                    }}
-                  >
-                    Review trip · {cash(total)} <ArrowRight size={18} />
-                  </button>
+                      </div>
+                      <button
+                        className={primary + " mt-5"}
+                        onClick={() => go("checkout")}
+                      >
+                        Review trip · {cash(total)} <ArrowRight size={18} />
+                      </button>
+                    </>
+                  )}
                 </>
               ) : (
                 <>
+                  {legs.map((t, i) => (
+                    <div
+                      key={t.from}
+                      className="mt-5 border-t border-slate-300 pt-4 dark:border-slate-700"
+                    >
+                      <p className={"flex items-center gap-2 text-sm " + muted}>
+                        <TrainFront size={17} />
+                        {i ? "Return" : "Outward"} · {dateLabel(t.date)}
+                      </p>
+                      <div className="my-1 flex justify-between gap-4 text-lg font-bold">
+                        <span>
+                          {t.depart} {stations[t.from]} → {t.arrive}{" "}
+                          {stations[t.to]}
+                        </span>
+                        <span>{cash(cost(t, q, c.fare))}</span>
+                      </div>
+                      <p className={muted + " text-sm"}>{detail(t)}</p>
+                    </div>
+                  ))}
                   <div className="my-5 rounded-xl bg-slate-100 p-5 dark:bg-slate-800">
-                    <p className="text-sm">
-                      {selected.change
-                        ? "Change at Stevenage · 12 min"
-                        : "Direct"}{" "}
-                      · {fares[fare].note}
-                    </p>
-                    <p className="mt-4 text-3xl font-bold tracking-tight">
-                      {cash(total)}{" "}
-                      <span className="text-base font-medium">
-                        total for {party}
-                      </span>
-                    </p>
-                    <p className="mt-2 flex items-center gap-1 font-semibold">
-                      <Zap size={17} />
-                      Bitcoin Lightning · {(total * 10).toLocaleString(
-                        "en-GB",
-                      )}{" "}
-                      sats
+                    <p>
+                      <strong>{fares[c.fare]!.name}</strong> ·{" "}
+                      {fares[c.fare]!.note}
                     </p>
                     <p className={muted + " mt-1 text-sm"}>
-                      Fictional rate of 1,000 sats per pound. No wallet needed.
+                      Seat preference · {seats[c.seat]}. No reservation.
+                    </p>
+                    <p className="mt-4 text-3xl font-bold tracking-tight">
+                      {cash(total)} total
+                    </p>
+                    <p className="mt-2 flex items-center gap-1 font-semibold">
+                      <Zap size={17} /> Bitcoin Lightning · {sats} sats
+                    </p>
+                    <p className={muted + " mt-1 text-sm"}>
+                      Fictional rate of 1,000 sats per pound. No booking fees.
                     </p>
                   </div>
-                  {step === "checkout" ? (
-                    <>
-                      <button
-                        className={primary}
-                        onClick={() => finish("payment-confirmed")}
-                      >
-                        Simulate payment
-                      </button>
-                      <button
-                        className="mt-4 w-full underline"
-                        onClick={() => finish("invoice-expired")}
-                      >
-                        Simulate an expired quote
-                      </button>
-                    </>
-                  ) : (
-                    <div aria-live="polite">
-                      {status === "paid" ? (
-                        <>
-                          <p className="mb-4">
-                            Payment received in the simulation. Ticket issuance
-                            is still pending.
-                          </p>
-                          <button
-                            className={primary}
-                            onClick={() => finish("ticket-issued")}
-                          >
-                            Simulate ticket issuance
-                          </button>
-                          <button
-                            className="mt-4 w-full underline"
-                            onClick={() => finish("issue-failed")}
-                          >
-                            Simulate failed issuance
-                          </button>
-                        </>
-                      ) : (
-                        <>
-                          {status === "issued" ? (
-                            <p className="flex items-center gap-2 font-bold">
-                              <Check />
-                              Sample ticket · Not valid for travel
-                            </p>
-                          ) : status === "expired" ? (
-                            <p>
-                              No payment was made. Choose a new quote to
-                              continue.
-                            </p>
-                          ) : (
-                            <p>
-                              Payment was simulated but the ticket failed. A
-                              refund needs review. Do not pay again.
-                            </p>
-                          )}
-                          <button
-                            className={primary + " mt-5"}
-                            onClick={() =>
-                              go(status === "expired" ? "fares" : "search")
-                            }
-                          >
-                            {status === "expired"
-                              ? "Choose a new quote"
-                              : "Start again"}
-                          </button>
-                        </>
-                      )}
-                    </div>
-                  )}
+                  <p role="status" className="mb-4 font-semibold">
+                    Demo ends here. Payments are disabled and no ticket has been
+                    booked.
+                  </p>
+                  <button
+                    className={primary}
+                    onClick={() => {
+                      setQuery(defaultSearch);
+                      setChoice(initialChoice);
+                      go("search");
+                    }}
+                  >
+                    Start again
+                  </button>
                 </>
               )}
             </>
           )}
         </section>
-        {step === "search" && <SampleDepartures from={from} hour={hour} />}
+        {step === "search" && (
+          <SampleDepartures
+            from={q.from}
+            hour={q.hour}
+            date={q.date}
+            key={q.date}
+          />
+        )}
         <footer
           className={
             "mt-6 flex flex-wrap justify-between gap-3 text-sm " + muted
           }
         >
+          {androidDownload && (
+            <a
+              className="font-semibold underline"
+              href="/traincraft-demo.apk"
+              download
+            >
+              Download Android demo (APK)
+            </a>
+          )}
           <a href="https://thetraincraft.com/" className="underline">
             About TrainCraft
           </a>

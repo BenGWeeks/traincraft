@@ -8,7 +8,7 @@
 |Run `bun run build:demo`. Serve web/out-demo at the site root. Verify that its canonical URL matches the demo hostname.
 
 |My station is missing.
-|The browser demo offers Cambridge, Stevenage and London King's Cross. Use the mobile starter for the larger station directory.
+|Six stations have fictional fares. Open National Rail in the app for the larger station directory.
 
 |Find trains is disabled.
 |Choose different origin and destination stations. Use the swap control to reverse a journey.
@@ -16,11 +16,11 @@
 |The figures differ from a real journey.
 |Times, fares and the sats conversion are fictional. Verify travel with a live authorised service.
 
-|The simulated quote expired.
-|Select Choose a new quote and review the fare again. The example accepts no money.
+|There are no return options.
+|Choose a later hour or date than your outward arrival, or choose an earlier outward train.
 
-|Payment succeeded but issuance failed.
-|Verify that refund review appears without another payment prompt. For a real booking, contact the issuing retailer privately.
+|There is no payment button.
+|The demo ends at review. For real travel, use an authorised retailer.
 
 |A browser test cannot bind to port 3498.
 |Stop the previous local test server that you own. Run the two browser suites sequentially against fresh exports.

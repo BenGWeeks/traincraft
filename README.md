@@ -24,7 +24,7 @@
 ## Our goals
 
 - **Open source.** Anyone can see how TrainCraft works, check how it compares fares and [help improve it](CONTRIBUTE.md). Passengers, railway staff and developers build it together.
-- **Private.** Your searches stay on your device. We won’t build a central database of passenger profiles that could be exposed in a breach. Retailers still need a record of each sale to issue tickets and handle refunds.
+- **Privacy-first.** Your searches stay on your device. We won’t build a central database of passenger profiles that could be exposed in a breach. Retailers still need a record of each sale to issue tickets and handle refunds.
 - **Decentralised.** Anyone can [run their own TrainCraft](docs/INSTALLATION.adoc) without relying on our servers or asking us for an account. Each host can choose its own data and retail partners.
 - **Independent.** We’re building TrainCraft without government contracts or taxpayer funding.
 - **Sound money.** We’re building an alternative to government-funded software, paid for with an alternative to government-issued money.
@@ -37,7 +37,11 @@ Can you take the next train if you miss a connection at York? Can you reserve a 
 
 ## Where we are
 
-The [interactive demo](https://demo.thetraincraft.com) lets you compare sample trains between Cambridge, Stevenage and London King’s Cross, then simulate a Lightning payment and ticket issuance. It needs no account, personal details or wallet. The [React Native starter](app/App.tsx) searches 2,610 station entries locally and opens National Rail’s live departures in a browser. The [checkout simulation](shared/checkout.ts) demonstrates why payment and ticket issuance need separate confirmations.
+The [web demo](https://demo.thetraincraft.com) and [React Native app](app/App.tsx) let guests plan a single or return between six sample stations for 1–7 January 2027. Choose direct trains or compare connections, add children and a demo Railcard, check fare conditions and select a seat preference. Both stop at review. No account, wallet, reservation or payment is involved.
+
+**Try it** with two adults from Cambridge to London King’s Cross on 1 January. Pick the 09:32 connection and Flexible. The review should show £43.00 and a fictional equivalent of 43,000 sats. Select **Change trains** to compare alternatives.
+
+The native app also searches 2,610 station entries locally and opens National Rail’s live departures in a browser on request. The [checkout simulation](shared/checkout.ts) runs in developer tests only.
 
 We plan to accept [Bitcoin over Lightning](docs/data.md#why-lightning-at-launch) as the only payment method at launch. We have no authority to issue tickets. A retail partner must agree to the payment method, sterling settlement and refunds before live sales. Never send funds to test TrainCraft.
 

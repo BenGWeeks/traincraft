@@ -2,9 +2,18 @@
   "expo": {
     "name": "TrainCraft",
     "slug": "traincraft",
+    "icon": "./assets/icon.png",
     "version": "0.1.0",
     "userInterfaceStyle": "light",
     "ios": { "bundleIdentifier": "com.thetraincraft.app" },
-    "android": { "package": "com.thetraincraft.app" }
+    "android": {
+      "package": "com.thetraincraft.demo",
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    }
   }
 }

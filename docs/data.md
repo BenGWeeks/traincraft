@@ -20,7 +20,7 @@ Trainline combines multiple sources. We can build an independent, open-source in
 curl -fsS https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/SVG/2027-01-07/16.json
 ```
 
-- Choose CBG, KGX or SVG, then a date from 2027-01-01 through 2027-01-07 and an hour from 00 through 23 GMT. The path ends in `/{crs}/{YYYY-MM-DD}/{HH}.json`. Each station also has a `/{crs}.json` shortcut for 1 January at 09:00.
+- Choose CBG, KGX, SVG, PBO, YRK or LDS, then a date from 2027-01-01 through 2027-01-07 and an hour from 00 through 23 GMT. The path ends in `/{crs}/{YYYY-MM-DD}/{HH}.json`. Each station also has a `/{crs}.json` shortcut for 1 January at 09:00.
 - Each response carries `synthetic: true`. Some overnight boards have no departures. On the Cambridge shortcut, compare an on-time service, a delay, a cancellation and an unknown prediction. Missing platforms and predictions carry no implied cancellation.
 - This static API models selected fields on a station board. It has no query filters, connections, fares, booking inventory or live feed. The fare planner runs its own separate scenario. Dates and station codes in direct API requests can appear in a host’s access logs.
 - For an offline copy run `bun run build:demo` and serve `web/out-demo` locally. Both the UI and the export use [the same generator](../shared/sample-board.ts). The UI calculates results on-device. Opening the JSON link is optional.

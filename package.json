@@ -18,7 +18,7 @@
     "e2e": "bun run --cwd web e2e",
     "format": "prettier --write 'web/{app,components,tests}/**/*.{tsx,ts,css}' 'shared/*.ts' 'tests/*.ts' 'app/*.{ts,tsx}'",
     "test:coverage": "vitest run --coverage",
-    "lint": "eslint web/app web/components web/tests app/App.tsx app/index.ts shared tests --max-warnings 0",
+    "lint": "eslint web/app web/components web/tests app/*.tsx app/*.ts shared tests --max-warnings 0",
     "format:check": "prettier --check 'web/{app,components,tests}/**/*.{tsx,ts,css}' 'shared/*.ts' 'tests/*.ts' 'app/*.{ts,tsx}'",
     "check": "bun run format:check && bun run lint && bun run typecheck && bun run test:coverage && bun run build",
     "bundle": "bun run --cwd app bundle"

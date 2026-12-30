@@ -12,18 +12,18 @@ TrainCraft is an independently hosted rail application for Great Britain. Anyone
 |Next.js 15 exports the React 19 and Tailwind CSS 4 holding page as static files. It explains the project and links to GitHub.
 
 |https://demo.thetraincraft.com[Web demo]
-|A separate static build renders the journey planner. The browser calculates sample options, displays fare conditions and runs the checkout simulation.
+|The static planner compares singles and returns, displays restrictions and stops at trip review.
 
-|Mobile starter
-|Expo and React Native use the local station directory. Selecting a station opens an external National Rail departure board.
+|Mobile app
+|Expo and React Native offer the same planner and a local station search with external National Rail links.
 
 |Shared TypeScript
-|Station search, departure link validation and simulated checkout transitions live in the shared directory. No live credentials are bundled.
+|Both clients calculate fares, connections and sample boards locally. No live credentials are bundled.
 |===
 
 === A passenger journey
 
-Select Cambridge to London King's Cross, two adults and a departure after 09:00. Choose the 09:32 connection and Flexible. The sample total is £43. Simulate payment, then try both successful and failed ticket issuance on separate runs.
+Select Cambridge to London King's Cross, two adults and a departure after 09:00. Choose the 09:32 connection and Flexible. The sample total is £43. Check the transfer time and total. No money changes hands.
 
 ifndef::imagesdir[]
 :imagesdir: images
@@ -36,7 +36,7 @@ endif::[]
 
 === Sample departure boards
 
-The https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/index.json[fixture catalogue] covers three stations and 24 hourly snapshots per day from 1 to 7 January 2027. The shared generator produces a subset of the Darwin station board response, including delays and cancellations. The app renders examples locally. A missing prediction remains unknown. The fare planner uses separate fictional services.
+The https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/index.json[fixture catalogue] covers six stations and 24 hourly snapshots per day from 1 to 7 January 2027. The shared generator produces a subset of the Darwin station board response, including delays and cancellations. The app renders examples locally. A missing prediction remains unknown. The fare planner uses separate fictional services.
 
 === Future integrations
 

@@ -23,6 +23,8 @@ infra/deploy.sh demo
 curl -fsSL https://demo.thetraincraft.com/ | cmp - web/out-demo/index.html
 ----
 
+For a demo with an Android download, run `infra/build-demo.sh /path/to/signed.apk` in place of the build command. Use the Android SDK build tools on PATH. Verify the signing certificate and test the APK on a device before release. Keep signing keys outside the checkout.
+
 The helper checks the canonical URL, retrieves the selected app's deployment token through Azure CLI and passes it to the deploy process. Keep shell tracing off. Never paste tokens into commits, terminal transcripts or issues.
 
 === Verify and recover

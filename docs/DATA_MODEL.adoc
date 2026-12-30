@@ -10,19 +10,19 @@ The demo holds selections in memory. Reloading resets the journey. Only the them
 
 |Stations
 |Three-letter codes
-|The demo offers CBG, SVG and KGX. Origin and destination must differ.
+|Choose distinct stations from CBG, KGX, SVG, PBO, YRK and LDS.
 
 |Search
-|Hour and adult count
-|Choose 06:00 to 20:00 and one to four adults. The fixture represents a single journey.
+|Dates, hours and party
+|1–7 Jan 2027, 06:00–20:00. One to four adults, up to four children.
 
 |Journey
 |Departure, arrival, duration, optional change
-|Three fictional results per search. The connecting example includes a 12-minute transfer at Stevenage.
+|Up to three options per leg. A same-day return must leave after arrival.
 
 |Fare
 |Integer pence
-|Add the flexibility supplement per adult before multiplying by party size.
+|Per leg, add £7.50 for Flexible. Children pay half. One demo Railcard saves ⅓ on one adult.
 
 |Lightning quote
 |Integer satoshis
@@ -33,7 +33,7 @@ The demo holds selections in memory. Reloading resets the journey. Only the them
 |Only the explicit light or dark preference uses the traincraft-theme key. Blocked storage is supported.
 |===
 
-=== Checkout transitions
+=== Developer tests only
 
 See https://github.com/BenGWeeks/traincraft/blob/main/shared/checkout.ts[shared/checkout.ts] for duplicate and unexpected events.
 

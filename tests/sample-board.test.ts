@@ -24,7 +24,7 @@ it("covers seven January days and all station hours with deterministic fixtures"
           board.trainServices.every((s) => s.serviceID.startsWith("demo-")),
         ).toBe(true);
       }
-  expect(paths.size).toBe(504);
+  expect(paths.size).toBe(1008);
   expect(sampleBoard("KGX", "2027-01-07", 3).trainServices).toEqual([]);
   expect(() => sampleBoard("XYZ" as Station, "2027-01-01", 1)).toThrow();
   expect(() => sampleBoard("CBG", "2027-01-08", 1)).toThrow();

@@ -4,7 +4,7 @@
 
 ## Current capabilities
 
-The main website is a holding page. https://demo.thetraincraft.com offers three sample stations, fictional fares and simulated Lightning checkout. No travel or payment is possible in the demo. The React Native starter searches a local station directory and opens National Rail's external live departure boards. TrainCraft has no public booking API, live fare quotes, payment endpoint or ticket issuance. Do not request funds, invoices, wallet secrets or personal travel details. A payment cannot prove ticket issuance.
+The main website is a holding page. https://demo.thetraincraft.com and the React Native app offer single and return journeys across six stations, local sample boards, fare comparison and a pre-payment review. No travel or payment is possible in the demo. The React Native app also searches a local station directory and opens National Rail's external live departure boards. TrainCraft has no public booking API, live fare quotes, payment endpoint or ticket issuance. Do not request funds, invoices, wallet secrets or personal travel details. A payment cannot prove ticket issuance.
 
 ## Sample API
 

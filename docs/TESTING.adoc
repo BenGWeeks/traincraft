@@ -19,7 +19,7 @@ node --test .github/scripts/claim.test.mjs
 |Area |Expected evidence
 |Shared code |Vitest covers station matching, safe departure links, expiry, duplicate confirmations and failed issuance. The coverage thresholds are 90% for lines, statements and functions and 85% for branches.
 |Holding page |Verify community links, keyboard navigation, saved theme, blocked storage and illustration proportions.
-|Demo |Select two adults and the connecting train. Verify the £43 flexible total and 43,000 simulated sats. Try expiry, reversing the route, identical stations and a failed issue.
+|Demo |Select two adults and the connecting train. Verify the £43 flexible total and 43,000 simulated sats. Check a return, identical stations and the absence of payment controls.
 |Privacy |Inspect network and storage from search to completion. Journey details must stay out of requests, URLs, browser storage and analytics. Repeat after a refresh.
 |Issue ownership |Test first claim, invalid inputs, expiry at exactly 48 hours, renewal, owner release and an open pull request.
 |===
