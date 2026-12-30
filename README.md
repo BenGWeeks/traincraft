@@ -23,16 +23,17 @@
 
 ## Our goals
 
-- **Run your own TrainCraft.** Anyone should be able to clone the code and host an independent rail app. The demo runs without our servers, accounts or API keys. Live retail needs separate permissions.
-- **Keep journeys private.** Keep searches on the device. Avoid tracking passengers or building customer profiles. A retailer needs a record of what it sold to issue tickets and handle refunds. Keep that record separate from optional sign-in. Where a ticket requires personal details, our aim is for the passenger to give them directly to the authorised retailer.
-- **Build without government contracts or funding.** Passengers, railway staff, developers and their agents can build this together.
-- **Pay in Bitcoin.** We want an alternative to government-issued fiat money whose supply can be expanded. Our planned launch checkout accepts Bitcoin only, peer to peer over Lightning. Rail partners may still require settlement in pounds.
+- **Open source.** Anyone can see how TrainCraft works, check how it compares fares and [help improve it](CONTRIBUTE.md). Passengers, railway staff and developers build it together.
+- **Private.** Your searches stay on your device. We won’t build a central database of passenger profiles that could be exposed in a breach. Retailers still need a record of each sale to issue tickets and handle refunds.
+- **Decentralised.** Anyone can [run their own TrainCraft](docs/INSTALLATION.adoc) without relying on our servers or asking us for an account. Each host can choose its own data and retail partners.
+- **Independent.** We’re building TrainCraft without government contracts or taxpayer funding.
+- **Bitcoin only at launch.** We want an alternative to government-issued fiat money. Our plan is to let passengers pay peer to peer over [Lightning](docs/data.md#why-lightning-at-launch), even where rail partners require settlement in pounds.
 
 ## Bring one journey you know well
 
 Can you take the next train if you miss a connection at York? Can you reserve a bike space all the way to Edinburgh? What happens if you pay for the last seat and the booking fails?
 
-We’re bringing passengers, railway staff, accessibility advocates, designers and developers together to build our own solution without relying on government commissioning or funding. **Start by [describing a journey that was harder than it should have been](https://github.com/BenGWeeks/traincraft/issues/new?template=feature.md).** A clear example can become a design, a test or a fix. No coding experience required.
+**Start by [describing a journey that was harder than it should have been](https://github.com/BenGWeeks/traincraft/issues/new?template=feature.md).** A clear example can become a design, a test or a fix. No coding experience required.
 
 ## Where we are
 
