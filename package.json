@@ -26,12 +26,12 @@
   "devDependencies": {
     "prettier": "3.10.3",
     "typescript": "5.9.3",
-    "vitest": "5.0.5",
+    "vitest": "5.1.2",
     "@types/react": "19.3.4",
     "eslint": "10.17.0",
-    "typescript-eslint": "8.71.2",
+    "typescript-eslint": "8.77.0",
     "@eslint/js": "10.0.1",
     "eslint-plugin-react-hooks": "7.1.1",
-    "@vitest/coverage-v8": "5.0.5"
+    "@vitest/coverage-v8": "5.1.2"
   }
 }
