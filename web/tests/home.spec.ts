@@ -52,3 +52,35 @@ test("keeps the illustration in proportion as the screen changes", async ({
     if (width > 850) expect(box?.height).toBeCloseTo((width * 375) / 1000, 0);
   }
 });
+
+test("provides a branded share card and accessible app icons", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const image = "https://thetraincraft.com/social-preview.png";
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+    "content",
+    image,
+  );
+  await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute(
+    "content",
+    image,
+  );
+  await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
+    "content",
+    "summary_large_image",
+  );
+  const dimensions = await page.evaluate(async (path) => {
+    const card = new Image();
+    card.src = path;
+    await card.decode();
+    return [card.naturalWidth, card.naturalHeight];
+  }, new URL(image).pathname);
+  expect(dimensions).toEqual([1200, 630]);
+  for (const path of ["/mark.svg", "/favicon.ico", "/apple-touch-icon.png"]) {
+    await expect(
+      page.locator('link[rel$="icon"][href="' + path + '"]'),
+    ).toHaveCount(1);
+    expect((await page.request.get(path)).status()).toBe(200);
+  }
+});

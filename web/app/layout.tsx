@@ -2,13 +2,43 @@ import "@fontsource-variable/inter";
 import type { Metadata } from "next";
 import "./style.css";
 
+const site = "https://thetraincraft.com/";
+const title = "TrainCraft — No tender required.";
+const description =
+  "Join passengers, railway staff and developers building an independent, open-source rail app for Great Britain.";
+const image = {
+  url: new URL("/social-preview.png", site).href,
+  width: 1200,
+  height: 630,
+  alt: "TrainCraft — No tender required. A Cambridge to London sample ticket and a train crossing a viaduct.",
+};
+
 export const metadata: Metadata = {
-  title:
-    "TrainCraft — No tender required. A community-built rail app for Great Britain",
-  description:
-    "Help passengers, railway staff and developers build an independent, open-source app for journey planning, fares and tickets across Great Britain.",
-  alternates: { canonical: "https://thetraincraft.com/" },
-  icons: { icon: "/mark.svg" },
+  title,
+  description,
+  alternates: { canonical: site },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      { url: "/mark.svg", type: "image/svg+xml", sizes: "any" },
+    ],
+    apple: { url: "/apple-touch-icon.png", sizes: "180x180" },
+  },
+  openGraph: {
+    type: "website",
+    url: site,
+    siteName: "TrainCraft",
+    locale: "en_GB",
+    title,
+    description,
+    images: [image],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: [image],
+  },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
