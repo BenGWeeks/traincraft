@@ -2,7 +2,7 @@
 
 Reviewed 30 December 2026 using Trainline’s public website and help pages. We did not place a booking. This comparison covers domestic rail. Coaches, international travel and business accounts are outside the first milestone.
 
-TrainCraft has a holding page, [station search in the app](../app/App.tsx), a link to National Rail departures and an [offline checkout simulation](../shared/checkout.ts). The last column describes proposed work. Pick [one open feature](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue%20is%3Aopen%20label%3Afeature) and test the passenger outcome.
+TrainCraft has an [interactive web demo](https://demo.thetraincraft.com) with three sample stations and fictional fares, [station search in the app](../app/App.tsx), a link to National Rail departures and an [offline checkout simulation](../shared/checkout.ts). The last column describes proposed work. Pick [one open feature](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue%20is%3Aopen%20label%3Afeature) and test the passenger outcome.
 
 ## Website
 

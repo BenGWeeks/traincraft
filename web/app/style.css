@@ -172,3 +172,92 @@ h1 {
     height: min(67.5vw, 310px);
   }
 }
+
+.journey h1 {
+  font-size: clamp(2.3rem, 5vw, 3.9rem);
+}
+.journey .hero {
+  background-color: #e8f3ff;
+}
+.journey .landscape {
+  aspect-ratio: 1000/375;
+  height: auto;
+  bottom: -40px;
+}
+.journey form label {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.journey select {
+  width: 100%;
+  height: 52px;
+  min-width: 0;
+  border-radius: 12px;
+  border: 1px solid #94a3b8;
+  padding: 0 12px;
+  font-size: 16px;
+  font-weight: 500;
+  background: var(--field, white);
+}
+[data-theme="dark"] .journey {
+  --field: #10203a;
+}
+.journey button:not(:disabled),
+.journey select,
+.journey .choice {
+  cursor: pointer;
+}
+.journey button:disabled {
+  opacity: 0.55;
+}
+.journey .choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 12px;
+  padding: 14px;
+}
+.journey .choice:has(:checked) {
+  background: #9dff0a16;
+  box-shadow: inset 0 0 0 1px #65a30d;
+  border-color: #65a30d;
+}
+.journey input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #4d7c0f;
+}
+.journey :is(button, a, select, input):focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 3px;
+}
+@media (max-width: 1000px) {
+  .journey .landscape {
+    width: 65vw;
+    bottom: -2vw;
+  }
+}
+@media (max-width: 639px) {
+  .journey .landscape {
+    width: 100%;
+    bottom: 0;
+  }
+  .journey .choice {
+    padding: 12px;
+    gap: 8px;
+  }
+}
+@media (min-width: 640px) {
+  .journey .landscape {
+    width: min(60vw, 860px);
+    mask-image: linear-gradient(to right, transparent 4%, black 40%);
+  }
+  .journey h1 {
+    max-width: 55%;
+  }
+}

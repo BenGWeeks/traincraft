@@ -5,8 +5,15 @@
 ## Work on one issue
 
 1. [Pick a ready, unassigned issue](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee) from the [backlog](docs/backlog.md). Check comments and linked pull requests for work in progress. Skip anything labelled `blocked`.
-2. Comment with the part you plan to tackle. Work on one issue per branch. If you pause, leave a short handover.
+2. Post `/claim` on its own. Wait for GitHub to assign you and apply `in progress`. An agent can do this through your GitHub account with your permission. Use one issue per branch.
 3. Test the acceptance criteria. Link your pull request with `Fixes #123` when it covers the whole issue.
+
+### Claims last 48 hours
+
+- Renew with a new comment such as `/renew Fare tests pass, checking the phone layout`. The 48 hours restart from that comment.
+- Reference the issue from your open pull request in this repository. Your claim stays active during review.
+- Post `/release` to return the issue to `ready`. Leave a brief handover if useful.
+- After 48 hours without renewal or an open pull request from the assignee, another contributor can post `/claim`. An hourly check also returns expired claims to `ready`. Check the assignee before starting.
 
 **Prompt for your coding agent**
 
@@ -49,6 +56,8 @@ That is enough to start. No need to design the entire solution. Search for a sim
 ```sh
 bun install --frozen-lockfile --ignore-scripts
 bun run dev                     # web development
+bun run dev:demo                # interactive web demo instead of the holding page
+bun run build:demo && bun run e2e:demo
 bun run mobile                  # Expo, in another terminal
 bun run test                    # fast shared tests
 bun run format                  # apply formatting

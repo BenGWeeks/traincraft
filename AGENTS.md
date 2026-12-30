@@ -2,15 +2,19 @@
 
 TrainCraft is a community effort to build an independent, open-source rail app for Great Britain without relying on government funding. Start with [README.md](README.md) and [CONTRIBUTE.md](CONTRIBUTE.md). Make changes small enough for someone new to the project to understand and review.
 
+## Design goals
+
+Follow the [project goals](README.md#our-goals). Keep each clone independently runnable without TrainCraft accounts or central infrastructure. Protect guest access. Keep names, journey histories and identity keys out of application logs and analytics. Where a fare needs passenger details, design for direct handoff to an authorised retailer. Keep Bitcoin over Lightning as the only planned launch checkout method. Assume no government contract or funding.
+
 ## Choose one feature
 
 When asked to contribute without a specific task, read [the backlog](docs/backlog.md) and list [ready, unassigned issues](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee). With GitHub CLI, run `gh issue list --label ready --search "no:assignee"` and `gh issue view NUMBER --comments`. Check for linked pull requests and skip claimed or blocked work.
 
-Follow the selected issue’s scope and acceptance criteria. Use a branch and synthetic fixtures. Report tests and gaps to the contributor. Get their permission before posting, claiming work or opening a pull request. Follow the [three issue templates](CONTRIBUTE.md#open-an-issue) for new work.
+With permission, comment `/claim` from the contributor’s account and confirm the assignment. [Renew or release](CONTRIBUTE.md#claims-last-48-hours) within 48 hours. Follow the selected issue’s scope and acceptance criteria. Use a branch and synthetic fixtures. Report tests and gaps to the contributor. Get their permission before posting, claiming work or opening a pull request. Follow the [three issue templates](CONTRIBUTE.md#open-an-issue) for new work.
 
 ## Project map
 
-- `web/` contains the public holding page. React 19, Next.js 15 App Router, TypeScript and Tailwind CSS 4. Keep the Azure Static Web Apps export static. Update `web/public/llms.txt` when public capabilities change.
+- `web/` contains the public holding page. React 19, Next.js 15 App Router, TypeScript and Tailwind CSS 4. The demo uses `bun run dev:demo`. Keep both Azure Static Web Apps exports static and journey inputs in browser memory. Do not build a central customer database or track passengers. Update `web/public/llms.txt` when public capabilities change.
 - `app/` is the Expo React Native project for iOS and Android. Use accessible native controls, support text scaling and label external links.
 - `shared/` contains platform-independent TypeScript. Keep secrets, browser globals and native imports out of it. Preserve station attribution and the separate database licence.
 - `tests/` holds shared unit tests. Browser checks are in `web/tests/`.
@@ -22,7 +26,7 @@ Use Node 24 and Bun 1.4.4. Install with `bun install --frozen-lockfile --ignore-
 
 - Run `bun run test` for the station and checkout examples.
 - Run `bun run check` before submitting code. It checks formatting, lint, strict types, shared coverage and the static web build.
-- Run `bunx playwright install chromium` once. Run `bun run e2e` against the fresh export for desktop and mobile.
+- Run `bunx playwright install chromium` once. Run `bun run e2e` against the fresh export for desktop and mobile. Run `bun run build:demo && bun run e2e:demo` for the interactive example.
 - Run `bun run bundle` for app or shared changes. This exports JavaScript bundles. Say explicitly whether a device was tested.
 - CI deploys the tested static export only from main. Pull requests must work without secrets. Never put keys or customer data into logs, screenshots or test fixtures.
 

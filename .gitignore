@@ -10,4 +10,5 @@ playwright-report/
 *.log
 *.zip
 web/out/
+web/out-demo/
 coverage/

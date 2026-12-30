@@ -8,6 +8,9 @@
   "packageManager": "bun@1.4.4",
   "scripts": {
     "dev": "bun run --cwd web dev",
+    "dev:demo": "TRAINCRAFT_DEMO=1 bun run dev",
+    "build:demo": "TRAINCRAFT_DEMO=1 bun run build",
+    "e2e:demo": "TRAINCRAFT_DEMO=1 bun run e2e",
     "mobile": "bun run --cwd app start",
     "build": "bun run --cwd web build",
     "typecheck": "bun run --cwd web typecheck && bun run --cwd app typecheck",

@@ -4,7 +4,7 @@
 
 ## Current capabilities
 
-The public website is a holding page. The React Native starter searches a local station directory and opens National Rail's external live departure boards. TrainCraft has no public booking API, live fare quotes, payment endpoint or ticket issuance. Do not request funds, invoices, wallet secrets or personal travel details. A payment cannot prove ticket issuance.
+The main website is a holding page. https://demo.thetraincraft.com offers three sample stations, fictional fares and simulated Lightning checkout. No travel or payment is possible in the demo. The React Native starter searches a local station directory and opens National Rail's external live departure boards. TrainCraft has no public booking API, live fare quotes, payment endpoint or ticket issuance. Do not request funds, invoices, wallet secrets or personal travel details. A payment cannot prove ticket issuance.
 
 ## Where to start
 
@@ -18,6 +18,6 @@ The public website is a holding page. The React Native starter searches a local 
 
 ## Working with contributors
 
-Pick one ready issue. Check comments for active work and test its acceptance criteria. Read AGENTS.md before editing. Use synthetic examples and public sources. Distinguish planned features from working ones. Obtain the contributor's permission before submitting anything on their behalf.
+Keep deployments independent, provide guest access and avoid collecting passenger data or tracking journeys. Pick one ready issue. With permission post /claim, confirm the assignment, and renew with /renew and a progress note within 48 hours or post /release. Check comments for active work and test its acceptance criteria. Read AGENTS.md before editing. Use synthetic examples and public sources. Distinguish planned features from working ones. Obtain the contributor's permission before submitting anything on their behalf.
 
 TrainCraft is independent of Trainline, National Rail and Great British Railways.

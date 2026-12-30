@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://thetraincraft.com">Website</a> ·
+  <a href="https://demo.thetraincraft.com">Try the demo</a> ·
   <a href="CONTRIBUTE.md">Get involved</a> ·
   <a href="https://github.com/BenGWeeks/traincraft/issues/new/choose">Share a journey</a> ·
   <a href="docs/brief.md">Original tender</a> ·
@@ -19,6 +20,13 @@
 [![CI](https://github.com/BenGWeeks/traincraft/actions/workflows/ci.yml/badge.svg)](https://github.com/BenGWeeks/traincraft/actions/workflows/ci.yml)
 [![Code licence MIT](https://img.shields.io/badge/code-MIT-9DFF0A)](LICENSE)
 
+## Our goals
+
+- **Run your own TrainCraft.** Anyone should be able to clone the code and host an independent rail app. The demo runs without our servers, accounts or API keys. Live retail needs separate permissions.
+- **Keep journeys private.** No passenger tracking, central customer profiles or stored travel histories. Data we never collect cannot leak from our systems. Where a ticket requires personal details, our aim is for the passenger to give them directly to the authorised retailer.
+- **Build without government contracts or funding.** Passengers, railway staff, developers and their agents can build this together.
+- **Pay in Bitcoin.** We want an alternative to government-issued fiat money whose supply can be expanded. Our planned launch checkout accepts Bitcoin only, peer to peer over Lightning. Rail partners may still require settlement in pounds.
+
 ## Bring one journey you know well
 
 Can you take the next train if you miss a connection at York? Can you reserve a bike space all the way to Edinburgh? What happens if you pay for the last seat and the booking fails?
@@ -27,9 +35,9 @@ We’re bringing passengers, railway staff, accessibility advocates, designers a
 
 ## Where we are
 
-The website is a holding page. The [React Native starter](app/App.tsx) searches 2,610 station entries locally and opens National Rail’s live departures in a browser. The [checkout simulation](shared/checkout.ts) demonstrates why payment and ticket issuance need separate confirmations.
+The [interactive demo](https://demo.thetraincraft.com) lets you compare sample trains between Cambridge, Stevenage and London King’s Cross, then simulate a Lightning payment and ticket issuance. It needs no account, personal details or wallet. The [React Native starter](app/App.tsx) searches 2,610 station entries locally and opens National Rail’s live departures in a browser. The [checkout simulation](shared/checkout.ts) demonstrates why payment and ticket issuance need separate confirmations.
 
-We plan to launch with [Bitcoin over Lightning](docs/data.md#why-lightning-at-launch) as the only payment method. Passengers could pay peer to peer without a card processor. We have no live checkout or authority to issue tickets. We need a retail agreement that supports this payment model, sterling settlement and a reliable refund process. Never send funds to test TrainCraft.
+We have no authority to issue tickets. A retail partner must agree to [Lightning payments](docs/data.md#why-lightning-at-launch), settlement and refunds before live sales. Never send funds to test TrainCraft.
 
 ## What we can build together
 
@@ -58,6 +66,7 @@ Use Node.js 24 and Bun 1.4.4. No cloud account or payment keys are needed.
 ```sh
 bun install --frozen-lockfile --ignore-scripts
 bun run dev       # Next.js on http://localhost:3000
+bun run dev:demo  # interactive demo instead of the holding page
 bun run mobile    # Expo development server in another terminal
 ```
 

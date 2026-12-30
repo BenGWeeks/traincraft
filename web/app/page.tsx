@@ -1,3 +1,4 @@
+import { JourneyDemo } from "../components/journey-demo";
 import { ThemeToggle } from "../components/theme-toggle";
 import { Ticket } from "../components/ticket";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
@@ -7,6 +8,7 @@ import { buttonVariants } from "../components/ui/button";
 const repository = "https://github.com/BenGWeeks/traincraft";
 
 export default function Home() {
+  if (process.env.TRAINCRAFT_DEMO === "1") return <JourneyDemo />;
   return (
     <main>
       <div className="hero relative isolate flex min-h-svh flex-col overflow-hidden">
@@ -87,8 +89,10 @@ export default function Home() {
               for a government contract or relying on government funding.
             </p>
             <p>
-              Tell us about a confusing fare, test a route you know or help
-              write the code.{" "}
+              <a href="https://demo.thetraincraft.com">
+                Try the interactive demo
+              </a>{" "}
+              with sample fares and simulated payments.{" "}
               <a href={repository + "/issues/new?template=feature.md"}>
                 Share a journey
               </a>{" "}

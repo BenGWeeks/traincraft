@@ -2,10 +2,16 @@ import "@fontsource-variable/inter";
 import type { Metadata } from "next";
 import "./style.css";
 
-const site = "https://thetraincraft.com/";
-const title = "TrainCraft — No tender required.";
-const description =
-  "Join passengers, railway staff and developers building an independent, open-source rail app for Great Britain.";
+const demo = process.env.TRAINCRAFT_DEMO === "1";
+const site = demo
+  ? "https://demo.thetraincraft.com/"
+  : "https://thetraincraft.com/";
+const title = demo
+  ? "TrainCraft — Journey demo"
+  : "TrainCraft — No tender required.";
+const description = demo
+  ? "Explore fictional journeys, fares and a simulated Lightning payment. No tickets or real payments."
+  : "Join passengers, railway staff and developers building an independent, open-source rail app for Great Britain.";
 const image = {
   url: new URL("/social-preview.png", site).href,
   width: 1200,
@@ -16,6 +22,7 @@ const image = {
 export const metadata: Metadata = {
   title,
   description,
+  robots: demo ? { index: false, follow: false } : undefined,
   alternates: { canonical: site },
   icons: {
     icon: [

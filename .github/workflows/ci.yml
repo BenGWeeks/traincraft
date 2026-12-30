@@ -47,12 +47,22 @@ jobs:
         with:
           bun-version: 1.4.4
       - run: bun install --frozen-lockfile --ignore-scripts
+      - run: node --test .github/scripts/claim.test.mjs
       - name: Format, lint, types, unit coverage and web export
         run: bun run check
       - name: Bundle iOS and Android
         run: bun run bundle
       - run: bunx playwright install --with-deps chromium
       - run: bun run e2e
+      - run: bun run build:demo
+      - run: bun run e2e:demo
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          name: demo
+          path: web/out-demo
+          if-no-files-found: error
+          retention-days: 3
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

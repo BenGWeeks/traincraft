@@ -1,6 +1,9 @@
 import { test, expect } from "@playwright/test";
 test("invites visitors to the public repository", async ({ page }, info) => {
   await page.goto("/");
+  await expect(
+    page.getByRole("link", { name: "Try the interactive demo" }),
+  ).toHaveAttribute("href", "https://demo.thetraincraft.com");
   await expect(page.getByText(/Bitcoin only at launch/)).toBeVisible();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     /No tender\s*required\./,
