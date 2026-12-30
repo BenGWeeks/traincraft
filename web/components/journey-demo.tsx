@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeftRight,
   ArrowRight,
@@ -69,6 +69,9 @@ const stationName = (c: Station) => stations[c] + " (" + c + ")";
 const timeName = (h: number) => times(h * 60);
 
 export function JourneyDemo({ androidDownload }: { androidDownload: boolean }) {
+  // The static HTML can appear before React can handle a search locally.
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
   const [q, setQuery] = useState(defaultSearch);
   const [c, setChoice] = useState(initialChoice);
   const [step, setStep] = useState<Step>("search");
@@ -151,6 +154,7 @@ export function JourneyDemo({ androidDownload }: { androidDownload: boolean }) {
             {step === "search" ? "1–7 January 2027" : dateLabel(q.date)}
           </p>
           <h1
+            id="journey-heading"
             ref={heading}
             tabIndex={-1}
             className="font-bold tracking-[-.055em] outline-none"
@@ -160,7 +164,14 @@ export function JourneyDemo({ androidDownload }: { androidDownload: boolean }) {
         </div>
       </div>
       <div className="relative mx-auto -mt-10 max-w-5xl px-4 sm:px-5">
-        <section className={card + " p-5 sm:p-7"}>
+        <fieldset
+          aria-labelledby="journey-heading"
+          disabled={!ready}
+          className={card + " min-w-0 p-5 sm:p-7"}
+        >
+          <noscript>
+            Enable JavaScript to plan a journey on this device.
+          </noscript>
           <p className={"mb-5 flex items-center gap-2 text-sm " + muted}>
             <Ticket size={19} className="shrink-0" />
             Sample times and fares. No real payments or tickets.
@@ -273,7 +284,8 @@ export function JourneyDemo({ androidDownload }: { androidDownload: boolean }) {
                 </label>
                 <div className="w-full sm:ml-auto sm:w-60">
                   <button className={primary} disabled={!!error}>
-                    Find trains <ArrowRight size={18} />
+                    {ready ? "Find trains" : "Loading planner…"}{" "}
+                    <ArrowRight size={18} />
                   </button>
                 </div>
               </div>
@@ -423,7 +435,7 @@ export function JourneyDemo({ androidDownload }: { androidDownload: boolean }) {
               )}
             </>
           )}
-        </section>
+        </fieldset>
         {step === "search" && (
           <SampleDepartures
             from={q.from}

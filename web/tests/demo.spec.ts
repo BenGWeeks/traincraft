@@ -1,4 +1,31 @@
 import { test, expect } from "@playwright/test";
+test("waits for the planner before accepting the first search", async ({
+  page,
+}) => {
+  let releaseScripts!: () => void;
+  const loading = new Promise<void>((resolve) => {
+    releaseScripts = resolve;
+  });
+  await page.route("**/_next/static/**/*.js", async (route) => {
+    await loading;
+    await route.continue();
+  });
+  await page.goto("/", { waitUntil: "commit" });
+  try {
+    await expect(
+      page.getByRole("button", { name: "Loading planner…" }),
+    ).toBeDisabled();
+    await expect(page.getByLabel("Passengers")).toBeDisabled();
+  } finally {
+    releaseScripts();
+  }
+  await page.getByRole("button", { name: "Find trains" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "Choose your trains",
+  );
+  await expect(page).toHaveURL("/");
+});
+
 test("compare sample fares and stop before payment", async ({ page }, info) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
