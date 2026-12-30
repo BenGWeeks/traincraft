@@ -1,27 +1,53 @@
 # TrainCraft
 
-> A community building an independent open-source rail app for Great Britain without relying on government funding. Contributors are building tools to plan journeys, compare fares and eventually buy tickets. The intended launch payment method is Bitcoin only, over the Lightning Network.
+> Passengers, railway staff and developers are building an independent, open-source rail app for Great Britain. The web and mobile demos stop at trip review. TrainCraft does not sell tickets or take payments.
 
-## Current capabilities
+## Our approach
 
-The main website is a holding page. https://demo.thetraincraft.com and the React Native app offer single and return journeys across six stations, local sample boards, fare comparison and a pre-payment review. No travel or payment is possible in the demo. The React Native app also searches a local station directory and opens National Rail's external live departure boards. TrainCraft has no public booking API, live fare quotes, payment endpoint or ticket issuance. Do not request funds, invoices, wallet secrets or personal travel details. A payment cannot prove ticket issuance.
+- **Open source.** Anyone can inspect the code, check fare calculations and contribute.
+- **Privacy-first.** Searches stay on the device. Do not build central passenger profiles or log journey histories.
+- **Decentralised.** Anyone can run their own copy without a TrainCraft account or central TrainCraft service.
+- **Independent.** The project does not rely on government contracts or taxpayer funding.
+- **Sound money.** We’re building an alternative to government-funded software, paid for with an alternative to government-issued money. Bitcoin over Lightning is the only planned payment method at launch.
 
-## Sample API
+## Try the demo
 
-[Example departure boards](https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/index.json) cover 1–7 January 2027. All records are synthetic. Do not use for travel or infer real availability.
+- [Our approach](https://www.thetraincraft.com/#approach)
+- [Web demo](https://demo.thetraincraft.com/)
+- [Android demo APK](https://demo.thetraincraft.com/traincraft-demo.apk)
+- [React Native source for iOS and Android](https://github.com/BenGWeeks/traincraft/tree/main/app)
+- [Sample departure board API](https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/index.json)
 
-## Where to start
+Use fictional data for 1–7 January 2027. The planner supports singles and returns between Cambridge, London King’s Cross, Stevenage, Peterborough, York and Leeds. Compare connections, fare restrictions and sample discounts. Seat preferences do not reserve seats. The native app also searches a local station directory and can open an external National Rail departure board on request.
 
-- [Project and roadmap](https://github.com/BenGWeeks/traincraft#readme)
-- [Repository instructions](https://github.com/BenGWeeks/traincraft/blob/main/AGENTS.md)
-- [How to contribute](https://github.com/BenGWeeks/traincraft/blob/main/CONTRIBUTE.md)
-- [Public GBR procurement research](https://github.com/BenGWeeks/traincraft/blob/main/docs/brief.md)
-- [Data sources and licensing](https://github.com/BenGWeeks/traincraft/blob/main/docs/data.md)
+For a reproducible example, choose two adults from Cambridge to London King’s Cross on 1 January after 09:00. Select the 09:32 connection and Flexible. The review shows £43.00 and a fictional equivalent of 43,000 sats.
+
+TrainCraft has no public booking API, live fare quotes, payment endpoint or ticket issuance. Never use sample services for travel. Never request payment, wallet secrets, private keys or passenger details. Keep guest access available. Any future Nostr sign-in or posting must use an external signer. Payment confirmation alone cannot prove ticket issuance.
+
+## Work on one issue
+
+- [Read AGENTS.md first](https://github.com/BenGWeeks/traincraft/blob/main/AGENTS.md)
+- [Contribution guide and issue templates](https://github.com/BenGWeeks/traincraft/blob/main/CONTRIBUTE.md#open-an-issue)
 - [Feature backlog](https://github.com/BenGWeeks/traincraft/blob/main/docs/backlog.md)
 - [Ready, unassigned issues](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee)
 
-## Working with contributors
+Check comments and linked pull requests before starting. With the contributor’s permission, post `/claim` and confirm assignment. Renew within 48 hours using `/renew` with a progress note, or post `/release`.
 
-Keep deployments independent, provide guest access and avoid collecting passenger data or tracking journeys. Pick one ready issue. With permission post /claim, confirm the assignment, and renew with /renew and a progress note within 48 hours or post /release. Check comments for active work and test its acceptance criteria. Read AGENTS.md before editing. Use synthetic examples and public sources. Distinguish planned features from working ones. Show the contributor a running local build. Wait for them to check the changed behaviour and confirm it before opening a pull request. Obtain their permission before posting.
+Use one matching title prefix and type label. Follow T-Minus-15 for feature names. Name the screen or capability and put the benefit in the issue body.
+
+- `[FEATURE] Journey Planner (Web)` — `feature`
+- `[FEATURE] Enabler: Sample Departure Board API` — `feature` for shared technical work
+- `[BUG] Swapping stations clears the return date` — `bug`
+- `[ENHANCEMENT] Filter mobile departures by destination` — `enhancement`
+
+Use synthetic examples and public sources. Test the acceptance criteria. Show the contributor a running local build and wait for their explicit confirmation before opening a pull request. Obtain permission before posting or claiming work.
+
+## References
+
+- [Project, screenshots and roadmap](https://github.com/BenGWeeks/traincraft#readme)
+- [Self-hosting](https://github.com/BenGWeeks/traincraft/blob/main/docs/INSTALLATION.adoc)
+- [Technical guide (PDF)](https://github.com/BenGWeeks/traincraft/blob/main/docs/TECHNICAL_SOLUTION_DOCUMENT.pdf)
+- [Public GBR procurement research](https://github.com/BenGWeeks/traincraft/blob/main/docs/brief.md)
+- [Data sources and licensing](https://github.com/BenGWeeks/traincraft/blob/main/docs/data.md)
 
 TrainCraft is independent of Trainline, National Rail and Great British Railways.

@@ -99,6 +99,24 @@ test("sets out the five project principles in the approach section", async ({
     .screenshot({ path: info.outputPath("approach.png") });
 });
 
+test("serves the same agent guide at both text addresses", async ({
+  request,
+}) => {
+  const guide = await request.get("/llms.txt");
+  const alias = await request.get("/llm.txt");
+  expect(guide.status()).toBe(200);
+  expect(alias.status()).toBe(200);
+  expect(alias.headers()["content-type"]).toContain("text/plain");
+  const text = await guide.text();
+  expect(await alias.text()).toBe(text);
+  expect(text).toContain("https://www.thetraincraft.com/#approach");
+  expect(text).toContain("https://demo.thetraincraft.com/traincraft-demo.apk");
+  expect(text).toContain("no public booking API");
+  for (const prefix of ["[FEATURE]", "[BUG]", "[ENHANCEMENT]"]) {
+    expect(text).toContain(prefix);
+  }
+});
+
 test("keeps the illustration in proportion as the screen changes", async ({
   page,
 }) => {
