@@ -16,7 +16,7 @@ body {
   grid-template-columns: 1.2fr 1fr;
   gap: 6%;
   padding-top: clamp(1rem, 5svh, 5rem);
-  margin-bottom: -7rem;
+  margin-bottom: max(-9vw, -9rem);
 }
 h1 {
   font-size: clamp(3.7rem, 6.6vw, 6rem);
@@ -31,7 +31,7 @@ h1 {
   background: white;
   border-radius: 22px;
   overflow: hidden;
-  transform: rotate(6deg) translateY(-5%);
+  transform: rotate(6deg) translateY(-13%);
   box-shadow:
     0 24px 52px #193a6026,
     0 2px 5px #193a6010;
@@ -48,9 +48,10 @@ h1 {
   letter-spacing: -0.03em;
 }
 .landscape {
-  background: url(/hills.svg) center bottom / 100% 100% no-repeat;
-  height: clamp(21rem, 48svh, 42vw);
-  position: relative;
+  /* Match the SVG viewBox. Crop the sides on phones, keeping the cab and sun visible. */
+  aspect-ratio: 1000 / 375;
+  flex-shrink: 0;
+  background: url(/hills.svg) 80% bottom / cover no-repeat;
 }
 #why a {
   color: var(--color-brand);
@@ -75,7 +76,7 @@ h1 {
     justify-items: center;
     gap: 3rem;
     padding-top: 1.5rem;
-    margin-bottom: -5rem;
+    margin-bottom: -1.5rem;
   }
   .intro {
     text-align: center;
@@ -87,13 +88,12 @@ h1 {
     font-size: clamp(3rem, 13vw, 5.2rem);
   }
   .ticket {
+    transform: rotate(6deg) translateY(-5%);
     width: min(85%, 365px);
     border-radius: 16px;
   }
   .landscape {
-    width: max(100%, 825px);
-    height: 310px;
-    left: 50%;
-    transform: translateX(-57%);
+    aspect-ratio: auto;
+    height: min(67.5vw, 310px);
   }
 }

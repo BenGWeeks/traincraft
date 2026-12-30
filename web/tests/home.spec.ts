@@ -2,8 +2,8 @@ import { test, expect } from "@playwright/test";
 test("invites visitors to the public repository", async ({ page }, info) => {
   await page.goto("/");
   await expect(page.getByText(/Bitcoin only at launch/)).toBeVisible();
-  await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "of our own",
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    /No tender\s*required\./,
   );
   await expect(page.getByRole("link", { name: /GitHub/ })).toHaveAttribute(
     "href",
@@ -35,4 +35,20 @@ test("explains the project and its limits", async ({ page }) => {
   await expect(page.locator("#why")).toContainText("government funding");
   await page.getByRole("link", { name: "For agents" }).click();
   await expect(page.locator("body")).toContainText("no public booking API");
+});
+
+test("keeps the illustration in proportion as the screen changes", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const landscape = page.locator(".landscape");
+  await expect(landscape).toHaveCSS("background-size", "cover");
+  const svg = await page.request.get("/hills.svg");
+  expect(await svg.text()).toContain('preserveAspectRatio="xMidYMax meet"');
+  for (const width of [320, 390, 768, 1024, 1366, 1920, 2560]) {
+    await page.setViewportSize({ width, height: 900 });
+    const box = await landscape.boundingBox();
+    expect(box?.width).toBe(width);
+    if (width > 850) expect(box?.height).toBeCloseTo((width * 375) / 1000, 0);
+  }
 });

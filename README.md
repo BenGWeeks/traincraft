@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>Help build an open-source rail app for Great Britain.</strong><br>
-  Plan journeys, compare fares and get help when your train is disrupted.
+  <strong>No tender required.</strong><br>
+  Help build an independent, open-source rail app for Great Britain.
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 [![CI](https://github.com/BenGWeeks/traincraft/actions/workflows/ci.yml/badge.svg)](https://github.com/BenGWeeks/traincraft/actions/workflows/ci.yml)
-[![Code licence MIT](https://img.shields.io/badge/code-MIT-22C55E)](LICENSE)
+[![Code licence MIT](https://img.shields.io/badge/code-MIT-9DFF0A)](LICENSE)
 
 ## Bring one journey you know well
 

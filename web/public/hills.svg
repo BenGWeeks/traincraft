@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1000 375" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 1000 375" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
  <defs>
   <pattern id="arches" width="97" height="200" patternUnits="userSpaceOnUse">
    <path d="M0 0h97v180H82V64a34 34 0 0 0-68 0v116H0" fill="#335379"/>

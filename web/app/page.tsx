@@ -36,9 +36,9 @@ export default function Home() {
         <div className="feature relative z-10 mx-auto grid max-w-7xl w-full items-center sm:px-12 px-5">
           <section className="intro">
             <h1 className="font-bold tracking-[-0.065em]">
-              A rail app
+              No tender
               <br />
-              of our own<span className="text-[#4d7c0f]">.</span>
+              required<span className="text-[#4d7c0f]">.</span>
             </h1>
             <p className="mt-6 max-w-[28em] text-pretty text-lg leading-relaxed tracking-[-0.02em] text-slate-700 sm:text-xl">
               Join passengers, railway staff and developers building an
@@ -80,12 +80,12 @@ export default function Home() {
               total.
             </p>
             <p>
-              It got us thinking. What could we build together, without waiting
-              for a government contract or relying on government funding?
+              We think we can build our own rail app together, without waiting
+              for a government contract or relying on government funding.
             </p>
             <p>
-              TrainCraft is our answer. Tell us about a confusing fare, test a
-              route you know or help write the code.{" "}
+              Tell us about a confusing fare, test a route you know or help
+              write the code.{" "}
               <a href={repository + "/issues/new?template=journey.md"}>
                 Share a journey
               </a>{" "}
