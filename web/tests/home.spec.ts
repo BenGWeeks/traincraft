@@ -20,6 +20,12 @@ test("invites visitors to the public repository", async ({ page }, info) => {
   await expect(
     page.getByRole("link", { name: "Try the interactive demo" }),
   ).toHaveAttribute("href", "https://demo.thetraincraft.com");
+  await expect(
+    page.getByRole("link", { name: "Download the Android APK" }),
+  ).toHaveAttribute(
+    "href",
+    "https://demo.thetraincraft.com/traincraft-demo.apk",
+  );
   await expect(page.getByText(/Bitcoin only at launch/)).toBeVisible();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     /No tender\s*required\./,

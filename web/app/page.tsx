@@ -102,8 +102,13 @@ export default function Home() {
               for a government contract or relying on government funding.
             </p>
             <p>
-              <a href={demo}>Try the interactive demo</a> with sample fares and
-              a final trip review.{" "}
+              <a href={demo}>Try the interactive demo</a> in your browser or{" "}
+              <a href={demo + "/traincraft-demo.apk"}>
+                download the Android APK
+              </a>
+              . Both use fictional times and fares and stop before payment.
+            </p>
+            <p>
               <a href={repository + "/issues/new?template=feature.md"}>
                 Share a journey
               </a>{" "}
