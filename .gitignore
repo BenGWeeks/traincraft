@@ -12,3 +12,4 @@ playwright-report/
 web/out/
 web/out-demo/
 coverage/
+web/public/api/20220120/GetDepartureBoard/

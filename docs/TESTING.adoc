@@ -24,8 +24,12 @@ node --test .github/scripts/claim.test.mjs
 |Issue ownership |Test first claim, invalid inputs, expiry at exactly 48 hours, renewal, owner release and an open pull request.
 |===
 
+=== Contributor sign-off
+
+Before opening a pull request, the contributor tries the changed flow on a local build. An agent starts it, gives the contributor steps and waits for confirmation. Record the environment, result and any gaps separately from automated checks.
+
 === Release checks
 
 Run `bun run bundle` after mobile or shared changes. This verifies JavaScript export. Check touch controls, text scaling and screen readers on real devices before declaring device support.
 
-For each issue, document the route, fixture, expected outcome, passing checks and any untested devices. Remove personal details and ticket references from screenshots. The demo screenshot in this guide comes from the desktop Playwright fare comparison.
+Record any untested devices and scenarios. Remove personal details and ticket references from screenshots.

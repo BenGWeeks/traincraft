@@ -191,7 +191,7 @@ h1 {
   font-size: 14px;
   font-weight: 600;
 }
-.journey select {
+.journey form select {
   width: 100%;
   height: 52px;
   min-width: 0;

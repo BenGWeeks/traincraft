@@ -8,8 +8,8 @@
   "packageManager": "bun@1.4.4",
   "scripts": {
     "dev": "bun run --cwd web dev",
-    "dev:demo": "TRAINCRAFT_DEMO=1 bun run dev",
-    "build:demo": "TRAINCRAFT_DEMO=1 bun run build",
+    "dev:demo": "bun web/scripts/sample-boards.ts web/public && TRAINCRAFT_DEMO=1 bun run dev",
+    "build:demo": "TRAINCRAFT_DEMO=1 bun run build && bun web/scripts/sample-boards.ts web/out-demo",
     "e2e:demo": "TRAINCRAFT_DEMO=1 bun run e2e",
     "mobile": "bun run --cwd app start",
     "build": "bun run --cwd web build",

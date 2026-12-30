@@ -12,6 +12,19 @@ Trainline combines multiple sources. We can build an independent, open-source in
 | Pricing and validity | Train operators supply [fares, timetable and routeing information through RDG](https://www.raildeliverygroup.com/our-services/essential-services/real-time-train-journey-information.html). [Weekly fares](https://raildata.org.uk/dataProduct/P-03ed70e9-cc9d-45f3-949b-45adffc70791/overview) and [route validity](https://www.raildeliverygroup.com/our-services/essential-services/rail-data/routeing-guide-data.html) are distinct inputs. | An advertised fare does not prove availability on a train. Validate time, route, operator and discount restrictions and obtain bookable inventory before quoting a guaranteed price. |
 | Inventory and sales | [Trainline describes its carrier partnerships](https://www.trainlinegroup.com/what-we-do/business-model/) and [selling on UK operators' behalf](https://www.trainlinegroup.com/what-we-do/). These sources do not disclose every production feed. | Compare a retailer handoff, a contracted provider and independent retail. Never use private website endpoints as a public API. |
 
+## Sample departure boards
+
+[Open the catalogue](https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/index.json) or [try Cambridge at 09:00](https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/CBG.json). No registration or key is needed. These are synthetic examples based on the [public Darwin LDBWS specification](https://realtime.nationalrail.co.uk/LDBWS/docs/documentation.html). Never use them for travel. No paid or live data is included.
+
+```sh
+curl -fsS https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/SVG/2027-01-07/16.json
+```
+
+- Choose CBG, KGX or SVG, then a date from 2027-01-01 through 2027-01-07 and an hour from 00 through 23 GMT. The path ends in `/{crs}/{YYYY-MM-DD}/{HH}.json`. Each station also has a `/{crs}.json` shortcut for 1 January at 09:00.
+- Each response carries `synthetic: true`. Some overnight boards have no departures. On the Cambridge shortcut, compare an on-time service, a delay, a cancellation and an unknown prediction. Missing platforms and predictions carry no implied cancellation.
+- This static API models selected fields on a station board. It has no query filters, connections, fares, booking inventory or live feed. The fare planner runs its own separate scenario. Dates and station codes in direct API requests can appear in a host’s access logs.
+- For an offline copy run `bun run build:demo` and serve `web/out-demo` locally. Both the UI and the export use [the same generator](../shared/sample-board.ts). The UI calculates results on-device. Opening the JSON link is optional.
+
 ## Is Darwin open?
 
 **Yes, the data feeds are open for registration.** Access is authenticated and subject to licence terms. National Rail provides the [public JSON interface documentation](https://realtime.nationalrail.co.uk/LDBWS/docs/documentation.html). Public access to the data says nothing about access to Darwin's source code.
@@ -19,6 +32,16 @@ Trainline combines multiple sources. We can build an independent, open-source in
 1. Register at the [Rail Data Marketplace](https://raildata.org.uk/), choose the public Live Departure Board JSON product and check its current licence, rate limits and charges. National Rail lists free XML push and specific SOAP allowances on its [Darwin page](https://www.nationalrail.co.uk/developers/darwin-data-feeds/). Do not apply the SOAP quota to JSON.
 2. Subscribe under the amended NRE Open Government Licence. Follow attribution, branding and freshness requirements. Keep credentials on the server and outside Git.
 3. Test a board for CBG filtered to KGX. Show when data was generated and distinguish delayed, cancelled, unknown and unavailable services. Keep the external board as a fallback when the feed fails.
+
+## Can an app connect directly?
+
+| Task | Preferred approach for each independent host |
+| --- | --- |
+| Station search and demo boards | Bundle the public directory and synthetic generator. No account or central service is required. |
+| Live information | Use direct access only where the provider permits client access with no embedded shared secret. For authenticated Darwin feeds, consider a scheduled fetcher with credentials held by each host. Publish only permitted, attributed snapshots within the licence's freshness and caching limits. Minimise host logs and keep passenger searches out of the fetcher. |
+| Sales and aftercare | Start with a handoff to an authorised retailer. For integrated checkout, agree secure inventory, payment reconciliation, fulfilment and refund handling with that provider. Confirm Lightning support separately. |
+
+A static app can answer many questions locally. It cannot hide a shared API credential or guarantee that a booking was issued.
 
 ## Selling tickets
 

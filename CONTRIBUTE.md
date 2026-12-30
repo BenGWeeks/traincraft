@@ -17,7 +17,7 @@
 
 **Prompt for your coding agent**
 
-> Read AGENTS.md and issue #123, including the comments. Implement only that issue on a branch. Use synthetic data, test the acceptance criteria and show me the diff and results before posting anything.
+> Read AGENTS.md and issue #123, including the comments. Implement only that issue on a branch. Use synthetic data, test the acceptance criteria and run the change locally and give me the steps to verify it. Wait for my confirmation before opening a PR.
 
 ## Open an issue
 
@@ -45,12 +45,25 @@ Use a short title such as “Explain whether I can take the next train”. Give 
 
 That is enough to start. No need to design the entire solution. Search for a similar report and add your example there if you find one.
 
+## Validate locally
+
+Before opening a PR, the contributor running the agent must try the change locally and confirm the expected outcome. The agent should start the appropriate build, provide the address and steps and wait for that check.
+
+| Change | What the contributor should check |
+| --- | --- |
+| Website or demo | Run `bun run dev` or `bun run dev:demo`. Open the local URL, try the changed flow and check a narrow layout. |
+| Native app | Run `bun run mobile` and try the flow on a device or simulator. Name the platforms you tested. |
+| API or shared code | Run a local example against the changed code. Check an expected result and one failure case. |
+| Documentation | Open the rendered page or PDF and verify the content and links. |
+
+Describe your result in the PR template. Keep automated results separate and list any platforms or scenarios you did not test.
+
 ## Send a change
 
 1. Fork the project, clone your fork and create a branch for one change. Agree the scope of large changes on the issue first.
 2. Use Node.js 24 and Bun 1.4.4. Run the commands below from the repository root.
 3. Add a focused test or explain how someone can verify the change. Screenshots help with visual changes. Include keyboard and small-screen checks where relevant.
-4. Open a pull request against `main`. Use a title like `feat(app): find stations by code`, `fix: handle late payments` or `docs: explain cycle reservations`. Write at least 40 characters covering the change and your checks. Link an issue with `Fixes #123` when appropriate.
+4. After [local validation](#validate-locally), open a pull request against `main`. Use a title like `feat(app): find stations by code`, `fix: handle late payments` or `docs: explain cycle reservations`. Write at least 40 characters covering the change and your checks. Link an issue with `Fixes #123` when appropriate.
 5. Invite feedback. A first-time contributor is as welcome to test a change as its author.
 
 ```sh

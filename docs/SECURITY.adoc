@@ -6,7 +6,7 @@ TrainCraft aims to let someone plan and buy a journey without building a central
 
 * The browser calculates journeys locally. The application asks for no name, contact details, account credentials, payment information or wallet connection.
 * Search inputs stay in memory. Keep them out of query strings, persistent stores, telemetry and error reports. The theme switch can save a display preference.
-* Hosting providers can receive network metadata such as IP addresses. External links take the passenger to services with their own privacy policies. The mobile departure link includes station codes.
+* Hosting providers can receive network metadata such as IP addresses. Opening a sample JSON link explicitly sends a station and snapshot time to the host. External links take the passenger to services with their own privacy policies. The mobile departure link includes station codes.
 * Use fictional examples in issues, tests and demonstrations. Never upload a usable ticket, a seed phrase, an invoice, a booking reference or a private procurement document.
 
 === Proposed live checkout

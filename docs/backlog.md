@@ -6,6 +6,16 @@
 
 Choose one issue. Check its current labels, comments and dependencies on GitHub. The issue defines what to build and how to test it. The lists below map work to its source.
 
+## Web and native work
+
+The website and native app share TypeScript. The browser demo already has simulated checkout. The Expo starter currently searches stations and opens National Rail boards.
+
+| Experience | Browser and shared work | iOS and Android |
+| --- | --- | --- |
+| Departure boards | [Sample API #34](https://github.com/BenGWeeks/traincraft/issues/34) · [Shared status #3](https://github.com/BenGWeeks/traincraft/issues/3) | [Native board #35](https://github.com/BenGWeeks/traincraft/issues/35) · [Destination filter #2](https://github.com/BenGWeeks/traincraft/issues/2) |
+| Journey and fares | [Web search #22](https://github.com/BenGWeeks/traincraft/issues/22) | [Native comparison #36](https://github.com/BenGWeeks/traincraft/issues/36) |
+| Simulated payment | [Lightning #33](https://github.com/BenGWeeks/traincraft/issues/33) | [Native checkout #37](https://github.com/BenGWeeks/traincraft/issues/37) |
+
 ## Public GBR tender
 
 The [December notice](sources/120045-2026.md#phasing) describes a managed service. These issues cover small parts of the passenger experience. A working example is only a step towards operating that service.

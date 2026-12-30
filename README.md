@@ -40,6 +40,8 @@ The [interactive demo](https://demo.thetraincraft.com) lets you compare sample t
 
 We have no authority to issue tickets. A retail partner must agree to [Lightning payments](docs/data.md#why-lightning-at-launch), settlement and refunds before live sales. Never send funds to test TrainCraft.
 
+[Try the sample departure API](docs/data.md#sample-departure-boards) without an account. It covers 1–7 January 2027 with fictional station boards for every hour. [Browse the native app features](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+label%3Anative).
+
 ## What we can build together
 
 | First milestone | A useful contribution |

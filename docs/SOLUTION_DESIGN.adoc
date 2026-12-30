@@ -34,12 +34,16 @@ ifdef::backend-pdf[]
 <<<
 endif::[]
 
+=== Sample departure boards
+
+The https://demo.thetraincraft.com/api/20220120/GetDepartureBoard/index.json[fixture catalogue] covers three stations and 24 hourly snapshots per day from 1 to 7 January 2027. The shared generator produces a subset of the Darwin station board response, including delays and cancellations. The app renders examples locally. A missing prediction remains unknown. The fare planner uses separate fictional services.
+
 === Future integrations
 
 A licensed rail provider would supply real availability, prices and fulfilment. Keep provider credentials outside the client. Prefer a handoff to the authorised retailer for required identity information. Each deployment must establish its own permissions. See the https://github.com/BenGWeeks/traincraft/blob/main/docs/backlog.md[feature backlog] and https://github.com/BenGWeeks/traincraft/blob/main/docs/data.md[retail research].
 
 .Proposed responsibilities for a live purchase
-image::retail.png[Proposed relationships between passenger device and retail services,pdfwidth=93%,align=center]
+image::retail.png[Proposed relationships between passenger device and retail services,pdfwidth=84%,align=center]
 
 === From search to fulfilment
 
@@ -50,6 +54,6 @@ image::retail.png[Proposed relationships between passenger device and retail ser
 
 === What a clone must supply
 
-An independent host can serve static files immediately. Live integrations need secure handling of credentials, reliable transaction state and an accountable service for refunds. Those responsibilities could sit with a retail partner. A static client alone cannot guarantee them.
+A retail partner could manage API credentials, transaction records and refunds for a static client.
 
-Optional Nostr sign-in would let a passenger prove control of a key separately to each site. A clone must never inherit another site's sessions or access to its bookings. A recovery route for lost devices needs agreement with the retailer before launch.
+Optional Nostr sign-in would verify each host separately. A clone must never inherit another site's sessions or bookings. Agree recovery for lost devices with the retailer before launch.

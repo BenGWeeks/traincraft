@@ -13,12 +13,8 @@ import {
 import { simulateCheckout, type DemoState } from "../../shared/checkout";
 import { ThemeToggle } from "./theme-toggle";
 
-const stations = {
-  CBG: "Cambridge",
-  KGX: "London King’s Cross",
-  SVG: "Stevenage",
-};
-type Station = keyof typeof stations;
+import { stations, type Station } from "../../shared/sample-board";
+import { SampleDepartures } from "./sample-departures";
 const codes = Object.keys(stations) as Station[];
 const order: Station[] = ["CBG", "SVG", "KGX"];
 const fares = [
@@ -426,6 +422,7 @@ export function JourneyDemo() {
             </>
           )}
         </section>
+        {step === "search" && <SampleDepartures from={from} hour={hour} />}
         <footer
           className={
             "mt-6 flex flex-wrap justify-between gap-3 text-sm " + muted

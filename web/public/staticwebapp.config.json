@@ -3,5 +3,13 @@
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "strict-origin-when-cross-origin",
     "X-Frame-Options": "DENY"
-  }
+  },
+  "routes": [
+    {
+      "route": "/api/20220120/GetDepartureBoard/*",
+      "headers": {
+        "Access-Control-Allow-Origin": "*"
+      }
+    }
+  ]
 }
