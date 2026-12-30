@@ -1,0 +1,55 @@
+== Solution design
+
+TrainCraft is an independently hosted rail application for Great Britain. Anyone can clone the project and run the demo without an account, a central TrainCraft service or a government contract. The design keeps the passenger in control of their journey information.
+
+=== What runs today
+
+[cols="2,5",options="header",stripes=even]
+|===
+|Component |Responsibility
+
+|https://thetraincraft.com[Public website]
+|Next.js 15 exports the React 19 and Tailwind CSS 4 holding page as static files. It explains the project and links to GitHub.
+
+|https://demo.thetraincraft.com[Web demo]
+|A separate static build renders the journey planner. The browser calculates sample options, displays fare conditions and runs the checkout simulation.
+
+|Mobile starter
+|Expo and React Native use the local station directory. Selecting a station opens an external National Rail departure board.
+
+|Shared TypeScript
+|Station search, departure link validation and simulated checkout transitions live in the shared directory. No live credentials are bundled.
+|===
+
+=== A passenger journey
+
+Select Cambridge to London King's Cross, two adults and a departure after 09:00. Choose the 09:32 connection and Flexible. The sample total is £43. Simulate payment, then try both successful and failed ticket issuance on separate runs.
+
+ifndef::imagesdir[]
+:imagesdir: images
+endif::[]
+image::journey-demo.png[Sample fare comparison for two adults,pdfwidth=82%,align=center]
+
+ifdef::backend-pdf[]
+<<<
+endif::[]
+
+=== Future integrations
+
+A licensed rail provider would supply real availability, prices and fulfilment. Keep provider credentials outside the client. Prefer a handoff to the authorised retailer for required identity information. Each deployment must establish its own permissions. See the https://github.com/BenGWeeks/traincraft/blob/main/docs/backlog.md[feature backlog] and https://github.com/BenGWeeks/traincraft/blob/main/docs/data.md[retail research].
+
+.Proposed responsibilities for a live purchase
+image::retail.png[Proposed relationships between passenger device and retail services,pdfwidth=93%,align=center]
+
+=== From search to fulfilment
+
+. *Search.* Keep passenger preferences on the device. Ask a licensed source for options using only the route, time and fare criteria it needs. Disclose which service receives the query.
+. *Choose.* Compare total prices and restrictions. The retailer confirms availability, delivery options and any identity requirements before the passenger commits.
+. *Pay.* Present a time-limited Lightning quote. The passenger approves it in their wallet. The retailer must associate confirmation with the intended order exactly once.
+. *Collect.* Show a ticket only after issuance. Provide a private way to retrieve it or request help. Avoid putting passenger information in public URLs or Nostr events.
+
+=== What a clone must supply
+
+An independent host can serve static files immediately. Live integrations need secure handling of credentials, reliable transaction state and an accountable service for refunds. Those responsibilities could sit with a retail partner. A static client alone cannot guarantee them.
+
+Optional Nostr sign-in would let a passenger prove control of a key separately to each site. A clone must never inherit another site's sessions or access to its bookings. A recovery route for lost devices needs agreement with the retailer before launch.

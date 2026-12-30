@@ -1,0 +1,31 @@
+== Security and privacy
+
+TrainCraft aims to let someone plan and buy a journey without building a central passenger database. Every new field needs a purpose, an identified recipient and a deletion policy before it enters a live system.
+
+=== What the demo handles
+
+* The browser calculates journeys locally. The application asks for no name, contact details, account credentials, payment information or wallet connection.
+* Search inputs stay in memory. Keep them out of query strings, persistent stores, telemetry and error reports. The theme switch can save a display preference.
+* Hosting providers can receive network metadata such as IP addresses. External links take the passenger to services with their own privacy policies. The mobile departure link includes station codes.
+* Use fictional examples in issues, tests and demonstrations. Never upload a usable ticket, a seed phrase, an invoice, a booking reference or a private procurement document.
+
+=== Proposed live checkout
+
+[cols="2,5",options="header",stripes=even]
+|===
+|Risk |Design response
+
+|Customer records exposed
+|Offer guest access. Omit unnecessary fields. Prefer direct entry into the authorised retailer's system when a product needs identity or delivery information. Explain the recipient and purpose first.
+
+|Journeys linked across hosts
+|Keep Nostr optional. Reusing a public key can link visits. Avoid publishing travel details to relays or using a signing key as a tracking identifier.
+
+|Replayed sign-in
+|Use an external signer and established verification libraries. Bind a short-lived, single-use challenge to the host and request. Each instance verifies its own session. Never request the private key.
+
+|Payment without a ticket
+|Require independent confirmation of fulfilment. Resolve conflicting events with the retailer before showing a retry or refund outcome.
+|===
+
+Before selling tickets, agree responsibility for payment records, ticket retrieval, disputes, refunds, retention and incidents. Lightning and Nostr alone cannot guarantee anonymity. Report suspected exposures privately to the maintainer. Remove secrets from logs and rotate affected credentials.

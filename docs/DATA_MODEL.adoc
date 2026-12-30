@@ -1,0 +1,50 @@
+== Data model
+
+The demo has no database. React holds transient selections in memory. Reloading the page resets the journey. The browser may retain a display preference.
+
+=== Inputs and derived values
+
+[cols="2,3,3",options="header",stripes=even]
+|===
+|Value |Representation |Rule
+
+|Stations
+|Three-letter codes
+|The demo offers CBG, SVG and KGX. Origin and destination must differ.
+
+|Search
+|Hour and adult count
+|Choose 06:00 to 20:00 and one to four adults. The fixture represents a single journey.
+
+|Journey
+|Departure, arrival, duration, optional change
+|Three fictional results per search. The connecting example includes a 12-minute transfer at Stevenage.
+
+|Fare
+|Integer pence
+|Add the flexibility supplement per adult before multiplying by party size.
+
+|Lightning quote
+|Integer satoshis
+|One penny equals 10 sats in the example. The fixture has no market data or payment request.
+
+|Theme
+|Local storage
+|Only the explicit light or dark preference uses the traincraft-theme key. Blocked storage is supported.
+|===
+
+=== Checkout transitions
+
+The pure function in https://github.com/BenGWeeks/traincraft/blob/main/shared/checkout.ts[shared/checkout.ts] accepts a state and one event. Repeat or unrelated events leave the state unchanged.
+
+[cols="2,3,2",options="header",stripes=even]
+|===
+|Before |Event |After
+|Awaiting payment |Invoice expired |Expired
+|Awaiting payment |Payment confirmed |Paid
+|Expired |Late confirmation |Refund review
+|Paid |Ticket issued |Issued
+|Paid |Issue failed |Refund review
+|===
+
+A paid order may still fail. The demo prevents a second payment prompt in refund review. All ticket states are fictional. A production refund would require reconciliation with the retailer.

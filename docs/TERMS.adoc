@@ -1,0 +1,23 @@
+== Glossary
+
+[cols="2,5",options="header",stripes=even]
+|===
+|Term |Meaning in TrainCraft
+|CRS |Three-letter station code. Cambridge is CBG, Stevenage is SVG and London King's Cross is KGX.
+|Darwin |The rail industry's real-time information system. Access and reuse depend on the selected feed's terms.
+|Delay Repay |A train operator's compensation process for delays. An unused ticket refund follows a separate process.
+|DFTO |DfT Operator Limited, the buyer named in the online retail procurement.
+|GBR |Great British Railways. The public procurement informs our feature research.
+|ITSO |A UK smart ticketing standard used for some travel products.
+|Lightning |A network for Bitcoin payments using payment channels. The demo simulates events only.
+|Nostr |A protocol built around signed events. A signer could authenticate a passenger separately at each participating site.
+|NIP |Nostr Implementation Possibility. NIP-07 describes browser signing and NIP-98 describes signed HTTP requests.
+|OCDS |Open Contracting Data Standard, the format of the public records in docs/sources.
+|ODbL |Open Database Licence. The bundled station database has separate terms from the source code.
+|RDG |Rail Delivery Group. Its licensing and accreditation documents inform the proposed retail route.
+|RSP |Rail Settlement Plan, which handles industry settlement between participants.
+|Sat |A satoshi, equal to one hundred millionth of a bitcoin.
+|Static export |Files generated at build time and served without a running Next.js application server.
+|TIS |Ticket Issuing System. Production fulfilment requires an appropriate accredited retail route.
+|TOC |Train operating company.
+|===

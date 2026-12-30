@@ -2,6 +2,18 @@
 
 [Feature backlog](backlog.md) · [Trainline comparison](trainline.md) · [What the tender asks for](brief.md) · [Rail data and ticket sales](data.md)
 
+## Technical solution
+
+[Read the illustrated technical guide (PDF)](TECHNICAL_SOLUTION_DOCUMENT.pdf) · [AsciiDoc source](TECHNICAL_SOLUTION_DOCUMENT.adoc) · [Interactive demo](https://demo.thetraincraft.com)
+
+| Topic | Chapters |
+| --- | --- |
+| Architecture | [Solution design](SOLUTION_DESIGN.adoc) · [Data model](DATA_MODEL.adoc) · [Security and privacy](SECURITY.adoc) |
+| Build and run | [Installation](INSTALLATION.adoc) · [Testing](TESTING.adoc) · [Deployment](DEPLOYMENT.adoc) |
+| Help | [FAQs](FAQS.adoc) · [Glossary](TERMS.adoc) · [Troubleshooting](TROUBLESHOOTING.adoc) |
+
+Run `docs/generate-docs.sh` from the repository root with Asciidoctor PDF 2.3.24 installed. The script uses the checked-in theme, screenshots and illustrations. If you edit the retail diagram, refresh it with `dot -Tpng -Gdpi=190 docs/images/retail.dot -o docs/images/retail.png` before building. Commit the updated PDF alongside the source.
+
 ## Great British Railways Online Retail
 
 Start with the [amended scope](sources/120045-2026.md#core-scope-of-delivery) and [Phase 1 passenger features](sources/120045-2026.md#phasing). DfT Operator Limited published these procurement notices on Find a Tender. The public records cover a proposed contract. They contain no signed award.

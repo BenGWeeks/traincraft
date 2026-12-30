@@ -14,6 +14,7 @@
   <a href="https://github.com/BenGWeeks/traincraft/issues/new/choose">Share a journey</a> ·
   <a href="docs/brief.md">Original tender</a> ·
   <a href="docs/data.md">Rail data</a> ·
+  <a href="docs/TECHNICAL_SOLUTION_DOCUMENT.pdf">Technical guide (PDF)</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 

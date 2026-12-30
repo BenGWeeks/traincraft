@@ -1,0 +1,31 @@
+== Testing
+
+Run each browser suite against a fresh export. Both suites use the local server on port 3498, so run them in sequence. The default Playwright projects use desktop and phone viewports in Chromium.
+
+[source,shell]
+----
+bunx playwright install chromium
+bun run check
+bun run e2e
+bun run build:demo
+bun run e2e:demo
+node --test .github/scripts/claim.test.mjs
+----
+
+=== What to check
+
+[cols="2,5",options="header",stripes=even]
+|===
+|Area |Expected evidence
+|Shared code |Vitest covers station matching, safe departure links, expiry, duplicate confirmations and failed issuance. The coverage thresholds are 90% for lines, statements and functions and 85% for branches.
+|Holding page |Verify community links, keyboard navigation, saved theme, blocked storage and illustration proportions.
+|Demo |Select two adults and the connecting train. Verify the £43 flexible total and 43,000 simulated sats. Try expiry, reversing the route, identical stations and a failed issue.
+|Privacy |Inspect network and storage from search to completion. Journey details must stay out of requests, URLs, browser storage and analytics. Repeat after a refresh.
+|Issue ownership |Test first claim, invalid inputs, expiry at exactly 48 hours, renewal, owner release and an open pull request.
+|===
+
+=== Release checks
+
+Run `bun run bundle` after mobile or shared changes. This verifies JavaScript export. Check touch controls, text scaling and screen readers on real devices before declaring device support.
+
+For each issue, document the route, fixture, expected outcome, passing checks and any untested devices. Remove personal details and ticket references from screenshots. The demo screenshot in this guide comes from the desktop Playwright fare comparison.

@@ -1,0 +1,30 @@
+== Deployment
+
+The two Azure Static Web Apps use separate hostnames and static exports. The build selects the interactive experience when TRAINCRAFT_DEMO is set to 1. Neither deployment requires a customer database.
+
+[cols="2,2,2",options="header",stripes=even]
+|===
+|Azure app |Public host |Export
+|traincraft-website |thetraincraft.com and www.thetraincraft.com |web/out
+|traincraft-demo |demo.thetraincraft.com |web/out-demo
+|===
+
+=== Build and release
+
+. GitHub Actions checks the repository, bundles the mobile clients and tests both browser experiences. Pull requests need no Azure credentials.
+. On main, CI saves the tested website and demo as separate artefacts. The website deployment uses the production environment. A release check compares Azure's response with the tested HTML.
+. The demo uses a separate release from an authorised workstation. Install the Azure CLI and Static Web Apps CLI, sign in and confirm the intended subscription and resource group. Set AZURE_SUBSCRIPTION and AZURE_RESOURCE_GROUP for the session.
+
+[source,shell]
+----
+bun run build:demo
+bun run e2e:demo
+infra/deploy.sh demo
+curl -fsSL https://demo.thetraincraft.com/ | cmp - web/out-demo/index.html
+----
+
+The helper checks the canonical URL, retrieves the selected app's deployment token through Azure CLI and passes it to the deploy process. Keep shell tracing off. Never paste tokens into commits, terminal transcripts or issues.
+
+=== Verify and recover
+
+For a new domain, confirm that its DNS record points at the intended app, Azure reports the custom hostname ready and HTTPS validates. Verify both entry pages and run a sample search. For rollback, restore the previous tested export for that app or rebuild its last known good commit in a clean checkout. Recheck the public page before announcing recovery.

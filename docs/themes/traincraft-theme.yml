@@ -1,0 +1,80 @@
+extends: default
+font:
+  catalog:
+    merge: true
+    Noto Sans:
+      normal: GEM_FONTS_DIR/notosans-regular-subset.ttf
+      bold: GEM_FONTS_DIR/notosans-bold-subset.ttf
+      italic: GEM_FONTS_DIR/notosans-italic-subset.ttf
+      bold_italic: GEM_FONTS_DIR/notosans-bold_italic-subset.ttf
+page:
+  size: A4
+  margin: [22mm, 20mm, 22mm, 20mm]
+base:
+  font-family: Noto Sans
+  text-align: left
+  font-color: 172940
+  font-size: 10
+  line-height: 1.13
+heading:
+  font-color: 10233F
+  h2-font-size: 24
+  h3-font-size: 14
+  h3-font-color: 376810
+  margin-top: 12
+  margin-bottom: 8
+link:
+  font-color: 075D79
+table:
+  font-size: 9.5
+  border-color: CAD8DF
+  grid-color: CAD8DF
+  head:
+    background-color: 10233F
+    font-color: FFFFFF
+  body:
+    stripe-background-color: F0F6FA
+  cell:
+    padding: [4,6,4,6]
+title-page:
+  background-color: 0C1D35
+  align: left
+  title:
+    top: 10%
+    font-size: 34
+    font-color: 9DFF0A
+  subtitle:
+    font-size: 21
+    font-color: FFFFFF
+  authors:
+    font-color: DAEAFF
+  revision:
+    font-color: DAEAFF
+  logo:
+    top: 47%
+    align: center
+    image: image:../../assets/github-preview.png[pdfwidth=100%]
+header:
+  height: 16mm
+  line-height: 1
+  border-color: 96D72C
+  border-width: 1.2
+  font-size: 9
+  font-color: 345573
+  recto: &header
+    left:
+      content: '*TrainCraft*    /    ENGINEERING'
+    right:
+      content: 'PUBLIC     •     {revdate}'
+  verso: *header
+footer:
+  height: 16mm
+  border-color: D8E6EA
+  border-width: 0.5
+  font-size: 9
+  recto: &footer
+    left:
+      content: 'thetraincraft.com'
+    right:
+      content: '{page-number}   /   {page-count}'
+  verso: *footer

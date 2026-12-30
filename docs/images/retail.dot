@@ -1,0 +1,18 @@
+digraph retail {
+ graph [bgcolor="white",pad=0.15,nodesep=0.42,ranksep=0.46]
+ node [shape=box, style="rounded,filled",fontname="DejaVu Sans",fontsize=12,margin="0.2,0.13",color="#b0c6d6",fillcolor="#edf5fc",fontcolor="#10233f"]
+ edge [fontname="DejaVu Sans",fontsize=10,fontcolor="#18456a",color="#49748f",arrowsize=0.7]
+ device [label="Passenger device\nJourney and fare selection",fillcolor="#112540",fontcolor="white",color="#112540"]
+ signer [label="Optional Nostr signer\nPrivate key stays here"]
+ provider [label="Authorised retailer\nOrder, ticket and aftercare",fillcolor="#c6ff76",color="#71ae22"]
+ wallet [label="Lightning wallet\nPassenger authorises payment"]
+ rail [label="Rail systems\nInventory and fulfilment"]
+ settlement [label="Settlement partner\nReconciliation in GBP"]
+ {rank=same; signer;device}
+ {rank=same; wallet;provider}
+ signer -> device [label="  Sign-in proof  ",style=dashed]
+ device -> provider [label="  Fare request and booking",dir=both]
+ wallet -> provider [label="   Payment   "]
+ provider -> rail [dir=both]
+ provider -> settlement [dir=both]
+}

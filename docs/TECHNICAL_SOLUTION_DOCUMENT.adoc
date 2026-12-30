@@ -1,0 +1,29 @@
+= TrainCraft: Technical Solution Document
+TrainCraft contributors
+:revdate: 30 December 2026
+:doctype: book
+:toc:
+:toclevels: 2
+:toc-title: Engineering guide
+:chapter-signifier:
+:sectnums:
+:imagesdir: images
+:reproducible:
+
+include::SOLUTION_DESIGN.adoc[]
+
+include::DATA_MODEL.adoc[]
+
+include::INSTALLATION.adoc[]
+
+include::TESTING.adoc[]
+
+include::DEPLOYMENT.adoc[]
+
+include::SECURITY.adoc[]
+
+include::FAQS.adoc[]
+
+include::TERMS.adoc[]
+
+include::TROUBLESHOOTING.adoc[]

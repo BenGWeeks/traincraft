@@ -1,0 +1,37 @@
+== Installation and self-hosting
+
+Use Node.js 24, Bun 1.4.4 and Git. Run commands from the repository root in a POSIX shell. The static exports can run on any HTTPS file host. Local development needs no Azure, wallet or rail API credentials.
+
+=== Try the journey planner
+
+[source,shell]
+----
+git clone https://github.com/BenGWeeks/traincraft.git
+cd traincraft
+bun install --frozen-lockfile --ignore-scripts
+bun run dev:demo
+----
+
+Open http://localhost:3000[localhost on port 3000]. Stop the development server before building the static export. Use the following commands to serve a portable copy with Python 3.
+
+[source,shell]
+----
+bun run build:demo
+python3 -m http.server 8080 --bind 127.0.0.1 --directory web/out-demo
+----
+
+Open http://127.0.0.1:8080[the local static demo]. Copy the contents of the output directory to the root of a static site, including the underscore-prefixed assets. Keep the public licence files. A page reload should show a fresh journey search.
+
+=== Run the other clients
+
+[cols="2,4",options="header"]
+|===
+|Command |Purpose
+|`bun run dev` |Serve the public holding page locally instead of the demo.
+|`bun run build` |Export the public website into web/out.
+|`bun run mobile` |Start Expo. Choose an installed simulator or a compatible device.
+|===
+
+=== Publish an independent instance
+
+Review the canonical URL and preview metadata in web/app/layout.tsx, public links, attribution, contact routes and hosting configuration. Use your own DNS, deployment credentials and repository settings. The included Azure helper targets TrainCraft's own resources. A fork has no permission to use those resources or to sell rail tickets.

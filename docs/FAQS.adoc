@@ -1,0 +1,27 @@
+== Frequently asked questions
+
+=== Can I buy a ticket today?
+
+No. https://demo.thetraincraft.com[The demo] uses fictional services and prices. It cannot produce a payable invoice or a valid ticket. Use an authorised retailer for travel.
+
+=== Do I need to give my real name?
+
+The demo asks for no name. For live travel, the product, retailer and delivery method matter. Condition 5 of the https://www.nationalrail.co.uk/nrcot/[National Rail Conditions of Travel] distinguishes tickets that identify a passenger from tickets that can be transferred under specified conditions. https://www.nationalrail.co.uk/tickets-railcards-and-offers/ticket-types/season-tickets/season-tickets-terms-and-conditions/[Most season tickets require a photocard].
+
+TrainCraft's aim is to omit the field where possible. Where accurate passenger details are required, use them. A fictional name could prevent collection, travel or support.
+
+=== Why Bitcoin over Lightning?
+
+The project favours an alternative to government-issued currency. A wallet can pay the retailer peer to peer without a card processor. For comparison, https://stripe.com/gb/pricing[Stripe's published UK rate] of 1.5% plus 20p for standard UK cards would cost 95p on a £50 payment. Rates vary. Lightning can still involve routing, liquidity and conversion costs. The rail industry may require separate sterling settlement.
+
+=== Could I use the same Nostr identity on another instance?
+
+That is a proposal. A compatible signer could authorise separate requests to separate hosts using https://github.com/nostr-protocol/nips/blob/master/98.md[NIP-98]. Keep guest access available. Reusing an identity must never grant another host automatic access to a booking or ticket.
+
+=== Who handles support?
+
+The https://www.find-tender.service.gov.uk/Notice/120045-2026[public GBR notice] includes ongoing operation and post-sale support for changes, refunds and Delay Repay. It leaves general helpdesk staffing unclear. TrainCraft must agree escalation and support responsibilities with a retail partner before launch.
+
+=== Can I host my own copy?
+
+Yes. Follow the installation chapter and retain the code and data licences. Each operator needs permission for licensed feeds and live retail. TrainCraft has no government mandate and seeks no government funding.
