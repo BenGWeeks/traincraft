@@ -69,9 +69,34 @@ test("explains the project and its limits", async ({ page }) => {
   await expect(page.locator("#why")).toContainText(
     "£804 million including VAT",
   );
-  await expect(page.locator("#why")).toContainText("government funding");
+  await expect(page.locator("#why")).toContainText("taxpayer funding");
+  await expect(page.locator("#why")).toContainText("stop before payment");
+  await expect(page.locator("#why")).toContainText("does not sell tickets yet");
   await page.getByRole("link", { name: "For agents" }).click();
   await expect(page.locator("body")).toContainText("no public booking API");
+});
+
+test("sets out the five project principles in the approach section", async ({
+  page,
+}, info) => {
+  await page.goto("/#approach");
+  const approach = page.getByRole("region", { name: "Our approach" });
+  await expect(approach.getByRole("listitem")).toHaveCount(5);
+  await expect(approach.getByRole("heading", { level: 3 })).toHaveText([
+    "Open source",
+    "Privacy-first",
+    "Decentralised",
+    "Independent",
+    "Sound money",
+  ]);
+  await expect(approach).toContainText("searches stay on your device");
+  await expect(approach).toContainText("run your own copy");
+  await expect(approach).toContainText(
+    "alternative to government-issued money",
+  );
+  await page
+    .locator("#why")
+    .screenshot({ path: info.outputPath("approach.png") });
 });
 
 test("keeps the illustration in proportion as the screen changes", async ({

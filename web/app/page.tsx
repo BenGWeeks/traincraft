@@ -7,6 +7,32 @@ import { buttonVariants } from "../components/ui/button";
 
 const repository = "https://github.com/BenGWeeks/traincraft";
 const demo = "https://demo.thetraincraft.com";
+const principles = [
+  {
+    name: "Open source",
+    detail:
+      "Anyone can read the code, check how we compare fares and help improve TrainCraft.",
+  },
+  {
+    name: "Privacy-first",
+    detail:
+      "Your searches stay on your device and we don’t build a central database of passenger profiles.",
+  },
+  {
+    name: "Decentralised",
+    detail:
+      "You can run your own copy of TrainCraft without using our servers or creating an account with us.",
+  },
+  {
+    name: "Independent",
+    detail: "We don’t rely on government contracts or taxpayer funding.",
+  },
+  {
+    name: "Sound money",
+    detail:
+      "We’re building an alternative to government-funded software, paid for with an alternative to government-issued money.",
+  },
+];
 
 export default function Home() {
   if (process.env.TRAINCRAFT_DEMO === "1")
@@ -80,45 +106,85 @@ export default function Home() {
         </div>
         <div className="landscape mt-auto" aria-hidden="true" />
       </div>
-      <section id="why" className="bg-[#030712] text-white px-6 py-16 sm:py-24">
-        <div className="mx-auto max-w-3xl">
-          <h2 className="text-4xl sm:text-5xl tracking-tight font-bold">
-            Why we started
-          </h2>
-          <div className="mt-7 space-y-5 text-lg leading-relaxed text-slate-300">
-            <p>
-              The{" "}
-              <a href="https://www.find-tender.service.gov.uk/Notice/120045-2026">
-                Great British Railways tender
-              </a>{" "}
-              put the estimated maximum cost of its online ticket service at{" "}
-              <strong className="text-white">£804 million including VAT</strong>
-              . That covers up to ten years of building and running the service.
-              The buyer expects development to account for less than 5% of the
-              total.
-            </p>
-            <p>
-              We think we can build our own rail app together, without waiting
-              for a government contract or relying on government funding.
-            </p>
-            <p>
-              <a href={demo}>Try the interactive demo</a> in your browser or{" "}
-              <a href={demo + "/traincraft-demo.apk"}>
-                download the Android APK
-              </a>
-              . Both use fictional times and fares and stop before payment.
-            </p>
-            <p>
-              <a href={repository + "/issues/new?template=feature.md"}>
-                Share a journey
-              </a>{" "}
-              or{" "}
-              <a href={repository + "/issues?labels=ready"}>pick a feature</a>.
-            </p>
+      <section id="why" className="bg-[#030712] text-white">
+        <div className="mx-auto max-w-3xl px-6 py-16 sm:px-12 sm:py-20 lg:max-w-7xl">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 xl:gap-24">
+            <div>
+              <h2 className="text-4xl sm:text-5xl tracking-tight font-bold">
+                Why we started
+              </h2>
+              <div className="mt-7 space-y-5 text-lg leading-relaxed text-slate-300">
+                <p>
+                  The{" "}
+                  <a href="https://www.find-tender.service.gov.uk/Notice/120045-2026">
+                    Great British Railways tender
+                  </a>{" "}
+                  put the estimated maximum cost of its online ticket service at{" "}
+                  <strong className="text-white">
+                    £804 million including VAT
+                  </strong>
+                  . That covers up to ten years of building and running the
+                  service. The buyer expects development to account for less
+                  than 5% of the total.
+                </p>
+                <p>
+                  We think passengers, railway staff and developers can build an
+                  alternative together, starting with the journeys we know.
+                </p>
+                <p>
+                  <a href={demo}>Try the interactive demo</a> in your browser or{" "}
+                  <a href={demo + "/traincraft-demo.apk"}>
+                    download the Android APK
+                  </a>
+                  . Both use fictional times and fares and stop before payment.
+                </p>
+                <p>
+                  Ever wondered if you can take the next train when you miss a
+                  connection?{" "}
+                  <a href={repository + "/issues/new?template=feature.md"}>
+                    Share a journey
+                  </a>{" "}
+                  or{" "}
+                  <a href={repository + "/issues?labels=ready"}>
+                    pick a feature
+                  </a>
+                  .
+                </p>
+              </div>
+            </div>
+            <section
+              id="approach"
+              aria-labelledby="approach-heading"
+              className="scroll-mt-8"
+            >
+              <h2
+                id="approach-heading"
+                className="text-4xl sm:text-5xl tracking-tight font-bold"
+              >
+                Our approach
+              </h2>
+              <ul className="mt-7" role="list">
+                {principles.map(({ name, detail }) => (
+                  <li
+                    key={name}
+                    className="relative pl-8 pb-5 last:pb-0 before:absolute before:left-[7px] before:top-3 before:-bottom-3 before:w-0.5 before:bg-brand/40 last:before:hidden"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="absolute left-0 top-1.5 size-4 rounded-full border-[3px] border-brand bg-gray-950"
+                    />
+                    <h3 className="text-lg font-bold tracking-tight">{name}</h3>
+                    <p className="mt-1 leading-relaxed text-slate-300">
+                      {detail}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </section>
           </div>
-          <p className="mt-9 border-t border-white/15 pt-6 text-sm leading-relaxed text-slate-400">
-            TrainCraft is independent and does not sell tickets yet. We plan to
-            accept Bitcoin only at launch, via the Lightning Network.
+          <p className="mt-10 border-t border-white/15 pt-6 text-sm leading-relaxed text-slate-400">
+            TrainCraft does not sell tickets yet. We plan to accept Bitcoin only
+            at launch, via the Lightning Network.
             <a href="/llms.txt" className="mt-4 block w-fit min-[500px]:hidden">
               For agents
             </a>
