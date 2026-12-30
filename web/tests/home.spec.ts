@@ -1,4 +1,20 @@
 import { test, expect } from "@playwright/test";
+
+test("offers the journey demo in the header at every screen size", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.evaluate(() => document.fonts.ready);
+  const demo = page.locator("header").getByRole("link", { name: "Try demo" });
+  await expect(demo).toHaveAttribute("href", "https://demo.thetraincraft.com");
+  for (const width of [320, 375, 380, 390, 499, 500, 640, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 680 });
+    await expect(demo).toBeInViewport({ ratio: 1 });
+    await expect(page.getByRole("switch")).toBeInViewport({ ratio: 1 });
+    await expect(page.getByRole("link", { name: "For agents" })).toBeVisible();
+  }
+});
+
 test("invites visitors to the public repository", async ({ page }, info) => {
   await page.goto("/");
   await expect(

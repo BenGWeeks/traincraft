@@ -6,6 +6,7 @@ import Image from "next/image";
 import { buttonVariants } from "../components/ui/button";
 
 const repository = "https://github.com/BenGWeeks/traincraft";
+const demo = "https://demo.thetraincraft.com";
 
 export default function Home() {
   if (process.env.TRAINCRAFT_DEMO === "1")
@@ -17,28 +18,35 @@ export default function Home() {
   return (
     <main>
       <div className="hero relative isolate flex min-h-svh flex-col overflow-hidden">
-        <header className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-6 sm:px-12 sm:py-9">
-          <div className="flex items-center gap-2 text-xl font-bold tracking-[-0.055em] sm:gap-3 sm:text-3xl">
+        <header className="mx-auto flex w-full max-w-7xl items-center justify-between px-3 py-6 min-[380px]:px-4 sm:px-12 sm:py-9">
+          <div className="flex items-center gap-2 text-xl font-bold tracking-[-0.055em] max-[380px]:text-base sm:gap-3 sm:text-3xl">
             <Image
               src="/mark.svg"
               width={42}
               height={42}
               alt=""
-              className="size-9 sm:size-11"
+              className="size-9 max-[380px]:size-8 sm:size-11"
             />
             TrainCraft
           </div>
-          <nav className="flex items-center gap-3 sm:gap-7">
+          <nav className="flex items-center gap-2 min-[380px]:gap-3 sm:gap-7">
             <a
-              className="text-xs sm:text-sm font-semibold hover:underline underline-offset-4"
+              className="hidden min-[500px]:inline text-xs sm:text-sm font-semibold hover:underline underline-offset-4"
               href="/llms.txt"
             >
               For agents
             </a>
-            <span className="flex items-center gap-2 rounded-full border border-slate-900/15 bg-white/50 px-3 py-1.5 text-xs font-semibold sm:text-sm max-[460px]:hidden dark:border-white/20 dark:bg-white/5">
-              <span className="size-2 rounded-full bg-brand ring-1 ring-lime-700/40" />
-              Coming soon
-            </span>
+            <a
+              href={demo}
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-brand px-3 text-sm font-bold text-brand-foreground hover:bg-brand-hover focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-slate-900 dark:focus-visible:outline-brand sm:px-5"
+            >
+              Try demo
+              <ArrowUpRight
+                size={17}
+                aria-hidden="true"
+                className="max-[380px]:hidden"
+              />
+            </a>
             <ThemeToggle />
           </nav>
         </header>
@@ -94,10 +102,8 @@ export default function Home() {
               for a government contract or relying on government funding.
             </p>
             <p>
-              <a href="https://demo.thetraincraft.com">
-                Try the interactive demo
-              </a>{" "}
-              with sample fares and a final trip review.{" "}
+              <a href={demo}>Try the interactive demo</a> with sample fares and
+              a final trip review.{" "}
               <a href={repository + "/issues/new?template=feature.md"}>
                 Share a journey
               </a>{" "}
@@ -108,6 +114,9 @@ export default function Home() {
           <p className="mt-9 border-t border-white/15 pt-6 text-sm leading-relaxed text-slate-400">
             TrainCraft is independent and does not sell tickets yet. We plan to
             accept Bitcoin only at launch, via the Lightning Network.
+            <a href="/llms.txt" className="mt-4 block w-fit min-[500px]:hidden">
+              For agents
+            </a>
           </p>
         </div>
       </section>
