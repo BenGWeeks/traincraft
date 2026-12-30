@@ -11,7 +11,6 @@
     --stone:#47687a;
     --windows:#ffdb85;
     --coach:#e0ebe4;
-    --stripe:#9dff0a;
     --trunk:#081626;
     --ridge:#355b70;
     --distant:#264854;
@@ -47,7 +46,7 @@
    <path fill="#143362" d="M0 0h183v32H0z"/>
    <rect width="180" height="27" rx="3" fill="var(--coach, #fffbea)"/>
    <path fill="url(#windows)" d="M18 0h144v19H18z"/>
-   <path fill="var(--stripe, #da482b)" d="M0 18h180v7H0zM6 4h9v22H6zm159 0h9v22h-9z"/>
+   <path fill="#da482b" d="M0 18h180v7H0zM6 4h9v22H6zm159 0h9v22h-9z"/>
    <path fill="#193352" d="M7 6h7v9H7zm159 0h7v9h-7z"/>
   </g>
   <g id="tree"><path d="M0 0v-66" stroke="var(--trunk, #224e58)" stroke-width="6"/><path d="m-22-19 14-26h-9L0-89l17 44H9l15 26z" fill="currentColor"/></g>
@@ -79,7 +78,7 @@
     </g>
     <path fill="#163458" d="M0 26Q2 21 28 6Q39 0 57 0H180v32H12z"/>
     <path fill="var(--coach, #fffbea)" d="M1 23Q37 0 54 0h123v27H5z"/>
-    <path fill="var(--stripe, #df482a)" d="M10 18h167v7H0zM52 4h10v22H52z"/>
+    <path fill="#df482a" d="M10 18h167v7H0zM52 4h10v22H52z"/>
     <path fill="#123156" d="M14 15Q33 3 42 3h10L38 15zM53 6h8v9h-8z"/>
     <path fill="url(#windows)" d="M71 0h91v17H71z"/>
     <path fill="#ffb632" d="M0 25q0-5 13-9h14L16 27H4z"/>
