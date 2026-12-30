@@ -1,0 +1,46 @@
+# Where Trainline gets its data and what TrainCraft can use
+
+Great Britain • 30 December 2026
+
+Trainline combines multiple sources. We can build an independent, open-source interface and use industry data directly. Commercial rights to sell tickets are a separate decision.
+
+| Need | Evidence | TrainCraft approach |
+| --- | --- | --- |
+| Station names and three-letter codes | [davwheat's directory](https://github.com/davwheat/uk-railway-stations) includes GB stations and CRS codes. | The prototype bundles a [downloadable name and code index](../shared/data/stations.json). No network requests as you type. |
+| Planned services | [Trainline's journey planner](https://www.thetrainline.com/journey-planner) identifies National Rail as its GB timetable source. [RDG timetable data](https://www.raildeliverygroup.com/our-services/essential-services/rail-data/timetable-data.html) describes the schedules available to developers. | For independent planning, obtain timetables and build a routing index. Account for service calendars, exceptions, station transfers and minimum interchange times. |
+| Live running | [National Rail names Trainline as a Darwin user](https://www.nationalrail.co.uk/developers/darwin-data-feeds/). Darwin combines operator information and Network Rail locations. | Start with the public JSON Live Departure Board for platform, timing, delay and cancellation information. Prefer this to integrating each train company individually. |
+| Pricing and validity | Train operators supply [fares, timetable and routeing information through RDG](https://www.raildeliverygroup.com/our-services/essential-services/real-time-train-journey-information.html). [Weekly fares](https://raildata.org.uk/dataProduct/P-03ed70e9-cc9d-45f3-949b-45adffc70791/overview) and [route validity](https://www.raildeliverygroup.com/our-services/essential-services/rail-data/routeing-guide-data.html) are distinct inputs. | An advertised fare does not prove availability on a train. Validate time, route, operator and discount restrictions and obtain bookable inventory before quoting a guaranteed price. |
+| Inventory and sales | [Trainline describes its carrier partnerships](https://www.trainlinegroup.com/what-we-do/business-model/) and [selling on UK operators' behalf](https://www.trainlinegroup.com/what-we-do/). These sources do not disclose every production feed. | Compare a retailer handoff, a contracted provider and independent retail. Never use private website endpoints as a public API. |
+
+## Is Darwin open?
+
+**Yes, the data feeds are open for registration.** Access is authenticated and subject to licence terms. National Rail provides the [public JSON interface documentation](https://realtime.nationalrail.co.uk/LDBWS/docs/documentation.html). Public access to the data says nothing about access to Darwin's source code.
+
+1. Register at the [Rail Data Marketplace](https://raildata.org.uk/), choose the public Live Departure Board JSON product and check its current licence, rate limits and charges. National Rail lists free XML push and specific SOAP allowances on its [Darwin page](https://www.nationalrail.co.uk/developers/darwin-data-feeds/). Do not apply the SOAP quota to JSON.
+2. Subscribe under the amended NRE Open Government Licence. Follow attribution, branding and freshness requirements. Keep credentials on the server and outside Git.
+3. Test a board for CBG filtered to KGX. Show when data was generated and distinguish delayed, cancelled, unknown and unavailable services. Keep the external board as a fallback when the feed fails.
+
+## Selling tickets
+
+- **Current prototype.** Open National Rail's public passenger pages with a chosen route. No partner relationship, sales commission, payment collection or ticket issuing is assumed.
+- **Partner route.** [Trainline Partner Solutions Global API](https://tps.thetrainline.com/our-products/global-api/) offers inventory, booking, changes and refunds. [Affiliate and white-label programmes](https://www.thetrainline.com/about-us/partnerships) are separate options. Confirm onboarding, permitted uses, merchant of record, support responsibilities, costs and accreditation coverage before building checkout.
+- **Independent route.** Review [RDG third-party licences](https://www.raildeliverygroup.com/our-services/retail-commercial/how-to-become-a-retailer/third-party-licences.html) and [accredited ticket issuing systems](https://www.raildeliverygroup.com/our-services/fares-and-ticketing/rdg-accreditation.html). Agree the scope of accreditation for the chosen system and channels, including reservations, fulfilment, refunds and settlement.
+- **Important constraint.** [National Rail's Online Journey Planner licence guidance](https://www.nationalrail.co.uk/developers/online-journey-planner-data-feeds/) prohibits using its RTJP web service alongside website ticket retailing. Opening the public passenger page is a different operation. For integrated sales, obtain a planner licensed for that use or build one from appropriately licensed inputs.
+
+## Station database provenance
+
+The [published index](../shared/data/stations.json) contains the stationName and crsCode columns from [davwheat/uk-railway-stations at c7e9e73](https://github.com/davwheat/uk-railway-stations/blob/c7e9e736aeb443fc0102ea2c3732102e4b570fe6/stations.csv), keyed by CRS. Credit also goes to [Trainline EU and its sources](https://github.com/trainline-eu/stations#licence) including OpenStreetMap contributors, SNCF OpenData, GeoNames, Digitraffic.fi, OpenTransportData.swiss and admin.ch. This derivative database is available under [ODbL 1.0](../shared/data/ODbL.txt). Its presence in the directory does not guarantee a station has a current service.
+
+## How a ticket sale would work
+
+[Trainline describes its agency model](https://www.thetrainline.com/terms/information-about-services-and-search-ranking). The passenger books through Trainline, which acts on behalf of the operator and earns commission. The accredited system [submits sales for industry settlement](https://www.raildeliverygroup.com/our-services/fares-and-ticketing/rdg-accreditation/accreditation-guidance.html). A journey spanning several operators does not require a second retail purchase from each one.
+
+**Our preferred first investigation** is one accredited provider that can handle inventory, fulfilment and aftersales for the products it covers. That could mean zero direct integrations with individual train companies. Establish which party is the authorised retailer, who collects the money, whether the agreement allows a Lightning-only checkout and how to fund refunds and settle in GBP. No such agreement is in place.
+
+For an independent retailer, consult the September 2026 Third Party Investor Licence template linked on [RDG's licence page](https://www.raildeliverygroup.com/our-services/retail-commercial/how-to-become-a-retailer/third-party-licences.html).
+
+- **Schedule 1** lists 23 operators under one agency arrangement. RDG says the list can change. Confirm current membership, product exclusions and retail channels. The 14 sites being consolidated by GBR are a different count.
+- **Settlement of Revenues, paragraphs 13.2–13.8 and 13.12**, describes interim collections normally totalling 70% of a historical settlement amount, split across the scheduled interim payments. Rail Settlement Plan reconciles cleared sales less accepted refunds and the agent's fee, plus applicable service and fulfilment charges. Prior interim payments reduce the balance. RSP collects the amounts due by Direct Debit from the retailer's UK sterling bank account. Use the signed agreement for actual dates and amounts.
+- **[Security before a pilot](https://www.raildeliverygroup.com/our-services/retail-commercial/how-to-become-a-retailer/settlement-and-bonding.html)** includes a mandate and a bond, guarantee or equivalent security. RDG says security typically represents six to eight weeks of sales.
+
+Passenger payment and industry settlement are separate. The public terms do not establish that a Bitcoin-only checkout would be accepted. The [offline simulation](../shared/checkout.ts) has no real invoice, exchange rate or authority to issue tickets. Payment confirmation starts the fulfilment step. Late settlement or fulfilment failure leads to refund review.

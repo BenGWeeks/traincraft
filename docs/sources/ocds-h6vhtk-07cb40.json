@@ -1,0 +1,2017 @@
+{
+    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07cb40",
+    "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+    },
+    "publishedDate": "2026-12-17T18:41:05Z",
+    "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+    "version": "1.1",
+    "extensions": [
+        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+    ],
+    "packages": [
+        "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07cb40"
+    ],
+    "records": [
+        {
+            "ocid": "ocds-h6vhtk-07cb40",
+            "releases": [
+                {
+                    "ocid": "ocds-h6vhtk-07cb40",
+                    "buyerID": [],
+                    "id": "115137-2026",
+                    "tag": [
+                        "tender"
+                    ],
+                    "date": "2026-12-04T13:18:10Z",
+                    "initiationType": "tender",
+                    "parties": [
+                        {
+                            "name": "DFT OPERATOR LIMITED",
+                            "id": "GB-PPON-PXPM-5448-GHBZ",
+                            "identifier": {
+                                "scheme": "GB-PPON",
+                                "id": "PXPM-5448-GHBZ"
+                            },
+                            "address": {
+                                "streetAddress": "Waterloo General Office 2nd Floor",
+                                "locality": "London",
+                                "postalCode": "SE1 8SW",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI45"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@dftoperator.co.uk"
+                            },
+                            "roles": [
+                                "buyer"
+                            ],
+                            "details": {
+                                "classifications": [
+                                    {
+                                        "scheme": "UK_CA_TYPE",
+                                        "id": "publicAuthoritySubCentralGovernment",
+                                        "description": "Public authority - sub-central government"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "name": "Department for Transport",
+                            "id": "GB-PPON-PLTC-5358-LTWZ",
+                            "identifier": {
+                                "scheme": "GB-PPON",
+                                "id": "PLTC-5358-LTWZ"
+                            },
+                            "address": {
+                                "streetAddress": "33 Horseferry Road",
+                                "locality": "London",
+                                "postalCode": "SW1P 4DR",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI32"
+                            },
+                            "contactPoint": {
+                                "email": "mycommercial@dft.gov.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Oversight of the project."
+                        },
+                        {
+                            "name": "NETWORK RAIL INFRASTRUCTURE LIMITED",
+                            "id": "GB-PPON-PNZN-9524-VCQJ",
+                            "identifier": {
+                                "scheme": "GB-PPON",
+                                "id": "PNZN-9524-VCQJ"
+                            },
+                            "address": {
+                                "streetAddress": "Waterloo General Office",
+                                "locality": "London",
+                                "postalCode": "SE1 8SW",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI45"
+                            },
+                            "contactPoint": {
+                                "email": "rsc&pprocurementoperations@networkrail.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor and evaluator."
+                        }
+                    ],
+                    "buyer": {
+                        "id": "GB-PPON-PXPM-5448-GHBZ",
+                        "name": "DFT OPERATOR LIMITED"
+                    },
+                    "tender": {
+                        "id": "DFTO 069/25",
+                        "legalBasis": {
+                            "id": "2023/54",
+                            "scheme": "UKPGA",
+                            "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                        },
+                        "title": "Great British Railways Online Retail Procurement",
+                        "description": "Scope\nThis procurement is being conducted by DfT Operator Limited (DFTO) on the basis described in this notice and in the accompanying documents.\nDFTO is working with train operators and Network Rail to lay the foundations for Great British Railways (GBR) – working together to deliver a better railway for everyone in Britain.\nGBR Online Retail is a key pillar of the Fares, Ticketing and Retail (FTR) Programme making rail easier to buy and use.  Across Great Britain we are driving forward a series of projects that are transforming rail fares and how passengers buy and use their tickets. Reforming fares, simpler ticketing, and expanding digital and tap in tap out payment options will lay the foundations for GBR to deliver a better service for passengers, with ticket retail being a core part of the delivery of passenger services.\nGBR Online Retail is an opportunity to reshape how passengers buy and use rail. By making planning and booking travel simpler and more accessible, we will encourage more people to choose rail, working alongside a thriving and innovative retail market.\nA unified GBR website and app will create a trusted place to plan, book and manage journeys. This will give passengers access to the information, guidance and reassurance they need before, during and after travel, making rail easier to use and giving people confidence at every stage of their journey.\nProject Description\nGBR Online Retail is part of a wider transformation within GBR.uk Passenger Experience (Web and App) aiming to reshape how passengers buy and use rail and to deliver this core part of GBR’s passenger services mandate.\nThe GBR Online Retail project will help to make travel simple, accessible and reliable. It will remove barriers, reduce uncertainty and make travelling by rail feel easier, more intuitive and more connected than ever before.\nA unified GBR.uk Passenger Experience will be created that:\n• Simplifies the customer experience, creating the opportunity to increase revenue\n• Realises cost efficiencies from reduction in duplication of websites and apps across DFTO operator brands\n• Gives passengers clearer, more reliable travel information and improved support when they need it most, including after their journey.\n• Supports wider FTR initiatives (e.g. fares reform, Delay Repay, Railcards).\nGBR Online Retail will operate within a fair and open retail market, designed to foster real improvements for passengers and taxpayers, including innovation in customer service, wider ticketing availability and diverse options to support digital journeys.\nCore Scope of Delivery\nTo deliver this project, DFTO is procuring a managed service, encompassing three distinct but highly integrated core components, and any additional related or complementary scope that is required for the delivery of the GBR Online Retail project. The successful supplier will be expected to deliver, host, and maintain the services listed below:\nPassenger-Facing Channels (Web & Mobile Apps)\n• A best-in-class e-commerce website and native mobile applications (iOS and Android).\n• This front-end must deliver an uncompromisingly fast & frictionless, highly accessible, and intuitive customer experience, abstracting the complexity of rail ticketing into a simple, trusted interface.\nThe Enterprise Integration Layer\n• A scalable, cloud-native API Gateway and integration control plane.\n• This layer acts as the architectural bridge, decoupling the front-end channels from the back-end engine. Importantly, this component will also serve as a foundational asset for the wider GBR enterprise, designed to seamlessly link out to other external systems, shared services, and future GBR digital projects (such as CRM and Delay Repay).\nCore Retail & Ticketing Engine (TIS)\n• The back-end transactional and business-logic core, comprising a Rail Delivery Group Accredited Ticket Issuing System (TIS), product & fare algorithms, customer account management and booking fulfilment.\n• This engine will handle the complex operational logic of the GBUK rail network, capable of processing high-volume, network-wide transactions with absolute reliability.\nPhasing\nIt is currently envisaged that there would be two phases of work under the GBR Online Retail project, both of which are covered by the scope of this procurement:\nPhase 1 Initial Operating Capability (non-exhaustive):\n• Ticket retailing and associated services (purchase, fulfilment across paper/Barcode/ITSO, seat & cycle reservations, Passenger Assist).\n• Journey planning with clear pricing, comparison and best fare guidance.\n• Live service information including disruption and future travel advice.\n• Post-sale customer support (changes, refunds, Delay Repay).\nPhase 2 Full Operating Capability: TOC integration\nTOC integration - post-launch phased integration of capabilities across all publicly owned train operating companies (TOCs). Beyond Phase 1, GBR may expect the solution to be continually developed and enhanced based on a roadmap that is agreed with GBR and regularly updated based on customer and market needs. It is anticipated that this may see the phase-out of some services and their replacement with new capabilities.\nProject Objectives\nGBR Online Retail will serve as the direct digital sales channel for GBR, supporting the FTR Programme's objectives by delivering a streamlined, accessible, and inclusive ticketing experience. Passengers will benefit from choice and innovation, with simplified ticketing across digital and physical formats, and personalised journey information. The platform is designed to integrate Railcards, concessions, and support services, ensuring inclusivity from launch.\nGBR's ticketing website will replace the existing 14 train operator company websites and apps into one - with the previous websites and apps ceasing to function. The solution will integrate with industry initiatives such as Fares Reform and Delay Repay, accelerate new product development, and support innovative customer propositions.\nKey outcomes include a trusted one-stop shop for tickets, best price guarantees, seamless support, and a unified customer experience. For the rail industry, benefits include lower operational costs, increased brand impact, and a platform that drives innovation and competitiveness. The approach emphasises continuous improvement, data-driven customer insights, and rapid response to market opportunities. Hooks will be built in to enable the use of Machine Learning and Artificial Intelligence.\nConfidentiality Agreement\nInterested suppliers must enter into and sign a Confidentiality Agreement with DFTO before any procurement documents are released to them. A copy of the Confidentiality Agreement can be found on the Delta eSourcing platform. Interested suppliers should send their company and contact details to DFTO via the Delta eSourcing Message Centre, as described in the Delta eSourcing platform, and a populated Confidentiality Agreement will be sent to them via DocuSign.\nUpon submission of the completed Confidentiality Agreement, access shall be granted to the procurement documents which outline the project scope and key timelines, including the formal next steps in the procurement process.\nPublication of this notice does not bind DFTO or its subsidiaries, or any related person, in any way regarding the subject matter of this notice and it is possible that no resulting contract will be awarded.\nDFTO expressly reserves the right to amend details of the scope, requirements, contract duration, start and end dates, or any other matter, detailed within this notice. In no circumstances will DFTO be liable for any costs incurred by any person participating (or considering participating) in this procurement procedure.\nNovation or Assignment\nDFTO is acting on its own behalf and also on behalf of GBR and all TOCs (current and future) and the conduct of this procurement process, the right to award the contract, or the contract itself (once awarded) may be transferred, novated or assigned by DFTO to GBR (and / or to any one or more of the TOCs) as best aligns (in the absolute discretion of DFTO) with the structure of the future publicly owned railway. In this notice, “GBR” means the new arm’s length body expected to be set up under primary legislation to be responsible for rail services and infrastructure in Great Britain, and “TOC” means a train operating company that provides, for the time being, railway passenger services and is under the public ownership (direct or indirect) of DFTO, GBR and/or the Secretary of State for Transport (as the case may be).\nContract length\nAn initial term of five (5) years from the contract commencement date plus one further potential extension of three (3) years and two further extensions of one (1) year each. Totalling a potential maximum contract length of ten (10) years.\nContract value (Estimated)\nThe contract value stated in this notice is an indicative estimated value only, based on the total potential contract length of up to ten years inclusive of all contract extensions and any requirements or services marked as could requirements or optional. This is the maximum total value of the contract; the Contracting Authority will look at all combinations of solutions to ensure the best value product is secured for the passenger. \nNote that any development cost element of the resultant contract is expected to be less than 5% of the total contract value; the remainder of the contract would be operational costs.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://dfto.delta-esourcing.com/tenders/UK-UK-London:-Tickets./A6USZFRFR6\nTo respond to this opportunity, please click here: \nhttps://dfto.delta-esourcing.com/respond/A6USZFRFR6",
+                        "status": "active",
+                        "items": [
+                            {
+                                "id": "1",
+                                "additionalClassifications": [
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "22459000",
+                                        "description": "Tickets"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "30144400",
+                                        "description": "Automatic fare collection"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "34980000",
+                                        "description": "Transport tickets"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "48000000",
+                                        "description": "Software package and information systems"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "63512000",
+                                        "description": "Sale of travel tickets and package tours services"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "72230000",
+                                        "description": "Custom software development services"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "72250000",
+                                        "description": "System and support services"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "72260000",
+                                        "description": "Software-related services"
+                                    }
+                                ],
+                                "relatedLot": "1"
+                            }
+                        ],
+                        "value": {
+                            "amountGross": 804000000,
+                            "amount": 670000000,
+                            "currency": "GBP"
+                        },
+                        "procurementMethod": "selective",
+                        "procurementMethodDetails": "Competitive flexible procedure",
+                        "procedure": {
+                            "features": "Competitive flexible procedure under sections 19 and 20 of the Procurement Act 2023.\nDFTO currently anticipates that the procedure will include: \nSignature of a Confidentiality Agreement by both parties before release of any procurement documentation to an interested supplier or group of suppliers (referred to as a  “Candidate” at this stage);\nInvitation to Participate stage to shortlist Candidates with Procurement Specific Questionnaire (PSQ) and Conditions of Participation., \nThe PSQ and the conditions of participation within are designed to assess responses and down select the most suitable Candidates. Candidate selection will include scored questions regarding technical ability.\nThe top four (4) ranking Candidates, achieving at least the minimum threshold score of 72% (including a minimum score of 6 out of 10 for each individual technical question) for the technical questions (B1 to B5 in Part 3B) of the ITP PSQ and who pass all other conditions within the PSQ, including conditions of participation, will be shortlisted to participate in the invitation to negotiate (ITN) stage. Where a lower number of Candidates meets those levels (achieving at least minimum threshold scores and passing all other conditions), that lower number will be shortlisted.\nIn the event of a scoring tie, where determination of fourth place cannot be separated by score, all Candidates included in that tie (along with the Candidate(s), if any, ranked above that) will be shortlisted.\nInvitation to Negotiate stage for shortlisted Candidates (then referred to as “Bidders”) with an initial bid submission and clarification phase and then an anticipated best and final offer (BAFO) phase, prior to governance, award and mobilisation. The ITN stage will focus on each Bidder’s technical solution (quality) submission, social value commitments and pricing submission.\nIt is currently anticipated by DFTO that initial bid submissions will be used only for the purposes of informing discussions during the clarification phase, and that these will not be formally evaluated or scored and, accordingly, there will be no down-selection of Bidders ahead of BAFO. However, DFTO reserves the right to change this approach, for example where there are a greater number of Bidders than anticipated due to a tie in PSQ scoring. The approach will be confirmed in the ITN, when that is issued. \nEach of the evaluation and award criteria, and the steps and timings for the procedure, are subject to refinement prior to ITN launch. \nFurther details can be found within the ITP or subsequently the ITN Part 1 - instructions. clarifications and/ or negotiations may be made on technical solution (quality), pricing and contract submissions. BAFO submissions shall be assessed utilising a comprehensive evaluation process to determine the Most Advantageous Tender (MAT).\nThe governance, award and contract mobilisation phase will commence on the selection of the preferred Bidder."
+                        },
+                        "mainProcurementCategory": "services",
+                        "aboveThreshold": true,
+                        "submissionMethodDetails": "https://dfto.delta-esourcing.com/respond/A6USZFRFR6",
+                        "submissionTerms": {
+                            "electronicSubmissionPolicy": "allowed",
+                            "languages": [
+                                "en"
+                            ]
+                        },
+                        "expressionOfInterestDeadline": "2027-01-18T12:00:00+00:00",
+                        "enquiryPeriod": {
+                            "endDate": "2026-12-10T00:00:00+00:00"
+                        },
+                        "awardPeriod": {
+                            "endDate": "2027-09-30T23:59:59+01:00"
+                        },
+                        "lots": [
+                            {
+                                "id": "1",
+                                "status": "active",
+                                "value": {
+                                    "amountGross": 804000000,
+                                    "amount": 670000000,
+                                    "currency": "GBP"
+                                },
+                                "awardCriteria": {
+                                    "criteria": [
+                                        {
+                                            "type": "quality",
+                                            "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                            "description": "Quality",
+                                            "numbers": [
+                                                {
+                                                    "number": 50,
+                                                    "weight": "percentageExact"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "price",
+                                            "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                            "description": "Price",
+                                            "numbers": [
+                                                {
+                                                    "number": 30,
+                                                    "weight": "percentageExact"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "quality",
+                                            "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                            "description": "Social value",
+                                            "numbers": [
+                                                {
+                                                    "number": 20,
+                                                    "weight": "percentageExact"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "suitability": {
+                                    "sme": true
+                                },
+                                "contractPeriod": {
+                                    "startDate": "2027-09-30T00:00:00+01:00",
+                                    "endDate": "2032-09-29T23:59:59+01:00",
+                                    "maxExtentDate": "2037-09-29T23:59:59+01:00"
+                                },
+                                "hasRenewal": true,
+                                "renewal": {
+                                    "description": "Contract to be extendable by one period of up to three (3) years plus a further two periods of up to one (1) year each, subject to a total term not exceeding ten (10) years."
+                                },
+                                "description": null
+                            }
+                        ],
+                        "documents": [
+                            {
+                                "id": "conflictOfInterest",
+                                "documentType": "conflictOfInterest",
+                                "description": "Not published"
+                            },
+                            {
+                                "id": "115137-2026",
+                                "documentType": "tenderNotice",
+                                "noticeType": "UK4",
+                                "description": "Tender notice on Find a Tender",
+                                "url": "https://www.find-tender.service.gov.uk/Notice/115137-2026",
+                                "datePublished": "2026-12-04T13:18:10Z",
+                                "format": "text/html"
+                            }
+                        ]
+                    },
+                    "language": "en",
+                    "extensions": [
+                        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_performance_failures_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+                        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+                    ]
+                },
+                {
+                    "buyerID": [],
+                    "id": "120045-2026",
+                    "tag": [
+                        "tenderUpdate"
+                    ],
+                    "date": "2026-12-17T18:41:04Z",
+                    "initiationType": "tender",
+                    "ocid": "ocds-h6vhtk-07cb40",
+                    "parties": [
+                        {
+                            "name": "DFT OPERATOR LIMITED",
+                            "id": "GB-PPON-PXPM-5448-GHBZ",
+                            "identifier": {
+                                "scheme": "GB-PPON",
+                                "id": "PXPM-5448-GHBZ"
+                            },
+                            "address": {
+                                "streetAddress": "Waterloo General Office 2nd Floor",
+                                "locality": "London",
+                                "postalCode": "SE1 8SW",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI45"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@dftoperator.co.uk"
+                            },
+                            "roles": [
+                                "buyer"
+                            ],
+                            "details": {
+                                "classifications": [
+                                    {
+                                        "scheme": "UK_CA_TYPE",
+                                        "id": "publicAuthoritySubCentralGovernment",
+                                        "description": "Public authority - sub-central government"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "name": "Department for Transport",
+                            "id": "GB-PPON-PLTC-5358-LTWZ",
+                            "identifier": {
+                                "scheme": "GB-PPON",
+                                "id": "PLTC-5358-LTWZ"
+                            },
+                            "address": {
+                                "streetAddress": "33 Horseferry Road",
+                                "locality": "London",
+                                "postalCode": "SW1P 4DR",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI32"
+                            },
+                            "contactPoint": {
+                                "email": "mycommercial@dft.gov.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Oversight of the project."
+                        },
+                        {
+                            "name": "NETWORK RAIL INFRASTRUCTURE LIMITED",
+                            "id": "GB-PPON-PNZN-9524-VCQJ",
+                            "identifier": {
+                                "scheme": "GB-PPON",
+                                "id": "PNZN-9524-VCQJ"
+                            },
+                            "address": {
+                                "streetAddress": "Waterloo General Office",
+                                "locality": "London",
+                                "postalCode": "SE1 8SW",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI45"
+                            },
+                            "contactPoint": {
+                                "email": "rsc&pprocurementoperations@networkrail.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor and evaluator."
+                        }
+                    ],
+                    "buyer": {
+                        "id": "GB-PPON-PXPM-5448-GHBZ",
+                        "name": "DFT OPERATOR LIMITED"
+                    },
+                    "tender": {
+                        "id": "DFTO 069/25",
+                        "legalBasis": {
+                            "id": "2023/54",
+                            "scheme": "UKPGA",
+                            "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                        },
+                        "title": "Great British Railways Online Retail Procurement",
+                        "description": "Scope\nThis procurement is being conducted by DfT Operator Limited (DFTO) on the basis described in this notice and in the accompanying documents.\nDFTO is working with train operators and Network Rail to lay the foundations for Great British Railways (GBR) – working together to deliver a better railway for everyone in Britain.\nGBR Online Retail is a key pillar of the Fares, Ticketing and Retail (FTR) Programme making rail easier to buy and use.  Across Great Britain we are driving forward a series of projects that are transforming rail fares and how passengers buy and use their tickets. Reforming fares, simpler ticketing, and expanding digital and tap in tap out payment options will lay the foundations for GBR to deliver a better service for passengers, with ticket retail being a core part of the delivery of passenger services.\nGBR Online Retail is an opportunity to reshape how passengers buy and use rail. By making planning and booking travel simpler and more accessible, we will encourage more people to choose rail, working alongside a thriving and innovative retail market.\nA unified GBR website and app will create a trusted place to plan, book and manage journeys. This will give passengers access to the information, guidance and reassurance they need before, during and after travel, making rail easier to use and giving people confidence at every stage of their journey.\nProject Description\nGBR Online Retail is part of a wider transformation within GBR.uk Passenger Experience (Web and App) aiming to reshape how passengers buy and use rail and to deliver this core part of GBR’s passenger services mandate.\nThe GBR Online Retail project will help to make travel simple, accessible and reliable. It will remove barriers, reduce uncertainty and make travelling by rail feel easier, more intuitive and more connected than ever before.\nA unified GBR.uk Passenger Experience will be created that:\n• Simplifies the customer experience, creating the opportunity to increase revenue\n• Realises cost efficiencies from reduction in duplication of websites and apps across DFTO operator brands\n• Gives passengers clearer, more reliable travel information and improved support when they need it most, including after their journey.\n• Supports wider FTR initiatives (e.g. fares reform, Delay Repay, Railcards).\nGBR Online Retail will operate within a fair and open retail market, designed to foster real improvements for passengers and taxpayers, including innovation in customer service, wider ticketing availability and diverse options to support digital journeys.\nCore Scope of Delivery\nTo deliver this project, DFTO is procuring a managed service, encompassing three distinct but highly integrated core components, and any additional related or complementary scope that is required for the delivery of the GBR Online Retail project. The successful supplier will be expected to deliver, host, and maintain the services listed below:\nPassenger-Facing Channels (Web & Mobile Apps)\n• A best-in-class e-commerce website and native mobile applications (iOS and Android).\n• This front-end must deliver an uncompromisingly fast & frictionless, highly accessible, and intuitive customer experience, abstracting the complexity of rail ticketing into a simple, trusted interface.\nThe Enterprise Integration Layer\n• A scalable, cloud-native API Gateway and integration control plane.\n• This layer acts as the architectural bridge, decoupling the front-end channels from the back-end engine. Importantly, this component will also serve as a foundational asset for the wider GBR enterprise, designed to seamlessly link out to other external systems, shared services, and future GBR digital projects (such as CRM and Delay Repay).\nCore Retail & Ticketing Engine (TIS)\n• The back-end transactional and business-logic core, comprising a Rail Delivery Group Accredited Ticket Issuing System (TIS), product & fare algorithms, customer account management and booking fulfilment.\n• This engine will handle the complex operational logic of the GBUK rail network, capable of processing high-volume, network-wide transactions with absolute reliability.\nPhasing\nIt is currently envisaged that there would be two phases of work under the GBR Online Retail project, both of which are covered by the scope of this procurement:\nPhase 1 Initial Operating Capability (non-exhaustive):\n• Ticket retailing and associated services (purchase, fulfilment across paper/Barcode/ITSO, seat & cycle reservations, Passenger Assist).\n• Journey planning with clear pricing, comparison and best fare guidance.\n• Live service information including disruption and future travel advice.\n• Post-sale customer support (changes, refunds, Delay Repay).\nPhase 2 Full Operating Capability: TOC integration\nTOC integration - post-launch phased integration of capabilities across all publicly owned train operating companies (TOCs). Beyond Phase 1, GBR may expect the solution to be continually developed and enhanced based on a roadmap that is agreed with GBR and regularly updated based on customer and market needs. It is anticipated that this may see the phase-out of some services and their replacement with new capabilities.\nProject Objectives\nGBR Online Retail will serve as the direct digital sales channel for GBR, supporting the FTR Programme's objectives by delivering a streamlined, accessible, and inclusive ticketing experience. Passengers will benefit from choice and innovation, with simplified ticketing across digital and physical formats, and personalised journey information. The platform is designed to integrate Railcards, concessions, and support services, ensuring inclusivity from launch.\nGBR's ticketing website will replace the existing 14 train operator company websites and apps into one - with the previous websites and apps ceasing to function. The solution will integrate with industry initiatives such as Fares Reform and Delay Repay, accelerate new product development, and support innovative customer propositions.\nKey outcomes include a trusted one-stop shop for tickets, best price guarantees, seamless support, and a unified customer experience. For the rail industry, benefits include lower operational costs, increased brand impact, and a platform that drives innovation and competitiveness. The approach emphasises continuous improvement, data-driven customer insights, and rapid response to market opportunities. Hooks will be built in to enable the use of Machine Learning and Artificial Intelligence.\nConfidentiality Agreement\nInterested suppliers must enter into and sign a Confidentiality Agreement with DFTO before any procurement documents are released to them. A copy of the Confidentiality Agreement can be found on the Delta eSourcing platform. Interested suppliers should send their company and contact details to DFTO via the Delta eSourcing Message Centre, as described in the Delta eSourcing platform, and a populated Confidentiality Agreement will be sent to them via DocuSign.\nUpon submission of the completed Confidentiality Agreement, access shall be granted to the procurement documents which outline the project scope and key timelines, including the formal next steps in the procurement process.\nPublication of this notice does not bind DFTO or its subsidiaries, or any related person, in any way regarding the subject matter of this notice and it is possible that no resulting contract will be awarded.\nDFTO expressly reserves the right to amend details of the scope, requirements, contract duration, start and end dates, or any other matter, detailed within this notice. In no circumstances will DFTO be liable for any costs incurred by any person participating (or considering participating) in this procurement procedure.\nNovation or Assignment\nDFTO is acting on its own behalf and also on behalf of GBR and all TOCs (current and future) and the conduct of this procurement process, the right to award the contract, or the contract itself (once awarded) may be transferred, novated or assigned by DFTO to GBR (and / or to any one or more of the TOCs) as best aligns (in the absolute discretion of DFTO) with the structure of the future publicly owned railway. In this notice, “GBR” means the new arm’s length body expected to be set up under primary legislation to be responsible for rail services and infrastructure in Great Britain, and “TOC” means a train operating company that provides, for the time being, railway passenger services and is under the public ownership (direct or indirect) of DFTO, GBR and/or the Secretary of State for Transport (as the case may be).\nContract length\nAn initial term of five (5) years from the contract commencement date plus one further potential extension of three (3) years and two further extensions of one (1) year each. Totalling a potential maximum contract length of ten (10) years.\nContract value (Estimated)\nThe contract value stated in this notice is an indicative estimated value only, based on the total potential contract length of up to ten years inclusive of all contract extensions and any requirements or services marked as could requirements or optional. This is the maximum total value of the contract; the Contracting Authority will look at all combinations of solutions to ensure the best value product is secured for the passenger. \nNote that any development cost element of the resultant contract is expected to be less than 5% of the total contract value; the remainder of the contract would be operational costs.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://dfto.delta-esourcing.com/tenders/UK-UK-London:-Tickets./3QKJ5A2PQ3\nTo respond to this opportunity, please click here: \nhttps://dfto.delta-esourcing.com/respond/3QKJ5A2PQ3",
+                        "status": "active",
+                        "items": [
+                            {
+                                "id": "1",
+                                "additionalClassifications": [
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "22459000",
+                                        "description": "Tickets"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "30144400",
+                                        "description": "Automatic fare collection"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "34980000",
+                                        "description": "Transport tickets"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "48000000",
+                                        "description": "Software package and information systems"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "63512000",
+                                        "description": "Sale of travel tickets and package tours services"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "72230000",
+                                        "description": "Custom software development services"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "72250000",
+                                        "description": "System and support services"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "72260000",
+                                        "description": "Software-related services"
+                                    }
+                                ],
+                                "relatedLot": "1"
+                            }
+                        ],
+                        "value": {
+                            "amountGross": 804000000,
+                            "amount": 670000000,
+                            "currency": "GBP"
+                        },
+                        "procurementMethod": "selective",
+                        "procurementMethodDetails": "Competitive flexible procedure",
+                        "procedure": {
+                            "features": "Competitive flexible procedure under sections 19 and 20 of the Procurement Act 2023.\nDFTO currently anticipates that the procedure will include: \nSignature of a Confidentiality Agreement by both parties before release of any procurement documentation to an interested supplier or group of suppliers (referred to as a  “Candidate” at this stage);\nInvitation to Participate stage to shortlist Candidates with Procurement Specific Questionnaire (PSQ) and Conditions of Participation., \nThe PSQ and the conditions of participation within are designed to assess responses and down select the most suitable Candidates. Candidate selection will include scored questions regarding technical ability.\nThe top four (4) ranking Candidates, achieving at least the minimum threshold score of 72% (including a minimum score of 6 out of 10 for each individual technical question) for the technical questions (B1 to B5 in Part 3B) of the ITP PSQ and who pass all other conditions within the PSQ, including conditions of participation, will be shortlisted to participate in the invitation to negotiate (ITN) stage. Where a lower number of Candidates meets those levels (achieving at least minimum threshold scores and passing all other conditions), that lower number will be shortlisted.\nIn the event of a scoring tie, where determination of fourth place cannot be separated by score, all Candidates included in that tie (along with the Candidate(s), if any, ranked above that) will be shortlisted.\nInvitation to Negotiate stage for shortlisted Candidates (then referred to as “Bidders”) with an initial bid submission and clarification phase and then an anticipated best and final offer (BAFO) phase, prior to governance, award and mobilisation. The ITN stage will focus on each Bidder’s technical solution (quality) submission, social value commitments and pricing submission.\nIt is currently anticipated by DFTO that initial bid submissions will be used only for the purposes of informing discussions during the clarification phase, and that these will not be formally evaluated or scored and, accordingly, there will be no down-selection of Bidders ahead of BAFO. However, DFTO reserves the right to change this approach, for example where there are a greater number of Bidders than anticipated due to a tie in PSQ scoring. The approach will be confirmed in the ITN, when that is issued. \nEach of the evaluation and award criteria, and the steps and timings for the procedure, are subject to refinement prior to ITN launch. \nFurther details can be found within the ITP or subsequently the ITN Part 1 - instructions. clarifications and/ or negotiations may be made on technical solution (quality), pricing and contract submissions. BAFO submissions shall be assessed utilising a comprehensive evaluation process to determine the Most Advantageous Tender (MAT).\nThe governance, award and contract mobilisation phase will commence on the selection of the preferred Bidder."
+                        },
+                        "mainProcurementCategory": "services",
+                        "aboveThreshold": true,
+                        "submissionMethodDetails": "https://dfto.delta-esourcing.com/respond/3QKJ5A2PQ3",
+                        "submissionTerms": {
+                            "electronicSubmissionPolicy": "allowed",
+                            "languages": [
+                                "en"
+                            ]
+                        },
+                        "expressionOfInterestDeadline": "2027-02-01T12:00:00+00:00",
+                        "enquiryPeriod": {
+                            "endDate": "2027-02-01T12:00:00+00:00"
+                        },
+                        "awardPeriod": {
+                            "endDate": "2027-10-07T23:59:59+01:00"
+                        },
+                        "lots": [
+                            {
+                                "id": "1",
+                                "status": "active",
+                                "value": {
+                                    "amountGross": 804000000,
+                                    "amount": 670000000,
+                                    "currency": "GBP"
+                                },
+                                "awardCriteria": {
+                                    "criteria": [
+                                        {
+                                            "type": "quality",
+                                            "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                            "description": "Quality",
+                                            "numbers": [
+                                                {
+                                                    "number": 50,
+                                                    "weight": "percentageExact"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "price",
+                                            "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                            "description": "Price",
+                                            "numbers": [
+                                                {
+                                                    "number": 30,
+                                                    "weight": "percentageExact"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "quality",
+                                            "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                            "description": "Social value",
+                                            "numbers": [
+                                                {
+                                                    "number": 20,
+                                                    "weight": "percentageExact"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "suitability": {
+                                    "sme": true
+                                },
+                                "contractPeriod": {
+                                    "startDate": "2027-10-08T00:00:00+01:00",
+                                    "endDate": "2032-10-07T23:59:59+01:00",
+                                    "maxExtentDate": "2037-10-07T23:59:59+01:00"
+                                },
+                                "hasRenewal": true,
+                                "renewal": {
+                                    "description": "Contract to be extendable by one period of up to three (3) years plus a further two periods of up to one (1) year each, subject to a total term not exceeding ten (10) years."
+                                },
+                                "description": null
+                            }
+                        ],
+                        "documents": [
+                            {
+                                "id": "conflictOfInterest",
+                                "documentType": "conflictOfInterest",
+                                "description": "Not published"
+                            },
+                            {
+                                "id": "120045-2026",
+                                "documentType": "tenderNotice",
+                                "noticeType": "UK4",
+                                "description": "Tender notice on Find a Tender",
+                                "url": "https://www.find-tender.service.gov.uk/Notice/120045-2026",
+                                "datePublished": "2026-12-17T18:41:04Z",
+                                "format": "text/html"
+                            }
+                        ],
+                        "amendments": [
+                            {
+                                "description": "The deadline for Requests to Participate and the Enquiry date for this procurement have been extended as detailed on this notice.",
+                                "id": "120045-2026"
+                            }
+                        ]
+                    },
+                    "language": "en",
+                    "extensions": [
+                        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_performance_failures_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+                        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+                    ]
+                }
+            ],
+            "compiledRelease": {
+                "tag": [
+                    "compiled"
+                ],
+                "id": "ocds-h6vhtk-07cb40-2026-12-17T18:41:04Z",
+                "date": "2026-12-17T18:41:04Z",
+                "ocid": "ocds-h6vhtk-07cb40",
+                "initiationType": "tender",
+                "parties": [
+                    {
+                        "id": "GB-PPON-PXPM-5448-GHBZ",
+                        "name": "DFT OPERATOR LIMITED",
+                        "identifier": {
+                            "scheme": "GB-PPON",
+                            "id": "PXPM-5448-GHBZ"
+                        },
+                        "address": {
+                            "streetAddress": "Waterloo General Office 2nd Floor",
+                            "locality": "London",
+                            "postalCode": "SE1 8SW",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI45"
+                        },
+                        "contactPoint": {
+                            "email": "procurement@dftoperator.co.uk"
+                        },
+                        "roles": [
+                            "buyer"
+                        ],
+                        "details": {
+                            "classifications": [
+                                {
+                                    "scheme": "UK_CA_TYPE",
+                                    "id": "publicAuthoritySubCentralGovernment",
+                                    "description": "Public authority - sub-central government"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "GB-PPON-PLTC-5358-LTWZ",
+                        "name": "Department for Transport",
+                        "identifier": {
+                            "scheme": "GB-PPON",
+                            "id": "PLTC-5358-LTWZ"
+                        },
+                        "address": {
+                            "streetAddress": "33 Horseferry Road",
+                            "locality": "London",
+                            "postalCode": "SW1P 4DR",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI32"
+                        },
+                        "contactPoint": {
+                            "email": "mycommercial@dft.gov.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Oversight of the project."
+                    },
+                    {
+                        "id": "GB-PPON-PNZN-9524-VCQJ",
+                        "name": "NETWORK RAIL INFRASTRUCTURE LIMITED",
+                        "identifier": {
+                            "scheme": "GB-PPON",
+                            "id": "PNZN-9524-VCQJ"
+                        },
+                        "address": {
+                            "streetAddress": "Waterloo General Office",
+                            "locality": "London",
+                            "postalCode": "SE1 8SW",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI45"
+                        },
+                        "contactPoint": {
+                            "email": "rsc&pprocurementoperations@networkrail.co.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor and evaluator."
+                    }
+                ],
+                "buyer": {
+                    "id": "GB-PPON-PXPM-5448-GHBZ",
+                    "name": "DFT OPERATOR LIMITED"
+                },
+                "tender": {
+                    "id": "DFTO 069/25",
+                    "legalBasis": {
+                        "id": "2023/54",
+                        "scheme": "UKPGA",
+                        "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                    },
+                    "title": "Great British Railways Online Retail Procurement",
+                    "description": "Scope\nThis procurement is being conducted by DfT Operator Limited (DFTO) on the basis described in this notice and in the accompanying documents.\nDFTO is working with train operators and Network Rail to lay the foundations for Great British Railways (GBR) – working together to deliver a better railway for everyone in Britain.\nGBR Online Retail is a key pillar of the Fares, Ticketing and Retail (FTR) Programme making rail easier to buy and use.  Across Great Britain we are driving forward a series of projects that are transforming rail fares and how passengers buy and use their tickets. Reforming fares, simpler ticketing, and expanding digital and tap in tap out payment options will lay the foundations for GBR to deliver a better service for passengers, with ticket retail being a core part of the delivery of passenger services.\nGBR Online Retail is an opportunity to reshape how passengers buy and use rail. By making planning and booking travel simpler and more accessible, we will encourage more people to choose rail, working alongside a thriving and innovative retail market.\nA unified GBR website and app will create a trusted place to plan, book and manage journeys. This will give passengers access to the information, guidance and reassurance they need before, during and after travel, making rail easier to use and giving people confidence at every stage of their journey.\nProject Description\nGBR Online Retail is part of a wider transformation within GBR.uk Passenger Experience (Web and App) aiming to reshape how passengers buy and use rail and to deliver this core part of GBR’s passenger services mandate.\nThe GBR Online Retail project will help to make travel simple, accessible and reliable. It will remove barriers, reduce uncertainty and make travelling by rail feel easier, more intuitive and more connected than ever before.\nA unified GBR.uk Passenger Experience will be created that:\n• Simplifies the customer experience, creating the opportunity to increase revenue\n• Realises cost efficiencies from reduction in duplication of websites and apps across DFTO operator brands\n• Gives passengers clearer, more reliable travel information and improved support when they need it most, including after their journey.\n• Supports wider FTR initiatives (e.g. fares reform, Delay Repay, Railcards).\nGBR Online Retail will operate within a fair and open retail market, designed to foster real improvements for passengers and taxpayers, including innovation in customer service, wider ticketing availability and diverse options to support digital journeys.\nCore Scope of Delivery\nTo deliver this project, DFTO is procuring a managed service, encompassing three distinct but highly integrated core components, and any additional related or complementary scope that is required for the delivery of the GBR Online Retail project. The successful supplier will be expected to deliver, host, and maintain the services listed below:\nPassenger-Facing Channels (Web & Mobile Apps)\n• A best-in-class e-commerce website and native mobile applications (iOS and Android).\n• This front-end must deliver an uncompromisingly fast & frictionless, highly accessible, and intuitive customer experience, abstracting the complexity of rail ticketing into a simple, trusted interface.\nThe Enterprise Integration Layer\n• A scalable, cloud-native API Gateway and integration control plane.\n• This layer acts as the architectural bridge, decoupling the front-end channels from the back-end engine. Importantly, this component will also serve as a foundational asset for the wider GBR enterprise, designed to seamlessly link out to other external systems, shared services, and future GBR digital projects (such as CRM and Delay Repay).\nCore Retail & Ticketing Engine (TIS)\n• The back-end transactional and business-logic core, comprising a Rail Delivery Group Accredited Ticket Issuing System (TIS), product & fare algorithms, customer account management and booking fulfilment.\n• This engine will handle the complex operational logic of the GBUK rail network, capable of processing high-volume, network-wide transactions with absolute reliability.\nPhasing\nIt is currently envisaged that there would be two phases of work under the GBR Online Retail project, both of which are covered by the scope of this procurement:\nPhase 1 Initial Operating Capability (non-exhaustive):\n• Ticket retailing and associated services (purchase, fulfilment across paper/Barcode/ITSO, seat & cycle reservations, Passenger Assist).\n• Journey planning with clear pricing, comparison and best fare guidance.\n• Live service information including disruption and future travel advice.\n• Post-sale customer support (changes, refunds, Delay Repay).\nPhase 2 Full Operating Capability: TOC integration\nTOC integration - post-launch phased integration of capabilities across all publicly owned train operating companies (TOCs). Beyond Phase 1, GBR may expect the solution to be continually developed and enhanced based on a roadmap that is agreed with GBR and regularly updated based on customer and market needs. It is anticipated that this may see the phase-out of some services and their replacement with new capabilities.\nProject Objectives\nGBR Online Retail will serve as the direct digital sales channel for GBR, supporting the FTR Programme's objectives by delivering a streamlined, accessible, and inclusive ticketing experience. Passengers will benefit from choice and innovation, with simplified ticketing across digital and physical formats, and personalised journey information. The platform is designed to integrate Railcards, concessions, and support services, ensuring inclusivity from launch.\nGBR's ticketing website will replace the existing 14 train operator company websites and apps into one - with the previous websites and apps ceasing to function. The solution will integrate with industry initiatives such as Fares Reform and Delay Repay, accelerate new product development, and support innovative customer propositions.\nKey outcomes include a trusted one-stop shop for tickets, best price guarantees, seamless support, and a unified customer experience. For the rail industry, benefits include lower operational costs, increased brand impact, and a platform that drives innovation and competitiveness. The approach emphasises continuous improvement, data-driven customer insights, and rapid response to market opportunities. Hooks will be built in to enable the use of Machine Learning and Artificial Intelligence.\nConfidentiality Agreement\nInterested suppliers must enter into and sign a Confidentiality Agreement with DFTO before any procurement documents are released to them. A copy of the Confidentiality Agreement can be found on the Delta eSourcing platform. Interested suppliers should send their company and contact details to DFTO via the Delta eSourcing Message Centre, as described in the Delta eSourcing platform, and a populated Confidentiality Agreement will be sent to them via DocuSign.\nUpon submission of the completed Confidentiality Agreement, access shall be granted to the procurement documents which outline the project scope and key timelines, including the formal next steps in the procurement process.\nPublication of this notice does not bind DFTO or its subsidiaries, or any related person, in any way regarding the subject matter of this notice and it is possible that no resulting contract will be awarded.\nDFTO expressly reserves the right to amend details of the scope, requirements, contract duration, start and end dates, or any other matter, detailed within this notice. In no circumstances will DFTO be liable for any costs incurred by any person participating (or considering participating) in this procurement procedure.\nNovation or Assignment\nDFTO is acting on its own behalf and also on behalf of GBR and all TOCs (current and future) and the conduct of this procurement process, the right to award the contract, or the contract itself (once awarded) may be transferred, novated or assigned by DFTO to GBR (and / or to any one or more of the TOCs) as best aligns (in the absolute discretion of DFTO) with the structure of the future publicly owned railway. In this notice, “GBR” means the new arm’s length body expected to be set up under primary legislation to be responsible for rail services and infrastructure in Great Britain, and “TOC” means a train operating company that provides, for the time being, railway passenger services and is under the public ownership (direct or indirect) of DFTO, GBR and/or the Secretary of State for Transport (as the case may be).\nContract length\nAn initial term of five (5) years from the contract commencement date plus one further potential extension of three (3) years and two further extensions of one (1) year each. Totalling a potential maximum contract length of ten (10) years.\nContract value (Estimated)\nThe contract value stated in this notice is an indicative estimated value only, based on the total potential contract length of up to ten years inclusive of all contract extensions and any requirements or services marked as could requirements or optional. This is the maximum total value of the contract; the Contracting Authority will look at all combinations of solutions to ensure the best value product is secured for the passenger. \nNote that any development cost element of the resultant contract is expected to be less than 5% of the total contract value; the remainder of the contract would be operational costs.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://dfto.delta-esourcing.com/tenders/UK-UK-London:-Tickets./3QKJ5A2PQ3\nTo respond to this opportunity, please click here: \nhttps://dfto.delta-esourcing.com/respond/3QKJ5A2PQ3",
+                    "status": "active",
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "22459000",
+                                    "description": "Tickets"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "30144400",
+                                    "description": "Automatic fare collection"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "34980000",
+                                    "description": "Transport tickets"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "48000000",
+                                    "description": "Software package and information systems"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "63512000",
+                                    "description": "Sale of travel tickets and package tours services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "72230000",
+                                    "description": "Custom software development services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "72250000",
+                                    "description": "System and support services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "72260000",
+                                    "description": "Software-related services"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "value": {
+                        "amountGross": 804000000,
+                        "amount": 670000000,
+                        "currency": "GBP"
+                    },
+                    "procurementMethod": "selective",
+                    "procurementMethodDetails": "Competitive flexible procedure",
+                    "procedure": {
+                        "features": "Competitive flexible procedure under sections 19 and 20 of the Procurement Act 2023.\nDFTO currently anticipates that the procedure will include: \nSignature of a Confidentiality Agreement by both parties before release of any procurement documentation to an interested supplier or group of suppliers (referred to as a  “Candidate” at this stage);\nInvitation to Participate stage to shortlist Candidates with Procurement Specific Questionnaire (PSQ) and Conditions of Participation., \nThe PSQ and the conditions of participation within are designed to assess responses and down select the most suitable Candidates. Candidate selection will include scored questions regarding technical ability.\nThe top four (4) ranking Candidates, achieving at least the minimum threshold score of 72% (including a minimum score of 6 out of 10 for each individual technical question) for the technical questions (B1 to B5 in Part 3B) of the ITP PSQ and who pass all other conditions within the PSQ, including conditions of participation, will be shortlisted to participate in the invitation to negotiate (ITN) stage. Where a lower number of Candidates meets those levels (achieving at least minimum threshold scores and passing all other conditions), that lower number will be shortlisted.\nIn the event of a scoring tie, where determination of fourth place cannot be separated by score, all Candidates included in that tie (along with the Candidate(s), if any, ranked above that) will be shortlisted.\nInvitation to Negotiate stage for shortlisted Candidates (then referred to as “Bidders”) with an initial bid submission and clarification phase and then an anticipated best and final offer (BAFO) phase, prior to governance, award and mobilisation. The ITN stage will focus on each Bidder’s technical solution (quality) submission, social value commitments and pricing submission.\nIt is currently anticipated by DFTO that initial bid submissions will be used only for the purposes of informing discussions during the clarification phase, and that these will not be formally evaluated or scored and, accordingly, there will be no down-selection of Bidders ahead of BAFO. However, DFTO reserves the right to change this approach, for example where there are a greater number of Bidders than anticipated due to a tie in PSQ scoring. The approach will be confirmed in the ITN, when that is issued. \nEach of the evaluation and award criteria, and the steps and timings for the procedure, are subject to refinement prior to ITN launch. \nFurther details can be found within the ITP or subsequently the ITN Part 1 - instructions. clarifications and/ or negotiations may be made on technical solution (quality), pricing and contract submissions. BAFO submissions shall be assessed utilising a comprehensive evaluation process to determine the Most Advantageous Tender (MAT).\nThe governance, award and contract mobilisation phase will commence on the selection of the preferred Bidder."
+                    },
+                    "mainProcurementCategory": "services",
+                    "aboveThreshold": true,
+                    "submissionMethodDetails": "https://dfto.delta-esourcing.com/respond/3QKJ5A2PQ3",
+                    "submissionTerms": {
+                        "electronicSubmissionPolicy": "allowed",
+                        "languages": [
+                            "en"
+                        ]
+                    },
+                    "expressionOfInterestDeadline": "2027-02-01T12:00:00+00:00",
+                    "enquiryPeriod": {
+                        "endDate": "2027-02-01T12:00:00+00:00"
+                    },
+                    "awardPeriod": {
+                        "endDate": "2027-10-07T23:59:59+01:00"
+                    },
+                    "lots": [
+                        {
+                            "id": "1",
+                            "status": "active",
+                            "value": {
+                                "amountGross": 804000000,
+                                "amount": 670000000,
+                                "currency": "GBP"
+                            },
+                            "awardCriteria": {
+                                "criteria": [
+                                    {
+                                        "type": "quality",
+                                        "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                        "description": "Quality",
+                                        "numbers": [
+                                            {
+                                                "number": 50,
+                                                "weight": "percentageExact"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "type": "price",
+                                        "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                        "description": "Price",
+                                        "numbers": [
+                                            {
+                                                "number": 30,
+                                                "weight": "percentageExact"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "type": "quality",
+                                        "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                        "description": "Social value",
+                                        "numbers": [
+                                            {
+                                                "number": 20,
+                                                "weight": "percentageExact"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            "suitability": {
+                                "sme": true
+                            },
+                            "contractPeriod": {
+                                "startDate": "2027-10-08T00:00:00+01:00",
+                                "endDate": "2032-10-07T23:59:59+01:00",
+                                "maxExtentDate": "2037-10-07T23:59:59+01:00"
+                            },
+                            "hasRenewal": true,
+                            "renewal": {
+                                "description": "Contract to be extendable by one period of up to three (3) years plus a further two periods of up to one (1) year each, subject to a total term not exceeding ten (10) years."
+                            }
+                        }
+                    ],
+                    "documents": [
+                        {
+                            "id": "conflictOfInterest",
+                            "documentType": "conflictOfInterest",
+                            "description": "Not published"
+                        },
+                        {
+                            "id": "115137-2026",
+                            "documentType": "tenderNotice",
+                            "noticeType": "UK4",
+                            "description": "Tender notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/115137-2026",
+                            "datePublished": "2026-12-04T13:18:10Z",
+                            "format": "text/html"
+                        },
+                        {
+                            "id": "120045-2026",
+                            "documentType": "tenderNotice",
+                            "noticeType": "UK4",
+                            "description": "Tender notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/120045-2026",
+                            "datePublished": "2026-12-17T18:41:04Z",
+                            "format": "text/html"
+                        }
+                    ],
+                    "amendments": [
+                        {
+                            "id": "120045-2026",
+                            "description": "The deadline for Requests to Participate and the Enquiry date for this procurement have been extended as detailed on this notice."
+                        }
+                    ]
+                },
+                "language": "en",
+                "extensions": [
+                    "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_performance_failures_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+                    "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+                ]
+            },
+            "versionedRelease": {
+                "ocid": "ocds-h6vhtk-07cb40",
+                "initiationType": [
+                    {
+                        "releaseID": "115137-2026",
+                        "releaseDate": "2026-12-04T13:18:10Z",
+                        "releaseTag": [
+                            "tender"
+                        ],
+                        "value": "tender"
+                    }
+                ],
+                "parties": [
+                    {
+                        "id": "GB-PPON-PXPM-5448-GHBZ",
+                        "name": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "DFT OPERATOR LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "GB-PPON"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "PXPM-5448-GHBZ"
+                                }
+                            ]
+                        },
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "Waterloo General Office 2nd Floor"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "SE1 8SW"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "UKI45"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "procurement@dftoperator.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": [
+                                    "buyer"
+                                ]
+                            }
+                        ],
+                        "details": {
+                            "classifications": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": [
+                                        {
+                                            "scheme": "UK_CA_TYPE",
+                                            "id": "publicAuthoritySubCentralGovernment",
+                                            "description": "Public authority - sub-central government"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "GB-PPON-PLTC-5358-LTWZ",
+                        "name": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "Department for Transport"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "GB-PPON"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "PLTC-5358-LTWZ"
+                                }
+                            ]
+                        },
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "33 Horseferry Road"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "SW1P 4DR"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "UKI32"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "mycommercial@dft.gov.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "Oversight of the project."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-PPON-PNZN-9524-VCQJ",
+                        "name": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "NETWORK RAIL INFRASTRUCTURE LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "GB-PPON"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "PNZN-9524-VCQJ"
+                                }
+                            ]
+                        },
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "Waterloo General Office"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "SE1 8SW"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "UKI45"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "rsc&pprocurementoperations@networkrail.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "Contributor and evaluator."
+                            }
+                        ]
+                    }
+                ],
+                "buyer": {
+                    "id": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "GB-PPON-PXPM-5448-GHBZ"
+                        }
+                    ],
+                    "name": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "DFT OPERATOR LIMITED"
+                        }
+                    ]
+                },
+                "tender": {
+                    "id": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "DFTO 069/25"
+                        }
+                    ],
+                    "legalBasis": {
+                        "id": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "2023/54"
+                            }
+                        ],
+                        "scheme": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "UKPGA"
+                            }
+                        ],
+                        "uri": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                            }
+                        ]
+                    },
+                    "title": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "Great British Railways Online Retail Procurement"
+                        }
+                    ],
+                    "description": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "Scope\nThis procurement is being conducted by DfT Operator Limited (DFTO) on the basis described in this notice and in the accompanying documents.\nDFTO is working with train operators and Network Rail to lay the foundations for Great British Railways (GBR) – working together to deliver a better railway for everyone in Britain.\nGBR Online Retail is a key pillar of the Fares, Ticketing and Retail (FTR) Programme making rail easier to buy and use.  Across Great Britain we are driving forward a series of projects that are transforming rail fares and how passengers buy and use their tickets. Reforming fares, simpler ticketing, and expanding digital and tap in tap out payment options will lay the foundations for GBR to deliver a better service for passengers, with ticket retail being a core part of the delivery of passenger services.\nGBR Online Retail is an opportunity to reshape how passengers buy and use rail. By making planning and booking travel simpler and more accessible, we will encourage more people to choose rail, working alongside a thriving and innovative retail market.\nA unified GBR website and app will create a trusted place to plan, book and manage journeys. This will give passengers access to the information, guidance and reassurance they need before, during and after travel, making rail easier to use and giving people confidence at every stage of their journey.\nProject Description\nGBR Online Retail is part of a wider transformation within GBR.uk Passenger Experience (Web and App) aiming to reshape how passengers buy and use rail and to deliver this core part of GBR’s passenger services mandate.\nThe GBR Online Retail project will help to make travel simple, accessible and reliable. It will remove barriers, reduce uncertainty and make travelling by rail feel easier, more intuitive and more connected than ever before.\nA unified GBR.uk Passenger Experience will be created that:\n• Simplifies the customer experience, creating the opportunity to increase revenue\n• Realises cost efficiencies from reduction in duplication of websites and apps across DFTO operator brands\n• Gives passengers clearer, more reliable travel information and improved support when they need it most, including after their journey.\n• Supports wider FTR initiatives (e.g. fares reform, Delay Repay, Railcards).\nGBR Online Retail will operate within a fair and open retail market, designed to foster real improvements for passengers and taxpayers, including innovation in customer service, wider ticketing availability and diverse options to support digital journeys.\nCore Scope of Delivery\nTo deliver this project, DFTO is procuring a managed service, encompassing three distinct but highly integrated core components, and any additional related or complementary scope that is required for the delivery of the GBR Online Retail project. The successful supplier will be expected to deliver, host, and maintain the services listed below:\nPassenger-Facing Channels (Web & Mobile Apps)\n• A best-in-class e-commerce website and native mobile applications (iOS and Android).\n• This front-end must deliver an uncompromisingly fast & frictionless, highly accessible, and intuitive customer experience, abstracting the complexity of rail ticketing into a simple, trusted interface.\nThe Enterprise Integration Layer\n• A scalable, cloud-native API Gateway and integration control plane.\n• This layer acts as the architectural bridge, decoupling the front-end channels from the back-end engine. Importantly, this component will also serve as a foundational asset for the wider GBR enterprise, designed to seamlessly link out to other external systems, shared services, and future GBR digital projects (such as CRM and Delay Repay).\nCore Retail & Ticketing Engine (TIS)\n• The back-end transactional and business-logic core, comprising a Rail Delivery Group Accredited Ticket Issuing System (TIS), product & fare algorithms, customer account management and booking fulfilment.\n• This engine will handle the complex operational logic of the GBUK rail network, capable of processing high-volume, network-wide transactions with absolute reliability.\nPhasing\nIt is currently envisaged that there would be two phases of work under the GBR Online Retail project, both of which are covered by the scope of this procurement:\nPhase 1 Initial Operating Capability (non-exhaustive):\n• Ticket retailing and associated services (purchase, fulfilment across paper/Barcode/ITSO, seat & cycle reservations, Passenger Assist).\n• Journey planning with clear pricing, comparison and best fare guidance.\n• Live service information including disruption and future travel advice.\n• Post-sale customer support (changes, refunds, Delay Repay).\nPhase 2 Full Operating Capability: TOC integration\nTOC integration - post-launch phased integration of capabilities across all publicly owned train operating companies (TOCs). Beyond Phase 1, GBR may expect the solution to be continually developed and enhanced based on a roadmap that is agreed with GBR and regularly updated based on customer and market needs. It is anticipated that this may see the phase-out of some services and their replacement with new capabilities.\nProject Objectives\nGBR Online Retail will serve as the direct digital sales channel for GBR, supporting the FTR Programme's objectives by delivering a streamlined, accessible, and inclusive ticketing experience. Passengers will benefit from choice and innovation, with simplified ticketing across digital and physical formats, and personalised journey information. The platform is designed to integrate Railcards, concessions, and support services, ensuring inclusivity from launch.\nGBR's ticketing website will replace the existing 14 train operator company websites and apps into one - with the previous websites and apps ceasing to function. The solution will integrate with industry initiatives such as Fares Reform and Delay Repay, accelerate new product development, and support innovative customer propositions.\nKey outcomes include a trusted one-stop shop for tickets, best price guarantees, seamless support, and a unified customer experience. For the rail industry, benefits include lower operational costs, increased brand impact, and a platform that drives innovation and competitiveness. The approach emphasises continuous improvement, data-driven customer insights, and rapid response to market opportunities. Hooks will be built in to enable the use of Machine Learning and Artificial Intelligence.\nConfidentiality Agreement\nInterested suppliers must enter into and sign a Confidentiality Agreement with DFTO before any procurement documents are released to them. A copy of the Confidentiality Agreement can be found on the Delta eSourcing platform. Interested suppliers should send their company and contact details to DFTO via the Delta eSourcing Message Centre, as described in the Delta eSourcing platform, and a populated Confidentiality Agreement will be sent to them via DocuSign.\nUpon submission of the completed Confidentiality Agreement, access shall be granted to the procurement documents which outline the project scope and key timelines, including the formal next steps in the procurement process.\nPublication of this notice does not bind DFTO or its subsidiaries, or any related person, in any way regarding the subject matter of this notice and it is possible that no resulting contract will be awarded.\nDFTO expressly reserves the right to amend details of the scope, requirements, contract duration, start and end dates, or any other matter, detailed within this notice. In no circumstances will DFTO be liable for any costs incurred by any person participating (or considering participating) in this procurement procedure.\nNovation or Assignment\nDFTO is acting on its own behalf and also on behalf of GBR and all TOCs (current and future) and the conduct of this procurement process, the right to award the contract, or the contract itself (once awarded) may be transferred, novated or assigned by DFTO to GBR (and / or to any one or more of the TOCs) as best aligns (in the absolute discretion of DFTO) with the structure of the future publicly owned railway. In this notice, “GBR” means the new arm’s length body expected to be set up under primary legislation to be responsible for rail services and infrastructure in Great Britain, and “TOC” means a train operating company that provides, for the time being, railway passenger services and is under the public ownership (direct or indirect) of DFTO, GBR and/or the Secretary of State for Transport (as the case may be).\nContract length\nAn initial term of five (5) years from the contract commencement date plus one further potential extension of three (3) years and two further extensions of one (1) year each. Totalling a potential maximum contract length of ten (10) years.\nContract value (Estimated)\nThe contract value stated in this notice is an indicative estimated value only, based on the total potential contract length of up to ten years inclusive of all contract extensions and any requirements or services marked as could requirements or optional. This is the maximum total value of the contract; the Contracting Authority will look at all combinations of solutions to ensure the best value product is secured for the passenger. \nNote that any development cost element of the resultant contract is expected to be less than 5% of the total contract value; the remainder of the contract would be operational costs.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://dfto.delta-esourcing.com/tenders/UK-UK-London:-Tickets./A6USZFRFR6\nTo respond to this opportunity, please click here: \nhttps://dfto.delta-esourcing.com/respond/A6USZFRFR6"
+                        },
+                        {
+                            "releaseID": "120045-2026",
+                            "releaseDate": "2026-12-17T18:41:04Z",
+                            "releaseTag": [
+                                "tenderUpdate"
+                            ],
+                            "value": "Scope\nThis procurement is being conducted by DfT Operator Limited (DFTO) on the basis described in this notice and in the accompanying documents.\nDFTO is working with train operators and Network Rail to lay the foundations for Great British Railways (GBR) – working together to deliver a better railway for everyone in Britain.\nGBR Online Retail is a key pillar of the Fares, Ticketing and Retail (FTR) Programme making rail easier to buy and use.  Across Great Britain we are driving forward a series of projects that are transforming rail fares and how passengers buy and use their tickets. Reforming fares, simpler ticketing, and expanding digital and tap in tap out payment options will lay the foundations for GBR to deliver a better service for passengers, with ticket retail being a core part of the delivery of passenger services.\nGBR Online Retail is an opportunity to reshape how passengers buy and use rail. By making planning and booking travel simpler and more accessible, we will encourage more people to choose rail, working alongside a thriving and innovative retail market.\nA unified GBR website and app will create a trusted place to plan, book and manage journeys. This will give passengers access to the information, guidance and reassurance they need before, during and after travel, making rail easier to use and giving people confidence at every stage of their journey.\nProject Description\nGBR Online Retail is part of a wider transformation within GBR.uk Passenger Experience (Web and App) aiming to reshape how passengers buy and use rail and to deliver this core part of GBR’s passenger services mandate.\nThe GBR Online Retail project will help to make travel simple, accessible and reliable. It will remove barriers, reduce uncertainty and make travelling by rail feel easier, more intuitive and more connected than ever before.\nA unified GBR.uk Passenger Experience will be created that:\n• Simplifies the customer experience, creating the opportunity to increase revenue\n• Realises cost efficiencies from reduction in duplication of websites and apps across DFTO operator brands\n• Gives passengers clearer, more reliable travel information and improved support when they need it most, including after their journey.\n• Supports wider FTR initiatives (e.g. fares reform, Delay Repay, Railcards).\nGBR Online Retail will operate within a fair and open retail market, designed to foster real improvements for passengers and taxpayers, including innovation in customer service, wider ticketing availability and diverse options to support digital journeys.\nCore Scope of Delivery\nTo deliver this project, DFTO is procuring a managed service, encompassing three distinct but highly integrated core components, and any additional related or complementary scope that is required for the delivery of the GBR Online Retail project. The successful supplier will be expected to deliver, host, and maintain the services listed below:\nPassenger-Facing Channels (Web & Mobile Apps)\n• A best-in-class e-commerce website and native mobile applications (iOS and Android).\n• This front-end must deliver an uncompromisingly fast & frictionless, highly accessible, and intuitive customer experience, abstracting the complexity of rail ticketing into a simple, trusted interface.\nThe Enterprise Integration Layer\n• A scalable, cloud-native API Gateway and integration control plane.\n• This layer acts as the architectural bridge, decoupling the front-end channels from the back-end engine. Importantly, this component will also serve as a foundational asset for the wider GBR enterprise, designed to seamlessly link out to other external systems, shared services, and future GBR digital projects (such as CRM and Delay Repay).\nCore Retail & Ticketing Engine (TIS)\n• The back-end transactional and business-logic core, comprising a Rail Delivery Group Accredited Ticket Issuing System (TIS), product & fare algorithms, customer account management and booking fulfilment.\n• This engine will handle the complex operational logic of the GBUK rail network, capable of processing high-volume, network-wide transactions with absolute reliability.\nPhasing\nIt is currently envisaged that there would be two phases of work under the GBR Online Retail project, both of which are covered by the scope of this procurement:\nPhase 1 Initial Operating Capability (non-exhaustive):\n• Ticket retailing and associated services (purchase, fulfilment across paper/Barcode/ITSO, seat & cycle reservations, Passenger Assist).\n• Journey planning with clear pricing, comparison and best fare guidance.\n• Live service information including disruption and future travel advice.\n• Post-sale customer support (changes, refunds, Delay Repay).\nPhase 2 Full Operating Capability: TOC integration\nTOC integration - post-launch phased integration of capabilities across all publicly owned train operating companies (TOCs). Beyond Phase 1, GBR may expect the solution to be continually developed and enhanced based on a roadmap that is agreed with GBR and regularly updated based on customer and market needs. It is anticipated that this may see the phase-out of some services and their replacement with new capabilities.\nProject Objectives\nGBR Online Retail will serve as the direct digital sales channel for GBR, supporting the FTR Programme's objectives by delivering a streamlined, accessible, and inclusive ticketing experience. Passengers will benefit from choice and innovation, with simplified ticketing across digital and physical formats, and personalised journey information. The platform is designed to integrate Railcards, concessions, and support services, ensuring inclusivity from launch.\nGBR's ticketing website will replace the existing 14 train operator company websites and apps into one - with the previous websites and apps ceasing to function. The solution will integrate with industry initiatives such as Fares Reform and Delay Repay, accelerate new product development, and support innovative customer propositions.\nKey outcomes include a trusted one-stop shop for tickets, best price guarantees, seamless support, and a unified customer experience. For the rail industry, benefits include lower operational costs, increased brand impact, and a platform that drives innovation and competitiveness. The approach emphasises continuous improvement, data-driven customer insights, and rapid response to market opportunities. Hooks will be built in to enable the use of Machine Learning and Artificial Intelligence.\nConfidentiality Agreement\nInterested suppliers must enter into and sign a Confidentiality Agreement with DFTO before any procurement documents are released to them. A copy of the Confidentiality Agreement can be found on the Delta eSourcing platform. Interested suppliers should send their company and contact details to DFTO via the Delta eSourcing Message Centre, as described in the Delta eSourcing platform, and a populated Confidentiality Agreement will be sent to them via DocuSign.\nUpon submission of the completed Confidentiality Agreement, access shall be granted to the procurement documents which outline the project scope and key timelines, including the formal next steps in the procurement process.\nPublication of this notice does not bind DFTO or its subsidiaries, or any related person, in any way regarding the subject matter of this notice and it is possible that no resulting contract will be awarded.\nDFTO expressly reserves the right to amend details of the scope, requirements, contract duration, start and end dates, or any other matter, detailed within this notice. In no circumstances will DFTO be liable for any costs incurred by any person participating (or considering participating) in this procurement procedure.\nNovation or Assignment\nDFTO is acting on its own behalf and also on behalf of GBR and all TOCs (current and future) and the conduct of this procurement process, the right to award the contract, or the contract itself (once awarded) may be transferred, novated or assigned by DFTO to GBR (and / or to any one or more of the TOCs) as best aligns (in the absolute discretion of DFTO) with the structure of the future publicly owned railway. In this notice, “GBR” means the new arm’s length body expected to be set up under primary legislation to be responsible for rail services and infrastructure in Great Britain, and “TOC” means a train operating company that provides, for the time being, railway passenger services and is under the public ownership (direct or indirect) of DFTO, GBR and/or the Secretary of State for Transport (as the case may be).\nContract length\nAn initial term of five (5) years from the contract commencement date plus one further potential extension of three (3) years and two further extensions of one (1) year each. Totalling a potential maximum contract length of ten (10) years.\nContract value (Estimated)\nThe contract value stated in this notice is an indicative estimated value only, based on the total potential contract length of up to ten years inclusive of all contract extensions and any requirements or services marked as could requirements or optional. This is the maximum total value of the contract; the Contracting Authority will look at all combinations of solutions to ensure the best value product is secured for the passenger. \nNote that any development cost element of the resultant contract is expected to be less than 5% of the total contract value; the remainder of the contract would be operational costs.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://dfto.delta-esourcing.com/tenders/UK-UK-London:-Tickets./3QKJ5A2PQ3\nTo respond to this opportunity, please click here: \nhttps://dfto.delta-esourcing.com/respond/3QKJ5A2PQ3"
+                        }
+                    ],
+                    "status": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "active"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": [
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "22459000",
+                                            "description": "Tickets"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "30144400",
+                                            "description": "Automatic fare collection"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "34980000",
+                                            "description": "Transport tickets"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "48000000",
+                                            "description": "Software package and information systems"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "63512000",
+                                            "description": "Sale of travel tickets and package tours services"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "72230000",
+                                            "description": "Custom software development services"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "72250000",
+                                            "description": "System and support services"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "72260000",
+                                            "description": "Software-related services"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "relatedLot": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "1"
+                                }
+                            ]
+                        }
+                    ],
+                    "value": {
+                        "amountGross": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": 804000000
+                            }
+                        ],
+                        "amount": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": 670000000
+                            }
+                        ],
+                        "currency": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "GBP"
+                            }
+                        ]
+                    },
+                    "procurementMethod": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "selective"
+                        }
+                    ],
+                    "procurementMethodDetails": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "Competitive flexible procedure"
+                        }
+                    ],
+                    "procedure": {
+                        "features": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "Competitive flexible procedure under sections 19 and 20 of the Procurement Act 2023.\nDFTO currently anticipates that the procedure will include: \nSignature of a Confidentiality Agreement by both parties before release of any procurement documentation to an interested supplier or group of suppliers (referred to as a  “Candidate” at this stage);\nInvitation to Participate stage to shortlist Candidates with Procurement Specific Questionnaire (PSQ) and Conditions of Participation., \nThe PSQ and the conditions of participation within are designed to assess responses and down select the most suitable Candidates. Candidate selection will include scored questions regarding technical ability.\nThe top four (4) ranking Candidates, achieving at least the minimum threshold score of 72% (including a minimum score of 6 out of 10 for each individual technical question) for the technical questions (B1 to B5 in Part 3B) of the ITP PSQ and who pass all other conditions within the PSQ, including conditions of participation, will be shortlisted to participate in the invitation to negotiate (ITN) stage. Where a lower number of Candidates meets those levels (achieving at least minimum threshold scores and passing all other conditions), that lower number will be shortlisted.\nIn the event of a scoring tie, where determination of fourth place cannot be separated by score, all Candidates included in that tie (along with the Candidate(s), if any, ranked above that) will be shortlisted.\nInvitation to Negotiate stage for shortlisted Candidates (then referred to as “Bidders”) with an initial bid submission and clarification phase and then an anticipated best and final offer (BAFO) phase, prior to governance, award and mobilisation. The ITN stage will focus on each Bidder’s technical solution (quality) submission, social value commitments and pricing submission.\nIt is currently anticipated by DFTO that initial bid submissions will be used only for the purposes of informing discussions during the clarification phase, and that these will not be formally evaluated or scored and, accordingly, there will be no down-selection of Bidders ahead of BAFO. However, DFTO reserves the right to change this approach, for example where there are a greater number of Bidders than anticipated due to a tie in PSQ scoring. The approach will be confirmed in the ITN, when that is issued. \nEach of the evaluation and award criteria, and the steps and timings for the procedure, are subject to refinement prior to ITN launch. \nFurther details can be found within the ITP or subsequently the ITN Part 1 - instructions. clarifications and/ or negotiations may be made on technical solution (quality), pricing and contract submissions. BAFO submissions shall be assessed utilising a comprehensive evaluation process to determine the Most Advantageous Tender (MAT).\nThe governance, award and contract mobilisation phase will commence on the selection of the preferred Bidder."
+                            }
+                        ]
+                    },
+                    "mainProcurementCategory": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "services"
+                        }
+                    ],
+                    "aboveThreshold": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": true
+                        }
+                    ],
+                    "submissionMethodDetails": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "https://dfto.delta-esourcing.com/respond/A6USZFRFR6"
+                        },
+                        {
+                            "releaseID": "120045-2026",
+                            "releaseDate": "2026-12-17T18:41:04Z",
+                            "releaseTag": [
+                                "tenderUpdate"
+                            ],
+                            "value": "https://dfto.delta-esourcing.com/respond/3QKJ5A2PQ3"
+                        }
+                    ],
+                    "submissionTerms": {
+                        "electronicSubmissionPolicy": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "allowed"
+                            }
+                        ],
+                        "languages": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": [
+                                    "en"
+                                ]
+                            }
+                        ]
+                    },
+                    "expressionOfInterestDeadline": [
+                        {
+                            "releaseID": "115137-2026",
+                            "releaseDate": "2026-12-04T13:18:10Z",
+                            "releaseTag": [
+                                "tender"
+                            ],
+                            "value": "2027-01-18T12:00:00+00:00"
+                        },
+                        {
+                            "releaseID": "120045-2026",
+                            "releaseDate": "2026-12-17T18:41:04Z",
+                            "releaseTag": [
+                                "tenderUpdate"
+                            ],
+                            "value": "2027-02-01T12:00:00+00:00"
+                        }
+                    ],
+                    "enquiryPeriod": {
+                        "endDate": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "2026-12-10T00:00:00+00:00"
+                            },
+                            {
+                                "releaseID": "120045-2026",
+                                "releaseDate": "2026-12-17T18:41:04Z",
+                                "releaseTag": [
+                                    "tenderUpdate"
+                                ],
+                                "value": "2027-02-01T12:00:00+00:00"
+                            }
+                        ]
+                    },
+                    "awardPeriod": {
+                        "endDate": [
+                            {
+                                "releaseID": "115137-2026",
+                                "releaseDate": "2026-12-04T13:18:10Z",
+                                "releaseTag": [
+                                    "tender"
+                                ],
+                                "value": "2027-09-30T23:59:59+01:00"
+                            },
+                            {
+                                "releaseID": "120045-2026",
+                                "releaseDate": "2026-12-17T18:41:04Z",
+                                "releaseTag": [
+                                    "tenderUpdate"
+                                ],
+                                "value": "2027-10-07T23:59:59+01:00"
+                            }
+                        ]
+                    },
+                    "lots": [
+                        {
+                            "id": "1",
+                            "status": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "active"
+                                }
+                            ],
+                            "value": {
+                                "amountGross": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": 804000000
+                                    }
+                                ],
+                                "amount": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": 670000000
+                                    }
+                                ],
+                                "currency": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": "GBP"
+                                    }
+                                ]
+                            },
+                            "awardCriteria": {
+                                "criteria": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": [
+                                            {
+                                                "type": "quality",
+                                                "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                                "description": "Quality",
+                                                "numbers": [
+                                                    {
+                                                        "number": 50,
+                                                        "weight": "percentageExact"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "type": "price",
+                                                "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                                "description": "Price",
+                                                "numbers": [
+                                                    {
+                                                        "number": 30,
+                                                        "weight": "percentageExact"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "type": "quality",
+                                                "name": "Refer to CFP ITP Part 1 - Instructions for more details",
+                                                "description": "Social value",
+                                                "numbers": [
+                                                    {
+                                                        "number": 20,
+                                                        "weight": "percentageExact"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            "suitability": {
+                                "sme": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": true
+                                    }
+                                ]
+                            },
+                            "contractPeriod": {
+                                "startDate": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": "2027-09-30T00:00:00+01:00"
+                                    },
+                                    {
+                                        "releaseID": "120045-2026",
+                                        "releaseDate": "2026-12-17T18:41:04Z",
+                                        "releaseTag": [
+                                            "tenderUpdate"
+                                        ],
+                                        "value": "2027-10-08T00:00:00+01:00"
+                                    }
+                                ],
+                                "endDate": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": "2032-09-29T23:59:59+01:00"
+                                    },
+                                    {
+                                        "releaseID": "120045-2026",
+                                        "releaseDate": "2026-12-17T18:41:04Z",
+                                        "releaseTag": [
+                                            "tenderUpdate"
+                                        ],
+                                        "value": "2032-10-07T23:59:59+01:00"
+                                    }
+                                ],
+                                "maxExtentDate": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": "2037-09-29T23:59:59+01:00"
+                                    },
+                                    {
+                                        "releaseID": "120045-2026",
+                                        "releaseDate": "2026-12-17T18:41:04Z",
+                                        "releaseTag": [
+                                            "tenderUpdate"
+                                        ],
+                                        "value": "2037-10-07T23:59:59+01:00"
+                                    }
+                                ]
+                            },
+                            "hasRenewal": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": true
+                                }
+                            ],
+                            "renewal": {
+                                "description": [
+                                    {
+                                        "releaseID": "115137-2026",
+                                        "releaseDate": "2026-12-04T13:18:10Z",
+                                        "releaseTag": [
+                                            "tender"
+                                        ],
+                                        "value": "Contract to be extendable by one period of up to three (3) years plus a further two periods of up to one (1) year each, subject to a total term not exceeding ten (10) years."
+                                    }
+                                ]
+                            },
+                            "description": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": null
+                                }
+                            ]
+                        }
+                    ],
+                    "documents": [
+                        {
+                            "id": "conflictOfInterest",
+                            "documentType": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "conflictOfInterest"
+                                }
+                            ],
+                            "description": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "Not published"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "115137-2026",
+                            "documentType": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "tenderNotice"
+                                }
+                            ],
+                            "noticeType": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "UK4"
+                                }
+                            ],
+                            "description": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "Tender notice on Find a Tender"
+                                }
+                            ],
+                            "url": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "https://www.find-tender.service.gov.uk/Notice/115137-2026"
+                                }
+                            ],
+                            "datePublished": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "2026-12-04T13:18:10Z"
+                                }
+                            ],
+                            "format": [
+                                {
+                                    "releaseID": "115137-2026",
+                                    "releaseDate": "2026-12-04T13:18:10Z",
+                                    "releaseTag": [
+                                        "tender"
+                                    ],
+                                    "value": "text/html"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "120045-2026",
+                            "documentType": [
+                                {
+                                    "releaseID": "120045-2026",
+                                    "releaseDate": "2026-12-17T18:41:04Z",
+                                    "releaseTag": [
+                                        "tenderUpdate"
+                                    ],
+                                    "value": "tenderNotice"
+                                }
+                            ],
+                            "noticeType": [
+                                {
+                                    "releaseID": "120045-2026",
+                                    "releaseDate": "2026-12-17T18:41:04Z",
+                                    "releaseTag": [
+                                        "tenderUpdate"
+                                    ],
+                                    "value": "UK4"
+                                }
+                            ],
+                            "description": [
+                                {
+                                    "releaseID": "120045-2026",
+                                    "releaseDate": "2026-12-17T18:41:04Z",
+                                    "releaseTag": [
+                                        "tenderUpdate"
+                                    ],
+                                    "value": "Tender notice on Find a Tender"
+                                }
+                            ],
+                            "url": [
+                                {
+                                    "releaseID": "120045-2026",
+                                    "releaseDate": "2026-12-17T18:41:04Z",
+                                    "releaseTag": [
+                                        "tenderUpdate"
+                                    ],
+                                    "value": "https://www.find-tender.service.gov.uk/Notice/120045-2026"
+                                }
+                            ],
+                            "datePublished": [
+                                {
+                                    "releaseID": "120045-2026",
+                                    "releaseDate": "2026-12-17T18:41:04Z",
+                                    "releaseTag": [
+                                        "tenderUpdate"
+                                    ],
+                                    "value": "2026-12-17T18:41:04Z"
+                                }
+                            ],
+                            "format": [
+                                {
+                                    "releaseID": "120045-2026",
+                                    "releaseDate": "2026-12-17T18:41:04Z",
+                                    "releaseTag": [
+                                        "tenderUpdate"
+                                    ],
+                                    "value": "text/html"
+                                }
+                            ]
+                        }
+                    ],
+                    "amendments": [
+                        {
+                            "id": "120045-2026",
+                            "description": [
+                                {
+                                    "releaseID": "120045-2026",
+                                    "releaseDate": "2026-12-17T18:41:04Z",
+                                    "releaseTag": [
+                                        "tenderUpdate"
+                                    ],
+                                    "value": "The deadline for Requests to Participate and the Enquiry date for this procurement have been extended as detailed on this notice."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "language": [
+                    {
+                        "releaseID": "115137-2026",
+                        "releaseDate": "2026-12-04T13:18:10Z",
+                        "releaseTag": [
+                            "tender"
+                        ],
+                        "value": "en"
+                    }
+                ],
+                "extensions": [
+                    {
+                        "releaseID": "115137-2026",
+                        "releaseDate": "2026-12-04T13:18:10Z",
+                        "releaseTag": [
+                            "tender"
+                        ],
+                        "value": [
+                            "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_performance_failures_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+                            "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

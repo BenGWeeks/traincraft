@@ -1,0 +1,2915 @@
+{
+    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-05ec30",
+    "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+    },
+    "publishedDate": "2025-12-01T15:43:53Z",
+    "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+    "version": "1.1",
+    "extensions": [
+        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+    ],
+    "packages": [
+        "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-05ec30"
+    ],
+    "records": [
+        {
+            "ocid": "ocds-h6vhtk-05ec30",
+            "releases": [
+                {
+                    "ocid": "ocds-h6vhtk-05ec30",
+                    "id": "078591-2025",
+                    "tag": [
+                        "planning"
+                    ],
+                    "date": "2025-12-01T15:43:52Z",
+                    "initiationType": "tender",
+                    "parties": [
+                        {
+                            "name": "DFT OPERATOR LIMITED",
+                            "id": "GB-COH-07141122",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "07141122"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PXPM-5448-GHBZ"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "Waterloo General Office 2nd Floor",
+                                "locality": "London",
+                                "postalCode": "SE1 8SW",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI45"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@dftoperator.co.uk"
+                            },
+                            "roles": [
+                                "buyer"
+                            ],
+                            "details": {
+                                "classifications": [
+                                    {
+                                        "scheme": "UK_CA_TYPE",
+                                        "id": "publicUndertaking",
+                                        "description": "Public undertaking"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "name": "Department for Transport",
+                            "id": "GB-PPON-PLTC-5358-LTWZ",
+                            "identifier": {
+                                "scheme": "GB-PPON",
+                                "id": "PLTC-5358-LTWZ"
+                            },
+                            "address": {
+                                "streetAddress": "33 Horseferry Road",
+                                "locality": "London",
+                                "postalCode": "SW1P 4DR",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI32"
+                            },
+                            "contactPoint": {
+                                "email": "mycommercial@dft.gov.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor."
+                        },
+                        {
+                            "name": "NETWORK RAIL INFRASTRUCTURE LIMITED",
+                            "id": "GB-COH-02904587",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "02904587"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PNZN-9524-VCQJ"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "Waterloo General Office",
+                                "locality": "London",
+                                "postalCode": "SE1 8SW",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI45"
+                            },
+                            "contactPoint": {
+                                "email": "rsc&pprocurementoperations@networkrail.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        },
+                        {
+                            "name": "RAIL DELIVERY GROUP LIMITED",
+                            "id": "GB-COH-08176197",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "08176197"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PMXW-9895-MJXN"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "First Floor North",
+                                "locality": "London",
+                                "postalCode": "EC4V 3DS",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI31"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@raildeliverygroup.com"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        },
+                        {
+                            "name": "C2C RAILWAY LIMITED",
+                            "id": "GB-COH-04659669",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "04659669"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PCHL-2158-CTCQ"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "Floor 7, Centennium House, 100 Lower Thames Street",
+                                "locality": "London",
+                                "postalCode": "EC3R 6DL",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI31"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@c2crail.net"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        },
+                        {
+                            "name": "GA TRAINS LIMITED",
+                            "id": "GB-COH-12544897",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "12544897"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PNZP-3886-PVCD"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "One Stratford Place, Montfitchet Road",
+                                "locality": "London",
+                                "postalCode": "E20 1EJ",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI41"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@greateranglia.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        },
+                        {
+                            "name": "NORTHERN TRAINS LIMITED",
+                            "id": "GB-COH-03076444",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "03076444"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PZCJ-2164-HJQZ"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "George Stephenson House",
+                                "locality": "York",
+                                "postalCode": "YO1 6JT",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKE21"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@northernrailway.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        },
+                        {
+                            "name": "SE TRAINS LIMITED",
+                            "id": "GB-COH-03266762",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "03266762"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PWRR-2348-DXXP"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "Second Floor",
+                                "locality": "London",
+                                "postalCode": "SE1 2AU",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI44"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@southeasternrailway.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        },
+                        {
+                            "name": "SOUTH WESTERN RAILWAY LIMITED",
+                            "id": "GB-COH-03266760",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "03266760"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PQHL-7495-VCQT"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "South Bank Central 4th Floor, 30 Stamford Street,",
+                                "locality": "London",
+                                "postalCode": "SE1 9LQ",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKI44"
+                            },
+                            "contactPoint": {
+                                "email": "Procurement@dftoperator.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        },
+                        {
+                            "name": "TRANSPENNINE TRAINS LIMITED",
+                            "id": "GB-COH-12544930",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "12544930"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PXNX-1214-CQYL"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "7th Floor, Bridgewater House",
+                                "locality": "Manchester",
+                                "postalCode": "M1 6LT",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKD33"
+                            },
+                            "contactPoint": {
+                                "email": "procurement.services@tpexpress.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        },
+                        {
+                            "name": "LONDON NORTH EASTERN RAILWAY LIMITED",
+                            "id": "GB-COH-04659712",
+                            "identifier": {
+                                "scheme": "GB-COH",
+                                "id": "04659712"
+                            },
+                            "additionalIdentifiers": [
+                                {
+                                    "scheme": "GB-PPON",
+                                    "id": "PQZP-5496-ZTHY"
+                                }
+                            ],
+                            "address": {
+                                "streetAddress": "West Offices",
+                                "locality": "York",
+                                "postalCode": "YO1 6GA",
+                                "country": "GB",
+                                "countryName": "United Kingdom",
+                                "region": "UKE21"
+                            },
+                            "contactPoint": {
+                                "email": "procurement@lner.co.uk"
+                            },
+                            "roles": [
+                                "procuringEntity"
+                            ],
+                            "roleDetails": "Contributor"
+                        }
+                    ],
+                    "buyer": {
+                        "id": "GB-COH-07141122",
+                        "name": "DFT OPERATOR LIMITED"
+                    },
+                    "planning": {
+                        "milestones": [
+                            {
+                                "id": "engagement",
+                                "type": "engagement",
+                                "description": "To facilitate market engagement, DFTO intends to hold an open day supplier session followed by a series of additional engagement activities, with further details provided in the MOI. \nThe open day supplier session is to be held on 11th December 2025 ,online via Microsoft Teams or equivalent.  \nBefore further information on the scope and engagement process of this project can be shared, suppliers must review and sign a Non-Disclosure Agreement (NDA). \nSuppliers intending to participate in the Pre Market Engagement are required to notify DFTO by submitting an expression of interest and completing the NDA. Both must be uploaded via the Message Centre through the Delta E-Sourcing Platform link below by 17:00 on 8th December 2025 : \nhttps://www.delta-esourcing.com/respond/8U5B2W69TG\nUpon submission of the completed NDA, access shall be granted to the Memorandum of Information. This document outlines the project background, objectives, and key timelines, including the formal next steps in the market engagement process.\nIf you wish to request access to the MOI after 8th December 2025, please contact procurement@dftoperator.co.uk. We will arrange for an NDA to be signed and provide access to the MOI and published engagement materials upon request; however, participation in the engagement sessions cannot be guaranteed. Those who miss the deadline to participate in the market engagement sessions may still submit a request however inclusion is at DFTO discretion. \nPublication of this notice does not bind DFTO or subsidiaries, or any related person, in any way regarding the subject matter of this notice and it is possible that no procurement process will be launched in respect of the subject matter of this Pre-Market Engagement Exercise or that no resulting contract will be awarded.  DFTO expressly reserves the right to amend details of the anticipated scope, requirements, contract duration, start and end dates, or any other matter, detailed within this notice.  In no circumstances will DFTO be liable for any costs incurred by the suppliers.\nThis preliminary market engagement exercise does not constitute a formal procurement process, and participation in it does not confer any advantage or guarantee of success in any future procurement exercise.\nWhere used throughout this notice, the meaning of Train Operating Companies includes all and any of those train operating companies who, currently or in the future, provide services for the carriage of passengers by railway:\na)\tunder a franchise agreement with the Secretary of State within the meaning of section 23(3) of the Railways Act 1993 or \nb)\tunder, or secured under, the Secretary of State's duty in section 30(1) of the Railways Act 1993; or \nc)\tin accordance with legislation which supersedes or amends the powers referred to in a) and b), including where such powers are transferred from the Secretary of State to another body.  \nThe list of current providers of services for the carriage of passengers by railway under these provisions can be found at https://www.gov.uk/guidance/public-register-of-rail-passenger-contracts.\nNovation or Assignment\nThe conduct of this preliminary market engagement exercise, any subsequent procurement process, and / or any resulting contract, may be transferred, novated or assigned by DFTO to (or delivered for the benefit of) one or more Train Operating Companies, or any successor parent company to a Train Operating Company, or any other relevant entity, following a corporate restructuring or similar circumstance, or to align to the allocation of responsibilities between relevant sector participants, including those entities that are owned (directly or indirectly) by the Secretary of State for Transport. This may include, for example, novation of any resulting contract(s) to Great British Railways after it is launched.\nDepending on the contracting approach, any resulting contract(s) may be a utilities contract (special regime contract) for the purposes of the Procurement Act 2023.\nIf you have any questions or require assistance, please contact procurement@dftoperator.co.uk directly.",
+                                "dueDate": "2026-01-31T23:59:59Z",
+                                "status": "scheduled"
+                            }
+                        ],
+                        "documents": [
+                            {
+                                "id": "078591-2025",
+                                "documentType": "marketEngagementNotice",
+                                "noticeType": "UK2",
+                                "description": "Preliminary market engagement notice on Find a Tender",
+                                "url": "https://www.find-tender.service.gov.uk/Notice/078591-2025",
+                                "datePublished": "2025-12-01T15:43:52Z",
+                                "format": "text/html"
+                            }
+                        ]
+                    },
+                    "tender": {
+                        "id": "ocds-h6vhtk-05ec30",
+                        "legalBasis": {
+                            "id": "2023/54",
+                            "scheme": "UKPGA",
+                            "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                        },
+                        "title": "GBR Online Retail - Market Engagement",
+                        "description": "Background\nThis preliminary market engagement exercise is being conducted by DfT Operator Limited (DFTO) on the basis described in this notice and in the accompanying documents.\nThe Fares, Ticketing and Retail (FTR) Programme brings together teams from across the rail industry to transform how passengers purchase and use tickets. By modernising outdated fares, enhancing the passenger experience and unlocking retail innovation, the FTR Programme will improve passenger journeys, drive commercial growth and achieve greater cost efficiency across the rail network.\nWe intend to make retail, easy, reliable and smart for passengers using modern technology to bring excellence to the experience. The retail experience will be built on a tech stack containing future-facing technology allowing us to take advantage of retail technical advances as these appear.\nThrough bringing together cross-sector expertise, the FTR Programme is delivering impactful changes for passengers now, ahead of the transition to Great British Railways (GBR). These modernisations will help bring decades of fragmentation and inefficiency to an end through a simpler, more unified railway owned by the public, for the public under GBR.\nThe FTR Programme is actively steering a series of transformational, cross-industry initiatives re-shaping fares, ticketing and retail. They include trials of easier to understand fares, introduction of tap-in, tap-out payments, and the introduction of smart ticketing. The Government released the Railways Bill on 5 November, sharing its policy position on GBR Online Retail in the related information and consultation-see Railways Bill: tickets and retail - GOV.UK. \nThe FTR Programme is a collaboration between the Department for Transport (DfT), DFTO, Rail Delivery Group, Devolved and Regional Transport Bodies, and train operators. It is governed by DfT. The FTR Programme regularly engages with other industry stakeholders and delivery partners including ticketing retailers and campaign groups.\nProject Description\nThe GBR Online Retail project will deliver the passenger-facing channel for GBR, GBR Online (website and app), at launch. The aim is to provide a high-quality national retail and journey information service, aligned with broader GBR branding and transition. This preliminary market engagement exercise will set out the current direction and seek supplier insight ahead of procurement.\nWe will create a unified GBR Online digital experience that: \n•\tSimplifies customer experience and opportunity to increase revenue as a result\n•\tRealises cost efficiencies from reduction in duplication of websites and apps across DfT operator brands and nationalrail.co.uk\n•\tEnables improved service information authority and aligned post journey support\n•\tSupports wider FTR initiatives (e.g., fares reform, delay repay, railcards). \nGBR Online Retail will operate within a fair and open retail market, designed to foster real improvements for passengers and taxpayers, including innovation in customer service, wider ticketing availability and diverse options to support digital journeys.\nEmerging Scope\nIt is currently envisaged that there would be two phases of work under the GBR Online Retail project:\nPhase 1 launch scope (non-exhaustive) \n•\tTicket retailing and associated services (purchase, fulfilment across paper/Barcode/ITSO, seat & cycle reservations, Passenger Assist).\n•\tJourney planning with clear pricing, comparison and best fare guidance.\n•\tLive service information including disruption and future travel advice.\n•\tPost-sale customer support (changes, refunds, Delay Repay).\nPhase Two  : TOC integration - over up to 12-months post-launch to integrate capabilities, across all Department for Transport (DfT) publicly owned operators.   Beyond the Phase 1, GBR may expect the solution to be continually developed and enhanced based on a roadmap that is agreed with GBR and regularly updated based on customer and market needs. It is anticipated that this may see the phase-out of some services delivered in place of new capabilities.\nA significant outcome to GBR of any procurement would be the delivery of an end-to-end accredited online national rail ticket retailing solution, associated payment gateway service and CRM platform, which provides flexibility with regards to future scope and access to APIs for ongoing development opportunities. \nProject Objectives\nGBR Online Retail will serve as the direct digital sales channel for GBR, supporting the FTR Programme's objectives by delivering a streamlined, accessible, and inclusive ticketing experience. Passengers will benefit from clear fare choices, simplified ticketing across digital and physical formats, and personalized journey information. The platform is designed to integrate railcards, concessions, and support services, ensuring inclusivity from launch.\nGBR's ticketing website will combine the existing 14 rail operator websites and apps into one - with the previous websites ceasing to function. The solution will integrate with industry initiatives such as Fares Reform and Delay Repay, accelerate new product development, and support innovative customer propositions. \nKey outcomes include a trusted one-stop shop for tickets, best price guarantees, seamless support, and a unified customer experience. For the rail industry, benefits include lower operational costs, increased brand impact, and a platform that drives innovation and competitiveness. The approach emphasises continuous improvement, data-driven customer insights, and rapid response to market opportunities. Hooks will be built in to enable the use of Machine Learning and Artificial Intelligence.",
+                        "items": [
+                            {
+                                "id": "1",
+                                "additionalClassifications": [
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "22459000",
+                                        "description": "Tickets"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "30144400",
+                                        "description": "Automatic fare collection"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "34980000",
+                                        "description": "Transport tickets"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "48000000",
+                                        "description": "Software package and information systems"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "63512000",
+                                        "description": "Sale of travel tickets and package tours services"
+                                    },
+                                    {
+                                        "scheme": "CPV",
+                                        "id": "72260000",
+                                        "description": "Software-related services"
+                                    }
+                                ],
+                                "relatedLot": "1"
+                            }
+                        ],
+                        "mainProcurementCategory": "services",
+                        "aboveThreshold": true,
+                        "lots": [
+                            {
+                                "id": "1",
+                                "suitability": {
+                                    "sme": true,
+                                    "vcse": true
+                                },
+                                "contractPeriod": {
+                                    "startDate": "2027-01-02T00:00:00Z",
+                                    "endDate": "2033-01-01T23:59:59Z",
+                                    "maxExtentDate": "2039-01-01T23:59:59Z"
+                                },
+                                "hasRenewal": true,
+                                "status": "planning"
+                            }
+                        ],
+                        "status": "planning"
+                    },
+                    "language": "en",
+                    "extensions": [
+                        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+                        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+                        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+                    ]
+                }
+            ],
+            "compiledRelease": {
+                "tag": [
+                    "compiled"
+                ],
+                "id": "ocds-h6vhtk-05ec30-2025-12-01T15:43:52Z",
+                "date": "2025-12-01T15:43:52Z",
+                "ocid": "ocds-h6vhtk-05ec30",
+                "initiationType": "tender",
+                "parties": [
+                    {
+                        "id": "GB-COH-07141122",
+                        "name": "DFT OPERATOR LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "07141122"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PXPM-5448-GHBZ"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "Waterloo General Office 2nd Floor",
+                            "locality": "London",
+                            "postalCode": "SE1 8SW",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI45"
+                        },
+                        "contactPoint": {
+                            "email": "procurement@dftoperator.co.uk"
+                        },
+                        "roles": [
+                            "buyer"
+                        ],
+                        "details": {
+                            "classifications": [
+                                {
+                                    "scheme": "UK_CA_TYPE",
+                                    "id": "publicUndertaking",
+                                    "description": "Public undertaking"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "GB-PPON-PLTC-5358-LTWZ",
+                        "name": "Department for Transport",
+                        "identifier": {
+                            "scheme": "GB-PPON",
+                            "id": "PLTC-5358-LTWZ"
+                        },
+                        "address": {
+                            "streetAddress": "33 Horseferry Road",
+                            "locality": "London",
+                            "postalCode": "SW1P 4DR",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI32"
+                        },
+                        "contactPoint": {
+                            "email": "mycommercial@dft.gov.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor."
+                    },
+                    {
+                        "id": "GB-COH-02904587",
+                        "name": "NETWORK RAIL INFRASTRUCTURE LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "02904587"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PNZN-9524-VCQJ"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "Waterloo General Office",
+                            "locality": "London",
+                            "postalCode": "SE1 8SW",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI45"
+                        },
+                        "contactPoint": {
+                            "email": "rsc&pprocurementoperations@networkrail.co.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    },
+                    {
+                        "id": "GB-COH-08176197",
+                        "name": "RAIL DELIVERY GROUP LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "08176197"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PMXW-9895-MJXN"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "First Floor North",
+                            "locality": "London",
+                            "postalCode": "EC4V 3DS",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI31"
+                        },
+                        "contactPoint": {
+                            "email": "procurement@raildeliverygroup.com"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    },
+                    {
+                        "id": "GB-COH-04659669",
+                        "name": "C2C RAILWAY LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "04659669"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PCHL-2158-CTCQ"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "Floor 7, Centennium House, 100 Lower Thames Street",
+                            "locality": "London",
+                            "postalCode": "EC3R 6DL",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI31"
+                        },
+                        "contactPoint": {
+                            "email": "procurement@c2crail.net"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    },
+                    {
+                        "id": "GB-COH-12544897",
+                        "name": "GA TRAINS LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "12544897"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PNZP-3886-PVCD"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "One Stratford Place, Montfitchet Road",
+                            "locality": "London",
+                            "postalCode": "E20 1EJ",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI41"
+                        },
+                        "contactPoint": {
+                            "email": "procurement@greateranglia.co.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    },
+                    {
+                        "id": "GB-COH-03076444",
+                        "name": "NORTHERN TRAINS LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "03076444"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PZCJ-2164-HJQZ"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "George Stephenson House",
+                            "locality": "York",
+                            "postalCode": "YO1 6JT",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKE21"
+                        },
+                        "contactPoint": {
+                            "email": "procurement@northernrailway.co.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    },
+                    {
+                        "id": "GB-COH-03266762",
+                        "name": "SE TRAINS LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "03266762"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PWRR-2348-DXXP"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "Second Floor",
+                            "locality": "London",
+                            "postalCode": "SE1 2AU",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI44"
+                        },
+                        "contactPoint": {
+                            "email": "procurement@southeasternrailway.co.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    },
+                    {
+                        "id": "GB-COH-03266760",
+                        "name": "SOUTH WESTERN RAILWAY LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "03266760"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PQHL-7495-VCQT"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "South Bank Central 4th Floor, 30 Stamford Street,",
+                            "locality": "London",
+                            "postalCode": "SE1 9LQ",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKI44"
+                        },
+                        "contactPoint": {
+                            "email": "Procurement@dftoperator.co.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    },
+                    {
+                        "id": "GB-COH-12544930",
+                        "name": "TRANSPENNINE TRAINS LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "12544930"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PXNX-1214-CQYL"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "7th Floor, Bridgewater House",
+                            "locality": "Manchester",
+                            "postalCode": "M1 6LT",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKD33"
+                        },
+                        "contactPoint": {
+                            "email": "procurement.services@tpexpress.co.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    },
+                    {
+                        "id": "GB-COH-04659712",
+                        "name": "LONDON NORTH EASTERN RAILWAY LIMITED",
+                        "identifier": {
+                            "scheme": "GB-COH",
+                            "id": "04659712"
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "scheme": "GB-PPON",
+                                "id": "PQZP-5496-ZTHY"
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": "West Offices",
+                            "locality": "York",
+                            "postalCode": "YO1 6GA",
+                            "country": "GB",
+                            "countryName": "United Kingdom",
+                            "region": "UKE21"
+                        },
+                        "contactPoint": {
+                            "email": "procurement@lner.co.uk"
+                        },
+                        "roles": [
+                            "procuringEntity"
+                        ],
+                        "roleDetails": "Contributor"
+                    }
+                ],
+                "buyer": {
+                    "id": "GB-COH-07141122",
+                    "name": "DFT OPERATOR LIMITED"
+                },
+                "planning": {
+                    "milestones": [
+                        {
+                            "id": "engagement",
+                            "type": "engagement",
+                            "description": "To facilitate market engagement, DFTO intends to hold an open day supplier session followed by a series of additional engagement activities, with further details provided in the MOI. \nThe open day supplier session is to be held on 11th December 2025 ,online via Microsoft Teams or equivalent.  \nBefore further information on the scope and engagement process of this project can be shared, suppliers must review and sign a Non-Disclosure Agreement (NDA). \nSuppliers intending to participate in the Pre Market Engagement are required to notify DFTO by submitting an expression of interest and completing the NDA. Both must be uploaded via the Message Centre through the Delta E-Sourcing Platform link below by 17:00 on 8th December 2025 : \nhttps://www.delta-esourcing.com/respond/8U5B2W69TG\nUpon submission of the completed NDA, access shall be granted to the Memorandum of Information. This document outlines the project background, objectives, and key timelines, including the formal next steps in the market engagement process.\nIf you wish to request access to the MOI after 8th December 2025, please contact procurement@dftoperator.co.uk. We will arrange for an NDA to be signed and provide access to the MOI and published engagement materials upon request; however, participation in the engagement sessions cannot be guaranteed. Those who miss the deadline to participate in the market engagement sessions may still submit a request however inclusion is at DFTO discretion. \nPublication of this notice does not bind DFTO or subsidiaries, or any related person, in any way regarding the subject matter of this notice and it is possible that no procurement process will be launched in respect of the subject matter of this Pre-Market Engagement Exercise or that no resulting contract will be awarded.  DFTO expressly reserves the right to amend details of the anticipated scope, requirements, contract duration, start and end dates, or any other matter, detailed within this notice.  In no circumstances will DFTO be liable for any costs incurred by the suppliers.\nThis preliminary market engagement exercise does not constitute a formal procurement process, and participation in it does not confer any advantage or guarantee of success in any future procurement exercise.\nWhere used throughout this notice, the meaning of Train Operating Companies includes all and any of those train operating companies who, currently or in the future, provide services for the carriage of passengers by railway:\na)\tunder a franchise agreement with the Secretary of State within the meaning of section 23(3) of the Railways Act 1993 or \nb)\tunder, or secured under, the Secretary of State's duty in section 30(1) of the Railways Act 1993; or \nc)\tin accordance with legislation which supersedes or amends the powers referred to in a) and b), including where such powers are transferred from the Secretary of State to another body.  \nThe list of current providers of services for the carriage of passengers by railway under these provisions can be found at https://www.gov.uk/guidance/public-register-of-rail-passenger-contracts.\nNovation or Assignment\nThe conduct of this preliminary market engagement exercise, any subsequent procurement process, and / or any resulting contract, may be transferred, novated or assigned by DFTO to (or delivered for the benefit of) one or more Train Operating Companies, or any successor parent company to a Train Operating Company, or any other relevant entity, following a corporate restructuring or similar circumstance, or to align to the allocation of responsibilities between relevant sector participants, including those entities that are owned (directly or indirectly) by the Secretary of State for Transport. This may include, for example, novation of any resulting contract(s) to Great British Railways after it is launched.\nDepending on the contracting approach, any resulting contract(s) may be a utilities contract (special regime contract) for the purposes of the Procurement Act 2023.\nIf you have any questions or require assistance, please contact procurement@dftoperator.co.uk directly.",
+                            "dueDate": "2026-01-31T23:59:59Z",
+                            "status": "scheduled"
+                        }
+                    ],
+                    "documents": [
+                        {
+                            "id": "078591-2025",
+                            "documentType": "marketEngagementNotice",
+                            "noticeType": "UK2",
+                            "description": "Preliminary market engagement notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/078591-2025",
+                            "datePublished": "2025-12-01T15:43:52Z",
+                            "format": "text/html"
+                        }
+                    ]
+                },
+                "tender": {
+                    "id": "ocds-h6vhtk-05ec30",
+                    "legalBasis": {
+                        "id": "2023/54",
+                        "scheme": "UKPGA",
+                        "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                    },
+                    "title": "GBR Online Retail - Market Engagement",
+                    "description": "Background\nThis preliminary market engagement exercise is being conducted by DfT Operator Limited (DFTO) on the basis described in this notice and in the accompanying documents.\nThe Fares, Ticketing and Retail (FTR) Programme brings together teams from across the rail industry to transform how passengers purchase and use tickets. By modernising outdated fares, enhancing the passenger experience and unlocking retail innovation, the FTR Programme will improve passenger journeys, drive commercial growth and achieve greater cost efficiency across the rail network.\nWe intend to make retail, easy, reliable and smart for passengers using modern technology to bring excellence to the experience. The retail experience will be built on a tech stack containing future-facing technology allowing us to take advantage of retail technical advances as these appear.\nThrough bringing together cross-sector expertise, the FTR Programme is delivering impactful changes for passengers now, ahead of the transition to Great British Railways (GBR). These modernisations will help bring decades of fragmentation and inefficiency to an end through a simpler, more unified railway owned by the public, for the public under GBR.\nThe FTR Programme is actively steering a series of transformational, cross-industry initiatives re-shaping fares, ticketing and retail. They include trials of easier to understand fares, introduction of tap-in, tap-out payments, and the introduction of smart ticketing. The Government released the Railways Bill on 5 November, sharing its policy position on GBR Online Retail in the related information and consultation-see Railways Bill: tickets and retail - GOV.UK. \nThe FTR Programme is a collaboration between the Department for Transport (DfT), DFTO, Rail Delivery Group, Devolved and Regional Transport Bodies, and train operators. It is governed by DfT. The FTR Programme regularly engages with other industry stakeholders and delivery partners including ticketing retailers and campaign groups.\nProject Description\nThe GBR Online Retail project will deliver the passenger-facing channel for GBR, GBR Online (website and app), at launch. The aim is to provide a high-quality national retail and journey information service, aligned with broader GBR branding and transition. This preliminary market engagement exercise will set out the current direction and seek supplier insight ahead of procurement.\nWe will create a unified GBR Online digital experience that: \n•\tSimplifies customer experience and opportunity to increase revenue as a result\n•\tRealises cost efficiencies from reduction in duplication of websites and apps across DfT operator brands and nationalrail.co.uk\n•\tEnables improved service information authority and aligned post journey support\n•\tSupports wider FTR initiatives (e.g., fares reform, delay repay, railcards). \nGBR Online Retail will operate within a fair and open retail market, designed to foster real improvements for passengers and taxpayers, including innovation in customer service, wider ticketing availability and diverse options to support digital journeys.\nEmerging Scope\nIt is currently envisaged that there would be two phases of work under the GBR Online Retail project:\nPhase 1 launch scope (non-exhaustive) \n•\tTicket retailing and associated services (purchase, fulfilment across paper/Barcode/ITSO, seat & cycle reservations, Passenger Assist).\n•\tJourney planning with clear pricing, comparison and best fare guidance.\n•\tLive service information including disruption and future travel advice.\n•\tPost-sale customer support (changes, refunds, Delay Repay).\nPhase Two  : TOC integration - over up to 12-months post-launch to integrate capabilities, across all Department for Transport (DfT) publicly owned operators.   Beyond the Phase 1, GBR may expect the solution to be continually developed and enhanced based on a roadmap that is agreed with GBR and regularly updated based on customer and market needs. It is anticipated that this may see the phase-out of some services delivered in place of new capabilities.\nA significant outcome to GBR of any procurement would be the delivery of an end-to-end accredited online national rail ticket retailing solution, associated payment gateway service and CRM platform, which provides flexibility with regards to future scope and access to APIs for ongoing development opportunities. \nProject Objectives\nGBR Online Retail will serve as the direct digital sales channel for GBR, supporting the FTR Programme's objectives by delivering a streamlined, accessible, and inclusive ticketing experience. Passengers will benefit from clear fare choices, simplified ticketing across digital and physical formats, and personalized journey information. The platform is designed to integrate railcards, concessions, and support services, ensuring inclusivity from launch.\nGBR's ticketing website will combine the existing 14 rail operator websites and apps into one - with the previous websites ceasing to function. The solution will integrate with industry initiatives such as Fares Reform and Delay Repay, accelerate new product development, and support innovative customer propositions. \nKey outcomes include a trusted one-stop shop for tickets, best price guarantees, seamless support, and a unified customer experience. For the rail industry, benefits include lower operational costs, increased brand impact, and a platform that drives innovation and competitiveness. The approach emphasises continuous improvement, data-driven customer insights, and rapid response to market opportunities. Hooks will be built in to enable the use of Machine Learning and Artificial Intelligence.",
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "22459000",
+                                    "description": "Tickets"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "30144400",
+                                    "description": "Automatic fare collection"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "34980000",
+                                    "description": "Transport tickets"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "48000000",
+                                    "description": "Software package and information systems"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "63512000",
+                                    "description": "Sale of travel tickets and package tours services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "72260000",
+                                    "description": "Software-related services"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "mainProcurementCategory": "services",
+                    "aboveThreshold": true,
+                    "lots": [
+                        {
+                            "id": "1",
+                            "suitability": {
+                                "sme": true,
+                                "vcse": true
+                            },
+                            "contractPeriod": {
+                                "startDate": "2027-01-02T00:00:00Z",
+                                "endDate": "2033-01-01T23:59:59Z",
+                                "maxExtentDate": "2039-01-01T23:59:59Z"
+                            },
+                            "hasRenewal": true,
+                            "status": "planning"
+                        }
+                    ],
+                    "status": "planning"
+                },
+                "language": "en",
+                "extensions": [
+                    "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+                    "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+                    "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+                ]
+            },
+            "versionedRelease": {
+                "ocid": "ocds-h6vhtk-05ec30",
+                "initiationType": [
+                    {
+                        "releaseID": "078591-2025",
+                        "releaseDate": "2025-12-01T15:43:52Z",
+                        "releaseTag": [
+                            "planning"
+                        ],
+                        "value": "tender"
+                    }
+                ],
+                "parties": [
+                    {
+                        "id": "GB-COH-07141122",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "DFT OPERATOR LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "07141122"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PXPM-5448-GHBZ"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "Waterloo General Office 2nd Floor"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "SE1 8SW"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKI45"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "procurement@dftoperator.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "buyer"
+                                ]
+                            }
+                        ],
+                        "details": {
+                            "classifications": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": [
+                                        {
+                                            "scheme": "UK_CA_TYPE",
+                                            "id": "publicUndertaking",
+                                            "description": "Public undertaking"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "GB-PPON-PLTC-5358-LTWZ",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Department for Transport"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-PPON"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "PLTC-5358-LTWZ"
+                                }
+                            ]
+                        },
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "33 Horseferry Road"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "SW1P 4DR"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKI32"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "mycommercial@dft.gov.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-02904587",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "NETWORK RAIL INFRASTRUCTURE LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "02904587"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PNZN-9524-VCQJ"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "Waterloo General Office"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "SE1 8SW"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKI45"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "rsc&pprocurementoperations@networkrail.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-08176197",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "RAIL DELIVERY GROUP LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "08176197"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PMXW-9895-MJXN"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "First Floor North"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "EC4V 3DS"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKI31"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "procurement@raildeliverygroup.com"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-04659669",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "C2C RAILWAY LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "04659669"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PCHL-2158-CTCQ"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "Floor 7, Centennium House, 100 Lower Thames Street"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "EC3R 6DL"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKI31"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "procurement@c2crail.net"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-12544897",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "GA TRAINS LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "12544897"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PNZP-3886-PVCD"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "One Stratford Place, Montfitchet Road"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "E20 1EJ"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKI41"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "procurement@greateranglia.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-03076444",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "NORTHERN TRAINS LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "03076444"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PZCJ-2164-HJQZ"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "George Stephenson House"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "York"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "YO1 6JT"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKE21"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "procurement@northernrailway.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-03266762",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "SE TRAINS LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "03266762"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PWRR-2348-DXXP"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "Second Floor"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "SE1 2AU"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKI44"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "procurement@southeasternrailway.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-03266760",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "SOUTH WESTERN RAILWAY LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "03266760"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PQHL-7495-VCQT"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "South Bank Central 4th Floor, 30 Stamford Street,"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "London"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "SE1 9LQ"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKI44"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "Procurement@dftoperator.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-12544930",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "TRANSPENNINE TRAINS LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "12544930"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PXNX-1214-CQYL"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "7th Floor, Bridgewater House"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "Manchester"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "M1 6LT"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKD33"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "procurement.services@tpexpress.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "GB-COH-04659712",
+                        "name": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "LONDON NORTH EASTERN RAILWAY LIMITED"
+                            }
+                        ],
+                        "identifier": {
+                            "scheme": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB-COH"
+                                }
+                            ],
+                            "id": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "04659712"
+                                }
+                            ]
+                        },
+                        "additionalIdentifiers": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    {
+                                        "scheme": "GB-PPON",
+                                        "id": "PQZP-5496-ZTHY"
+                                    }
+                                ]
+                            }
+                        ],
+                        "address": {
+                            "streetAddress": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "West Offices"
+                                }
+                            ],
+                            "locality": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "York"
+                                }
+                            ],
+                            "postalCode": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "YO1 6GA"
+                                }
+                            ],
+                            "country": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "GB"
+                                }
+                            ],
+                            "countryName": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "United Kingdom"
+                                }
+                            ],
+                            "region": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UKE21"
+                                }
+                            ]
+                        },
+                        "contactPoint": {
+                            "email": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "procurement@lner.co.uk"
+                                }
+                            ]
+                        },
+                        "roles": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": [
+                                    "procuringEntity"
+                                ]
+                            }
+                        ],
+                        "roleDetails": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "Contributor"
+                            }
+                        ]
+                    }
+                ],
+                "buyer": {
+                    "id": [
+                        {
+                            "releaseID": "078591-2025",
+                            "releaseDate": "2025-12-01T15:43:52Z",
+                            "releaseTag": [
+                                "planning"
+                            ],
+                            "value": "GB-COH-07141122"
+                        }
+                    ],
+                    "name": [
+                        {
+                            "releaseID": "078591-2025",
+                            "releaseDate": "2025-12-01T15:43:52Z",
+                            "releaseTag": [
+                                "planning"
+                            ],
+                            "value": "DFT OPERATOR LIMITED"
+                        }
+                    ]
+                },
+                "planning": {
+                    "milestones": [
+                        {
+                            "id": "engagement",
+                            "type": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "engagement"
+                                }
+                            ],
+                            "description": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "To facilitate market engagement, DFTO intends to hold an open day supplier session followed by a series of additional engagement activities, with further details provided in the MOI. \nThe open day supplier session is to be held on 11th December 2025 ,online via Microsoft Teams or equivalent.  \nBefore further information on the scope and engagement process of this project can be shared, suppliers must review and sign a Non-Disclosure Agreement (NDA). \nSuppliers intending to participate in the Pre Market Engagement are required to notify DFTO by submitting an expression of interest and completing the NDA. Both must be uploaded via the Message Centre through the Delta E-Sourcing Platform link below by 17:00 on 8th December 2025 : \nhttps://www.delta-esourcing.com/respond/8U5B2W69TG\nUpon submission of the completed NDA, access shall be granted to the Memorandum of Information. This document outlines the project background, objectives, and key timelines, including the formal next steps in the market engagement process.\nIf you wish to request access to the MOI after 8th December 2025, please contact procurement@dftoperator.co.uk. We will arrange for an NDA to be signed and provide access to the MOI and published engagement materials upon request; however, participation in the engagement sessions cannot be guaranteed. Those who miss the deadline to participate in the market engagement sessions may still submit a request however inclusion is at DFTO discretion. \nPublication of this notice does not bind DFTO or subsidiaries, or any related person, in any way regarding the subject matter of this notice and it is possible that no procurement process will be launched in respect of the subject matter of this Pre-Market Engagement Exercise or that no resulting contract will be awarded.  DFTO expressly reserves the right to amend details of the anticipated scope, requirements, contract duration, start and end dates, or any other matter, detailed within this notice.  In no circumstances will DFTO be liable for any costs incurred by the suppliers.\nThis preliminary market engagement exercise does not constitute a formal procurement process, and participation in it does not confer any advantage or guarantee of success in any future procurement exercise.\nWhere used throughout this notice, the meaning of Train Operating Companies includes all and any of those train operating companies who, currently or in the future, provide services for the carriage of passengers by railway:\na)\tunder a franchise agreement with the Secretary of State within the meaning of section 23(3) of the Railways Act 1993 or \nb)\tunder, or secured under, the Secretary of State's duty in section 30(1) of the Railways Act 1993; or \nc)\tin accordance with legislation which supersedes or amends the powers referred to in a) and b), including where such powers are transferred from the Secretary of State to another body.  \nThe list of current providers of services for the carriage of passengers by railway under these provisions can be found at https://www.gov.uk/guidance/public-register-of-rail-passenger-contracts.\nNovation or Assignment\nThe conduct of this preliminary market engagement exercise, any subsequent procurement process, and / or any resulting contract, may be transferred, novated or assigned by DFTO to (or delivered for the benefit of) one or more Train Operating Companies, or any successor parent company to a Train Operating Company, or any other relevant entity, following a corporate restructuring or similar circumstance, or to align to the allocation of responsibilities between relevant sector participants, including those entities that are owned (directly or indirectly) by the Secretary of State for Transport. This may include, for example, novation of any resulting contract(s) to Great British Railways after it is launched.\nDepending on the contracting approach, any resulting contract(s) may be a utilities contract (special regime contract) for the purposes of the Procurement Act 2023.\nIf you have any questions or require assistance, please contact procurement@dftoperator.co.uk directly."
+                                }
+                            ],
+                            "dueDate": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "2026-01-31T23:59:59Z"
+                                }
+                            ],
+                            "status": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "scheduled"
+                                }
+                            ]
+                        }
+                    ],
+                    "documents": [
+                        {
+                            "id": "078591-2025",
+                            "documentType": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "marketEngagementNotice"
+                                }
+                            ],
+                            "noticeType": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "UK2"
+                                }
+                            ],
+                            "description": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "Preliminary market engagement notice on Find a Tender"
+                                }
+                            ],
+                            "url": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "https://www.find-tender.service.gov.uk/Notice/078591-2025"
+                                }
+                            ],
+                            "datePublished": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "2025-12-01T15:43:52Z"
+                                }
+                            ],
+                            "format": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "text/html"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "tender": {
+                    "id": [
+                        {
+                            "releaseID": "078591-2025",
+                            "releaseDate": "2025-12-01T15:43:52Z",
+                            "releaseTag": [
+                                "planning"
+                            ],
+                            "value": "ocds-h6vhtk-05ec30"
+                        }
+                    ],
+                    "legalBasis": {
+                        "id": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "2023/54"
+                            }
+                        ],
+                        "scheme": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "UKPGA"
+                            }
+                        ],
+                        "uri": [
+                            {
+                                "releaseID": "078591-2025",
+                                "releaseDate": "2025-12-01T15:43:52Z",
+                                "releaseTag": [
+                                    "planning"
+                                ],
+                                "value": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                            }
+                        ]
+                    },
+                    "title": [
+                        {
+                            "releaseID": "078591-2025",
+                            "releaseDate": "2025-12-01T15:43:52Z",
+                            "releaseTag": [
+                                "planning"
+                            ],
+                            "value": "GBR Online Retail - Market Engagement"
+                        }
+                    ],
+                    "description": [
+                        {
+                            "releaseID": "078591-2025",
+                            "releaseDate": "2025-12-01T15:43:52Z",
+                            "releaseTag": [
+                                "planning"
+                            ],
+                            "value": "Background\nThis preliminary market engagement exercise is being conducted by DfT Operator Limited (DFTO) on the basis described in this notice and in the accompanying documents.\nThe Fares, Ticketing and Retail (FTR) Programme brings together teams from across the rail industry to transform how passengers purchase and use tickets. By modernising outdated fares, enhancing the passenger experience and unlocking retail innovation, the FTR Programme will improve passenger journeys, drive commercial growth and achieve greater cost efficiency across the rail network.\nWe intend to make retail, easy, reliable and smart for passengers using modern technology to bring excellence to the experience. The retail experience will be built on a tech stack containing future-facing technology allowing us to take advantage of retail technical advances as these appear.\nThrough bringing together cross-sector expertise, the FTR Programme is delivering impactful changes for passengers now, ahead of the transition to Great British Railways (GBR). These modernisations will help bring decades of fragmentation and inefficiency to an end through a simpler, more unified railway owned by the public, for the public under GBR.\nThe FTR Programme is actively steering a series of transformational, cross-industry initiatives re-shaping fares, ticketing and retail. They include trials of easier to understand fares, introduction of tap-in, tap-out payments, and the introduction of smart ticketing. The Government released the Railways Bill on 5 November, sharing its policy position on GBR Online Retail in the related information and consultation-see Railways Bill: tickets and retail - GOV.UK. \nThe FTR Programme is a collaboration between the Department for Transport (DfT), DFTO, Rail Delivery Group, Devolved and Regional Transport Bodies, and train operators. It is governed by DfT. The FTR Programme regularly engages with other industry stakeholders and delivery partners including ticketing retailers and campaign groups.\nProject Description\nThe GBR Online Retail project will deliver the passenger-facing channel for GBR, GBR Online (website and app), at launch. The aim is to provide a high-quality national retail and journey information service, aligned with broader GBR branding and transition. This preliminary market engagement exercise will set out the current direction and seek supplier insight ahead of procurement.\nWe will create a unified GBR Online digital experience that: \n•\tSimplifies customer experience and opportunity to increase revenue as a result\n•\tRealises cost efficiencies from reduction in duplication of websites and apps across DfT operator brands and nationalrail.co.uk\n•\tEnables improved service information authority and aligned post journey support\n•\tSupports wider FTR initiatives (e.g., fares reform, delay repay, railcards). \nGBR Online Retail will operate within a fair and open retail market, designed to foster real improvements for passengers and taxpayers, including innovation in customer service, wider ticketing availability and diverse options to support digital journeys.\nEmerging Scope\nIt is currently envisaged that there would be two phases of work under the GBR Online Retail project:\nPhase 1 launch scope (non-exhaustive) \n•\tTicket retailing and associated services (purchase, fulfilment across paper/Barcode/ITSO, seat & cycle reservations, Passenger Assist).\n•\tJourney planning with clear pricing, comparison and best fare guidance.\n•\tLive service information including disruption and future travel advice.\n•\tPost-sale customer support (changes, refunds, Delay Repay).\nPhase Two  : TOC integration - over up to 12-months post-launch to integrate capabilities, across all Department for Transport (DfT) publicly owned operators.   Beyond the Phase 1, GBR may expect the solution to be continually developed and enhanced based on a roadmap that is agreed with GBR and regularly updated based on customer and market needs. It is anticipated that this may see the phase-out of some services delivered in place of new capabilities.\nA significant outcome to GBR of any procurement would be the delivery of an end-to-end accredited online national rail ticket retailing solution, associated payment gateway service and CRM platform, which provides flexibility with regards to future scope and access to APIs for ongoing development opportunities. \nProject Objectives\nGBR Online Retail will serve as the direct digital sales channel for GBR, supporting the FTR Programme's objectives by delivering a streamlined, accessible, and inclusive ticketing experience. Passengers will benefit from clear fare choices, simplified ticketing across digital and physical formats, and personalized journey information. The platform is designed to integrate railcards, concessions, and support services, ensuring inclusivity from launch.\nGBR's ticketing website will combine the existing 14 rail operator websites and apps into one - with the previous websites ceasing to function. The solution will integrate with industry initiatives such as Fares Reform and Delay Repay, accelerate new product development, and support innovative customer propositions. \nKey outcomes include a trusted one-stop shop for tickets, best price guarantees, seamless support, and a unified customer experience. For the rail industry, benefits include lower operational costs, increased brand impact, and a platform that drives innovation and competitiveness. The approach emphasises continuous improvement, data-driven customer insights, and rapid response to market opportunities. Hooks will be built in to enable the use of Machine Learning and Artificial Intelligence."
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": [
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "22459000",
+                                            "description": "Tickets"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "30144400",
+                                            "description": "Automatic fare collection"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "34980000",
+                                            "description": "Transport tickets"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "48000000",
+                                            "description": "Software package and information systems"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "63512000",
+                                            "description": "Sale of travel tickets and package tours services"
+                                        },
+                                        {
+                                            "scheme": "CPV",
+                                            "id": "72260000",
+                                            "description": "Software-related services"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "relatedLot": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "1"
+                                }
+                            ]
+                        }
+                    ],
+                    "mainProcurementCategory": [
+                        {
+                            "releaseID": "078591-2025",
+                            "releaseDate": "2025-12-01T15:43:52Z",
+                            "releaseTag": [
+                                "planning"
+                            ],
+                            "value": "services"
+                        }
+                    ],
+                    "aboveThreshold": [
+                        {
+                            "releaseID": "078591-2025",
+                            "releaseDate": "2025-12-01T15:43:52Z",
+                            "releaseTag": [
+                                "planning"
+                            ],
+                            "value": true
+                        }
+                    ],
+                    "lots": [
+                        {
+                            "id": "1",
+                            "suitability": {
+                                "sme": [
+                                    {
+                                        "releaseID": "078591-2025",
+                                        "releaseDate": "2025-12-01T15:43:52Z",
+                                        "releaseTag": [
+                                            "planning"
+                                        ],
+                                        "value": true
+                                    }
+                                ],
+                                "vcse": [
+                                    {
+                                        "releaseID": "078591-2025",
+                                        "releaseDate": "2025-12-01T15:43:52Z",
+                                        "releaseTag": [
+                                            "planning"
+                                        ],
+                                        "value": true
+                                    }
+                                ]
+                            },
+                            "contractPeriod": {
+                                "startDate": [
+                                    {
+                                        "releaseID": "078591-2025",
+                                        "releaseDate": "2025-12-01T15:43:52Z",
+                                        "releaseTag": [
+                                            "planning"
+                                        ],
+                                        "value": "2027-01-02T00:00:00Z"
+                                    }
+                                ],
+                                "endDate": [
+                                    {
+                                        "releaseID": "078591-2025",
+                                        "releaseDate": "2025-12-01T15:43:52Z",
+                                        "releaseTag": [
+                                            "planning"
+                                        ],
+                                        "value": "2033-01-01T23:59:59Z"
+                                    }
+                                ],
+                                "maxExtentDate": [
+                                    {
+                                        "releaseID": "078591-2025",
+                                        "releaseDate": "2025-12-01T15:43:52Z",
+                                        "releaseTag": [
+                                            "planning"
+                                        ],
+                                        "value": "2039-01-01T23:59:59Z"
+                                    }
+                                ]
+                            },
+                            "hasRenewal": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": true
+                                }
+                            ],
+                            "status": [
+                                {
+                                    "releaseID": "078591-2025",
+                                    "releaseDate": "2025-12-01T15:43:52Z",
+                                    "releaseTag": [
+                                        "planning"
+                                    ],
+                                    "value": "planning"
+                                }
+                            ]
+                        }
+                    ],
+                    "status": [
+                        {
+                            "releaseID": "078591-2025",
+                            "releaseDate": "2025-12-01T15:43:52Z",
+                            "releaseTag": [
+                                "planning"
+                            ],
+                            "value": "planning"
+                        }
+                    ]
+                },
+                "language": [
+                    {
+                        "releaseID": "078591-2025",
+                        "releaseDate": "2025-12-01T15:43:52Z",
+                        "releaseTag": [
+                            "planning"
+                        ],
+                        "value": "en"
+                    }
+                ],
+                "extensions": [
+                    {
+                        "releaseID": "078591-2025",
+                        "releaseDate": "2025-12-01T15:43:52Z",
+                        "releaseTag": [
+                            "planning"
+                        ],
+                        "value": [
+                            "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+                            "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+                            "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}
