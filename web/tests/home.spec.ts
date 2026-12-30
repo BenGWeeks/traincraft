@@ -84,3 +84,52 @@ test("provides a branded share card and accessible app icons", async ({
     expect((await page.request.get(path)).status()).toBe(200);
   }
 });
+
+test("switches the scene by keyboard and remembers the choice", async ({
+  page,
+}, info) => {
+  await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+  await page.goto("/");
+  const toggle = page.getByRole("switch", { name: "Dark mode" });
+  await expect(toggle).not.toBeChecked();
+  await expect(page.locator(".landscape")).toHaveCSS("color-scheme", "light");
+  await toggle.press("Space");
+  await expect(toggle).toBeChecked();
+  await expect(page.locator(".landscape")).toHaveCSS("color-scheme", "dark");
+  await page.reload();
+  await expect(toggle).toBeChecked();
+  await expect(page.locator(".hero")).toHaveCSS(
+    "background-image",
+    /stars\.svg/,
+  );
+  await page.screenshot({ path: info.outputPath("night.png"), fullPage: true });
+  await toggle.click();
+  await expect(toggle).not.toBeChecked();
+  await expect(page.locator(".landscape")).toHaveCSS("color-scheme", "light");
+});
+
+test("follows a dark system preference and works with storage blocked", async ({
+  page,
+}) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.addInitScript(() =>
+    Object.defineProperty(window, "localStorage", {
+      get() {
+        throw new Error("Blocked");
+      },
+    }),
+  );
+  await page.goto("/");
+  const toggle = page.getByRole("switch", { name: "Dark mode" });
+  await expect(toggle).toBeChecked();
+  await expect(page.locator(".landscape")).toHaveCSS("color-scheme", "dark");
+  await toggle.click();
+  await expect(page.locator(".landscape")).toHaveCSS("color-scheme", "light");
+  await page.setViewportSize({ width: 320, height: 680 });
+  await expect(toggle).toBeInViewport({ ratio: 1 });
+  expect(
+    await page
+      .locator("header")
+      .evaluate((header) => header.scrollWidth <= header.clientWidth),
+  ).toBe(true);
+});

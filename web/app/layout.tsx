@@ -41,9 +41,22 @@ export const metadata: Metadata = {
   },
 };
 
+// Apply the saved preference before the static page paints.
+const initialTheme = `(() => {
+  let theme;
+  try { theme = localStorage.getItem("traincraft-theme"); } catch {}
+  if (theme !== "light" && theme !== "dark") {
+    theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  document.documentElement.dataset.theme = theme;
+})();`;
+
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-GB">
+    <html lang="en-GB" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: initialTheme }} />
+      </head>
       <body>{children}</body>
     </html>
   );

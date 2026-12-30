@@ -1,3 +1,4 @@
+import { ThemeToggle } from "../components/theme-toggle";
 import { Ticket } from "../components/ticket";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
@@ -27,10 +28,11 @@ export default function Home() {
             >
               For agents
             </a>
-            <span className="flex items-center gap-2 rounded-full border border-slate-900/15 bg-white/50 px-3 py-1.5 text-xs font-semibold sm:text-sm max-[350px]:hidden">
+            <span className="flex items-center gap-2 rounded-full border border-slate-900/15 bg-white/50 px-3 py-1.5 text-xs font-semibold sm:text-sm max-[460px]:hidden dark:border-white/20 dark:bg-white/5">
               <span className="size-2 rounded-full bg-brand ring-1 ring-lime-700/40" />
               Coming soon
             </span>
+            <ThemeToggle />
           </nav>
         </header>
         <div className="feature relative z-10 mx-auto grid max-w-7xl w-full items-center sm:px-12 px-5">
@@ -38,9 +40,10 @@ export default function Home() {
             <h1 className="font-bold tracking-[-0.065em]">
               No tender
               <br />
-              required<span className="text-[#4d7c0f]">.</span>
+              required
+              <span className="text-brand-on-light dark:text-brand">.</span>
             </h1>
-            <p className="mt-6 max-w-[28em] text-pretty text-lg leading-relaxed tracking-[-0.02em] text-slate-700 sm:text-xl">
+            <p className="mt-6 max-w-[28em] text-pretty text-lg leading-relaxed tracking-[-0.02em] text-slate-700 dark:text-slate-300 sm:text-xl">
               Join passengers, railway staff and developers building an
               open-source way to plan journeys, compare fares and buy train
               tickets across Great Britain.

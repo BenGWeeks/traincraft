@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --color-brand: #9dff0a;
   --color-brand-hover: #b4ff3d;
@@ -11,6 +13,79 @@ body {
 }
 .hero {
   background: linear-gradient(180deg, #daeeff, #f1f8ff 49%, #fff6db 83%);
+}
+/* The embedded landscape SVG also follows this colour scheme. */
+:root {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+[data-theme="dark"] body {
+  background: #030712;
+  color: #f8fafc;
+}
+[data-theme="dark"] .hero {
+  background:
+    url(/stars.svg) center top / 720px 440px repeat,
+    radial-gradient(ellipse at 70% 95%, #1d6565, transparent 58%),
+    linear-gradient(#030712, #0e1b34 50%, #163653);
+}
+[data-theme="dark"] .ticket {
+  background: #172338;
+  box-shadow:
+    0 24px 55px #02061780,
+    0 0 0 1px #ffffff26;
+}
+.theme-toggle {
+  display: grid;
+  grid-template-columns: repeat(2, 36px);
+  place-items: center;
+  position: relative;
+  padding: 4px;
+  height: 44px;
+  border-radius: 999px;
+  cursor: pointer;
+  background: #0f172a;
+  color: #cbd5e1;
+  box-shadow: 0 0 0 1px #ffffff40;
+}
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--color-brand-on-light);
+  outline-offset: 4px;
+}
+.theme-toggle::before {
+  content: "";
+  position: absolute;
+  inset: 4px auto 4px 4px;
+  width: 36px;
+  border-radius: 50%;
+  background: var(--color-brand);
+}
+.theme-toggle svg {
+  position: relative;
+}
+.theme-toggle:hover::before {
+  background: var(--color-brand-hover);
+}
+[data-theme="dark"] .theme-toggle:focus-visible {
+  outline-color: var(--color-brand);
+}
+[data-theme="dark"] .theme-toggle::before {
+  transform: translateX(100%);
+  box-shadow: 0 0 18px #9dff0a40;
+}
+:root:not([data-theme="dark"]) .theme-toggle svg:first-child,
+[data-theme="dark"] .theme-toggle svg:last-child {
+  color: var(--color-brand-foreground);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .theme-toggle::before {
+    transition: transform 180ms ease;
+  }
+  .theme-toggle svg {
+    transition: color 180ms ease;
+  }
 }
 .feature {
   grid-template-columns: 1.2fr 1fr;
