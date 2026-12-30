@@ -2,6 +2,12 @@
 
 TrainCraft is a community effort to build an independent, open-source rail app for Great Britain without relying on government funding. Start with [README.md](README.md) and [CONTRIBUTE.md](CONTRIBUTE.md). Make changes small enough for someone new to the project to understand and review.
 
+## Choose one feature
+
+When asked to contribute without a specific task, read [the backlog](docs/backlog.md) and list [ready, unassigned issues](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee). With GitHub CLI, run `gh issue list --label ready --search "no:assignee"` and `gh issue view NUMBER --comments`. Check for linked pull requests and skip claimed or blocked work.
+
+Follow the selected issue’s scope and acceptance criteria. Use a branch and synthetic fixtures. Report tests and gaps to the contributor. Get their permission before posting, claiming work or opening a pull request. Follow the [three issue templates](CONTRIBUTE.md#open-an-issue) for new work.
+
 ## Project map
 
 - `web/` contains the public holding page. React 19, Next.js 15 App Router, TypeScript and Tailwind CSS 4. Keep the Azure Static Web Apps export static. Update `web/public/llms.txt` when public capabilities change.

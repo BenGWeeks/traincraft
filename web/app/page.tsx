@@ -89,14 +89,11 @@ export default function Home() {
             <p>
               Tell us about a confusing fare, test a route you know or help
               write the code.{" "}
-              <a href={repository + "/issues/new?template=journey.md"}>
+              <a href={repository + "/issues/new?template=feature.md"}>
                 Share a journey
               </a>{" "}
               or{" "}
-              <a href={repository + "/blob/main/CONTRIBUTE.md"}>
-                find a first task
-              </a>
-              .
+              <a href={repository + "/issues?labels=ready"}>pick a feature</a>.
             </p>
           </div>
           <p className="mt-9 border-t border-white/15 pt-6 text-sm leading-relaxed text-slate-400">

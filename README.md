@@ -23,7 +23,7 @@
 
 Can you take the next train if you miss a connection at York? Can you reserve a bike space all the way to Edinburgh? What happens if you pay for the last seat and the booking fails?
 
-We’re bringing passengers, railway staff, accessibility advocates, designers and developers together to build our own solution without relying on government commissioning or funding. **Start by [describing a journey that was harder than it should have been](https://github.com/BenGWeeks/traincraft/issues/new?template=journey.md).** A clear example can become a design, a test or a fix. No coding experience required.
+We’re bringing passengers, railway staff, accessibility advocates, designers and developers together to build our own solution without relying on government commissioning or funding. **Start by [describing a journey that was harder than it should have been](https://github.com/BenGWeeks/traincraft/issues/new?template=feature.md).** A clear example can become a design, a test or a fix. No coding experience required.
 
 ## Where we are
 
@@ -41,7 +41,7 @@ The plan is to accept Bitcoin only at first, over the Lightning Network. We have
 | Ticket sales | Help evaluate accredited retail partners, including whether they will support a Lightning-only checkout. |
 | Payments and aftercare | Test late settlement, duplicate notifications, a failed booking after payment and recovery without a second charge. |
 
-Read [CONTRIBUTE.md](CONTRIBUTE.md) to pick a small task or propose your own.
+**[Pick a ready issue](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aopen+is%3Aissue+label%3Aready+no%3Aassignee)** · [Feature backlog](docs/backlog.md) · [Trainline comparison](docs/trainline.md) · [Work with an agent](CONTRIBUTE.md#work-on-one-issue)
 
 ## Why this started
 

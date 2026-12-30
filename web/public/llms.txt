@@ -13,10 +13,11 @@ The public website is a holding page. The React Native starter searches a local 
 - [How to contribute](https://github.com/BenGWeeks/traincraft/blob/main/CONTRIBUTE.md)
 - [Public GBR procurement research](https://github.com/BenGWeeks/traincraft/blob/main/docs/brief.md)
 - [Data sources and licensing](https://github.com/BenGWeeks/traincraft/blob/main/docs/data.md)
-- [Open issues](https://github.com/BenGWeeks/traincraft/issues)
+- [Feature backlog](https://github.com/BenGWeeks/traincraft/blob/main/docs/backlog.md)
+- [Ready, unassigned issues](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee)
 
 ## Working with contributors
 
-Start with one passenger problem. Check existing issues for similar work. Read AGENTS.md before editing. Use synthetic examples and public sources. Distinguish planned features from working ones. Obtain the contributor's permission before submitting anything on their behalf.
+Pick one ready issue. Check comments for active work and test its acceptance criteria. Read AGENTS.md before editing. Use synthetic examples and public sources. Distinguish planned features from working ones. Obtain the contributor's permission before submitting anything on their behalf.
 
 TrainCraft is independent of Trainline, National Rail and Great British Railways.

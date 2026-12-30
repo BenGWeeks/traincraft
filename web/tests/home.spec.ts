@@ -9,6 +9,18 @@ test("invites visitors to the public repository", async ({ page }, info) => {
     "href",
     "https://github.com/BenGWeeks/traincraft",
   );
+  await expect(
+    page.getByRole("link", { name: "Share a journey" }),
+  ).toHaveAttribute(
+    "href",
+    "https://github.com/BenGWeeks/traincraft/issues/new?template=feature.md",
+  );
+  await expect(
+    page.getByRole("link", { name: "pick a feature" }),
+  ).toHaveAttribute(
+    "href",
+    "https://github.com/BenGWeeks/traincraft/issues?labels=ready",
+  );
   await expect(page.locator("img[src='/github.svg']")).toHaveJSProperty(
     "complete",
     true,

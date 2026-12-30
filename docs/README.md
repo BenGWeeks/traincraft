@@ -1,6 +1,6 @@
 # TrainCraft documentation
 
-[What the tender asks for](brief.md) · [Rail data and ticket sales](data.md)
+[Feature backlog](backlog.md) · [Trainline comparison](trainline.md) · [What the tender asks for](brief.md) · [Rail data and ticket sales](data.md)
 
 ## Great British Railways Online Retail
 

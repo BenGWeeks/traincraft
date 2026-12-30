@@ -2,11 +2,31 @@
 
 # Contribute to TrainCraft
 
-Start with a journey you know. If someone else can reproduce the problem or test your suggestion, you have already helped.
+## Work on one issue
+
+1. [Pick a ready, unassigned issue](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee) from the [backlog](docs/backlog.md). Check comments and linked pull requests for work in progress. Skip anything labelled `blocked`.
+2. Comment with the part you plan to tackle. Work on one issue per branch. If you pause, leave a short handover.
+3. Test the acceptance criteria. Link your pull request with `Fixes #123` when it covers the whole issue.
+
+**Prompt for your coding agent**
+
+> Read AGENTS.md and issue #123, including the comments. Implement only that issue on a branch. Use synthetic data, test the acceptance criteria and show me the diff and results before posting anything.
+
+## Open an issue
+
+[Search first](https://github.com/BenGWeeks/traincraft/issues). Use one template per issue. GitHub applies the matching type label. Maintainers add `ready` when work can start or `blocked` with a reason.
+
+| Template and label | When to use it | Standard layout |
+| --- | --- | --- |
+| [Feature](https://github.com/BenGWeeks/traincraft/issues/new?template=feature.md) · `feature` | A new capability | Passenger need → Scope → Acceptance criteria |
+| [Bug](https://github.com/BenGWeeks/traincraft/issues/new?template=bug.md) · `bug` | Something fails today | Environment → Steps to reproduce → Expected result → Actual result |
+| [Enhancement](https://github.com/BenGWeeks/traincraft/issues/new?template=enhancement.md) · `enhancement` | Improve an existing capability | Current behaviour → Proposed improvement → Acceptance criteria |
+
+Use a short title such as “Explain whether I can take the next train”. Give one concrete example and leave out private details.
 
 ## Five ways to join in
 
-- **Passengers** — [describe a difficult journey](https://github.com/BenGWeeks/traincraft/issues/new?template=journey.md). Give the stations, approximate time and the decision you struggled to make. Remove names, booking references and ticket images.
+- **Passengers** — [describe a difficult journey](https://github.com/BenGWeeks/traincraft/issues/new?template=feature.md). Give the stations, approximate time and the decision you struggled to make. Remove names, booking references and ticket images.
 - **Railway staff and fares experts** — add a public rule or counterexample to an [existing issue](https://github.com/BenGWeeks/traincraft/issues). Explain what a passenger could actually do at the station.
 - **Designers and accessibility testers** — sketch one screen, rewrite one confusing message or report where keyboard or screen reader navigation breaks.
 - **Developers** — add a station search test, improve the mobile experience or propose a small adapter for a licensed rail feed. Include a synthetic example so others can run it offline.
@@ -20,7 +40,7 @@ That is enough to start. No need to design the entire solution. Search for a sim
 
 ## Send a change
 
-1. Fork the project, clone your fork and create a branch for one change. For large changes, [open a proposal](https://github.com/BenGWeeks/traincraft/issues/new?template=proposal.md) so others can join in early.
+1. Fork the project, clone your fork and create a branch for one change. Agree the scope of large changes on the issue first.
 2. Use Node.js 24 and Bun 1.4.4. Run the commands below from the repository root.
 3. Add a focused test or explain how someone can verify the change. Screenshots help with visual changes. Include keyboard and small-screen checks where relevant.
 4. Open a pull request against `main`. Use a title like `feat(app): find stations by code`, `fix: handle late payments` or `docs: explain cycle reservations`. Write at least 40 characters covering the change and your checks. Link an issue with `Fixes #123` when appropriate.
