@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 715 134" role="img" aria-label="TrainCraft">
-  <rect width="715" height="134" rx="14" fill="#020604"/>
+  <rect width="715" height="134" rx="14" fill="#030712"/>
   <g font-family="monospace" font-size="14" font-weight="bold">
-    <text x="24" y="31" xml:space="preserve"><tspan fill="#22C55E">████████╗██████╗  █████╗ ██╗███╗   ██╗</tspan><tspan fill="#ffffff"> ██████╗██████╗  █████╗ ███████╗████████╗</tspan></text>
-    <text x="24" y="47" xml:space="preserve"><tspan fill="#22C55E">╚══██╔══╝██╔══██╗██╔══██╗██║████╗  ██║</tspan><tspan fill="#ffffff">██╔════╝██╔══██╗██╔══██╗██╔════╝╚══██╔══╝</tspan></text>
-    <text x="24" y="63" xml:space="preserve"><tspan fill="#22C55E">   ██║   ██████╔╝███████║██║██╔██╗ ██║</tspan><tspan fill="#ffffff">██║     ██████╔╝███████║█████╗     ██║   </tspan></text>
-    <text x="24" y="79" xml:space="preserve"><tspan fill="#22C55E">   ██║   ██╔══██╗██╔══██║██║██║╚██╗██║</tspan><tspan fill="#ffffff">██║     ██╔══██╗██╔══██║██╔══╝     ██║   </tspan></text>
-    <text x="24" y="95" xml:space="preserve"><tspan fill="#22C55E">   ██║   ██║  ██║██║  ██║██║██║ ╚████║</tspan><tspan fill="#ffffff">╚██████╗██║  ██║██║  ██║██║        ██║   </tspan></text>
-    <text x="24" y="111" xml:space="preserve"><tspan fill="#22C55E">   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝</tspan><tspan fill="#ffffff"> ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝        ╚═╝   </tspan></text>
+    <text x="24" y="31" xml:space="preserve"><tspan fill="#9DFF0A">████████╗██████╗  █████╗ ██╗███╗   ██╗</tspan><tspan fill="#ffffff"> ██████╗██████╗  █████╗ ███████╗████████╗</tspan></text>
+    <text x="24" y="47" xml:space="preserve"><tspan fill="#9DFF0A">╚══██╔══╝██╔══██╗██╔══██╗██║████╗  ██║</tspan><tspan fill="#ffffff">██╔════╝██╔══██╗██╔══██╗██╔════╝╚══██╔══╝</tspan></text>
+    <text x="24" y="63" xml:space="preserve"><tspan fill="#9DFF0A">   ██║   ██████╔╝███████║██║██╔██╗ ██║</tspan><tspan fill="#ffffff">██║     ██████╔╝███████║█████╗     ██║   </tspan></text>
+    <text x="24" y="79" xml:space="preserve"><tspan fill="#9DFF0A">   ██║   ██╔══██╗██╔══██║██║██║╚██╗██║</tspan><tspan fill="#ffffff">██║     ██╔══██╗██╔══██║██╔══╝     ██║   </tspan></text>
+    <text x="24" y="95" xml:space="preserve"><tspan fill="#9DFF0A">   ██║   ██║  ██║██║  ██║██║██║ ╚████║</tspan><tspan fill="#ffffff">╚██████╗██║  ██║██║  ██║██║        ██║   </tspan></text>
+    <text x="24" y="111" xml:space="preserve"><tspan fill="#9DFF0A">   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝</tspan><tspan fill="#ffffff"> ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝        ╚═╝   </tspan></text>
   </g>
 </svg>

@@ -1,0 +1,107 @@
+import { Ticket } from "../components/ticket";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import Image from "next/image";
+import { buttonVariants } from "../components/ui/button";
+
+const repository = "https://github.com/BenGWeeks/traincraft";
+
+export default function Home() {
+  return (
+    <main>
+      <div className="hero relative isolate flex min-h-svh flex-col overflow-hidden">
+        <header className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-6 sm:px-12 sm:py-9">
+          <div className="flex items-center gap-2 text-xl font-bold tracking-[-0.055em] sm:gap-3 sm:text-3xl">
+            <Image
+              src="/mark.svg"
+              width={42}
+              height={42}
+              alt=""
+              className="size-9 sm:size-11"
+            />
+            TrainCraft
+          </div>
+          <nav className="flex items-center gap-3 sm:gap-7">
+            <a
+              className="text-xs sm:text-sm font-semibold hover:underline underline-offset-4"
+              href="/llms.txt"
+            >
+              For agents
+            </a>
+            <span className="flex items-center gap-2 rounded-full border border-slate-900/15 bg-white/50 px-3 py-1.5 text-xs font-semibold sm:text-sm max-[350px]:hidden">
+              <span className="size-2 rounded-full bg-brand ring-1 ring-lime-700/40" />
+              Coming soon
+            </span>
+          </nav>
+        </header>
+        <div className="feature relative z-10 mx-auto grid max-w-7xl w-full items-center sm:px-12 px-5">
+          <section className="intro">
+            <h1 className="font-bold tracking-[-0.065em]">
+              A rail app
+              <br />
+              of our own<span className="text-[#4d7c0f]">.</span>
+            </h1>
+            <p className="mt-6 max-w-[28em] text-pretty text-lg leading-relaxed tracking-[-0.02em] text-slate-700 sm:text-xl">
+              Join passengers, railway staff and developers building an
+              open-source way to plan journeys, compare fares and buy train
+              tickets across Great Britain.
+            </p>
+            <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-5">
+              <a className={buttonVariants()} href={repository}>
+                <Image alt="" src="/github.svg" width={23} height={23} />
+                Join us on GitHub <ArrowUpRight size={18} aria-hidden="true" />
+              </a>
+              <a
+                href="#why"
+                className="flex items-center gap-2 font-semibold text-sm hover:underline underline-offset-4"
+              >
+                Why we started <ArrowDown size={16} aria-hidden="true" />
+              </a>
+            </div>
+          </section>
+          <Ticket />
+        </div>
+        <div className="landscape mt-auto" aria-hidden="true" />
+      </div>
+      <section id="why" className="bg-[#030712] text-white px-6 py-16 sm:py-24">
+        <div className="mx-auto max-w-3xl">
+          <h2 className="text-4xl sm:text-5xl tracking-tight font-bold">
+            Why we started
+          </h2>
+          <div className="mt-7 space-y-5 text-lg leading-relaxed text-slate-300">
+            <p>
+              The{" "}
+              <a href="https://www.find-tender.service.gov.uk/Notice/120045-2026">
+                Great British Railways tender
+              </a>{" "}
+              put the estimated maximum cost of its online ticket service at{" "}
+              <strong className="text-white">£804 million including VAT</strong>
+              . That covers up to ten years of building and running the service.
+              The buyer expects development to account for less than 5% of the
+              total.
+            </p>
+            <p>
+              It got us thinking. What could we build together, without waiting
+              for a government contract or relying on government funding?
+            </p>
+            <p>
+              TrainCraft is our answer. Tell us about a confusing fare, test a
+              route you know or help write the code.{" "}
+              <a href={repository + "/issues/new?template=journey.md"}>
+                Share a journey
+              </a>{" "}
+              or{" "}
+              <a href={repository + "/blob/main/CONTRIBUTE.md"}>
+                find a first task
+              </a>
+              .
+            </p>
+          </div>
+          <p className="mt-9 border-t border-white/15 pt-6 text-sm leading-relaxed text-slate-400">
+            TrainCraft is independent and does not sell tickets yet. We plan to
+            accept Bitcoin only at launch, via the Lightning Network.
+          </p>
+        </div>
+      </section>
+    </main>
+  );
+}

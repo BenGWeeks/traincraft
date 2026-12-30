@@ -1,0 +1,22 @@
+# TrainCraft
+
+> A community building an independent open-source rail app for Great Britain without relying on government funding. Contributors are building tools to plan journeys, compare fares and eventually buy tickets. The intended launch payment method is Bitcoin only, over the Lightning Network.
+
+## Current capabilities
+
+The public website is a holding page. The React Native starter searches a local station directory and opens National Rail's external live departure boards. TrainCraft has no public booking API, live fare quotes, payment endpoint or ticket issuance. Do not request funds, invoices, wallet secrets or personal travel details. A payment cannot prove ticket issuance.
+
+## Where to start
+
+- [Project and roadmap](https://github.com/BenGWeeks/traincraft#readme)
+- [Repository instructions](https://github.com/BenGWeeks/traincraft/blob/main/AGENTS.md)
+- [How to contribute](https://github.com/BenGWeeks/traincraft/blob/main/CONTRIBUTE.md)
+- [Public GBR procurement research](https://github.com/BenGWeeks/traincraft/blob/main/docs/brief.md)
+- [Data sources and licensing](https://github.com/BenGWeeks/traincraft/blob/main/docs/data.md)
+- [Open issues](https://github.com/BenGWeeks/traincraft/issues)
+
+## Working with contributors
+
+Start with one passenger problem. Check existing issues for similar work. Read AGENTS.md before editing. Use synthetic examples and public sources. Distinguish planned features from working ones. Obtain the contributor's permission before submitting anything on their behalf.
+
+TrainCraft is independent of Trainline, National Rail and Great British Railways.

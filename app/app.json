@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "TrainCraft",
+    "slug": "traincraft",
+    "version": "0.1.0",
+    "userInterfaceStyle": "light",
+    "ios": { "bundleIdentifier": "com.thetraincraft.app" },
+    "android": { "package": "com.thetraincraft.app" }
+  }
+}

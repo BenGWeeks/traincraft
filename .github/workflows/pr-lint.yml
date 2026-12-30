@@ -1,0 +1,24 @@
+name: PR lint
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+permissions: {}
+jobs:
+  title:
+    name: Title and description
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Check the title and description without checking out contributor code
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if ! grep -Eq '^(feat|fix|docs|chore|ci|test|build|perf|style|refactor|deps)(\([a-zA-Z0-9_./-]+\))?!?: .+' <<< "$TITLE"; then
+            echo '::error::Use a title such as "feat(app): show station codes".'
+            exit 1
+          fi
+          if (( ${#BODY} < 40 )); then
+            echo '::error::Describe what changed and how you checked it in at least 40 characters.'
+            exit 1
+          fi
