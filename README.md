@@ -24,7 +24,7 @@
 ## Our goals
 
 - **Run your own TrainCraft.** Anyone should be able to clone the code and host an independent rail app. The demo runs without our servers, accounts or API keys. Live retail needs separate permissions.
-- **Keep journeys private.** No passenger tracking, central customer profiles or stored travel histories. Data we never collect cannot leak from our systems. Where a ticket requires personal details, our aim is for the passenger to give them directly to the authorised retailer.
+- **Keep journeys private.** Keep searches on the device. Avoid tracking passengers or building customer profiles. A retailer needs a record of what it sold to issue tickets and handle refunds. Keep that record separate from optional sign-in. Where a ticket requires personal details, our aim is for the passenger to give them directly to the authorised retailer.
 - **Build without government contracts or funding.** Passengers, railway staff, developers and their agents can build this together.
 - **Pay in Bitcoin.** We want an alternative to government-issued fiat money whose supply can be expanded. Our planned launch checkout accepts Bitcoin only, peer to peer over Lightning. Rail partners may still require settlement in pounds.
 

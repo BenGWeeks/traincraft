@@ -1,8 +1,8 @@
 == Data model
 
-The demo has no database. React holds transient selections in memory. Reloading the page resets the journey. The browser may retain a display preference.
+The demo holds selections in memory. Reloading resets the journey. Only the theme persists.
 
-=== Inputs and derived values
+=== Demo inputs
 
 [cols="2,3,3",options="header",stripes=even]
 |===
@@ -35,7 +35,7 @@ The demo has no database. React holds transient selections in memory. Reloading 
 
 === Checkout transitions
 
-The pure function in https://github.com/BenGWeeks/traincraft/blob/main/shared/checkout.ts[shared/checkout.ts] accepts a state and one event. Repeat or unrelated events leave the state unchanged.
+See https://github.com/BenGWeeks/traincraft/blob/main/shared/checkout.ts[shared/checkout.ts] for duplicate and unexpected events.
 
 [cols="2,3,2",options="header",stripes=even]
 |===
@@ -47,4 +47,6 @@ The pure function in https://github.com/BenGWeeks/traincraft/blob/main/shared/ch
 |Paid |Issue failed |Refund review
 |===
 
-A paid order may still fail. The demo prevents a second payment prompt in refund review. All ticket states are fictional. A production refund would require reconciliation with the retailer.
+=== Proposed live storage
+
+Cache licensed railway data by station and time. Keep searches local. Store the optional Nostr public key separately. A private order records the ticket sold under a random identifier. See Security and privacy for access controls.

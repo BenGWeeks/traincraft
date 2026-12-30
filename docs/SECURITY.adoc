@@ -1,6 +1,6 @@
 == Security and privacy
 
-TrainCraft aims to let someone plan and buy a journey without building a central passenger database. Every new field needs a purpose, an identified recipient and a deletion policy before it enters a live system.
+Keep the facts needed to fulfil a sale without building passenger profiles. Specify a purpose, recipient and deletion policy for each stored field.
 
 === What the demo handles
 
@@ -19,7 +19,7 @@ TrainCraft aims to let someone plan and buy a journey without building a central
 |Offer guest access. Omit unnecessary fields. Prefer direct entry into the authorised retailer's system when a product needs identity or delivery information. Explain the recipient and purpose first.
 
 |Journeys linked across hosts
-|Keep Nostr optional. Reusing a public key can link visits. Avoid publishing travel details to relays or using a signing key as a tracking identifier.
+|An optional account needs only a public key (npub). Treat it as pseudonymous. Never use it to index journeys or grant access to tickets.
 
 |Replayed sign-in
 |Require an external signer for optional Nostr sign-in on web, iOS and Android. Verify a fresh, single-use proof for this host and request. Never accept an nsec, raw private key or seed phrase. Keep guest access if signing fails.
@@ -28,4 +28,6 @@ TrainCraft aims to let someone plan and buy a journey without building a central
 |Require independent confirmation of fulfilment. Resolve conflicting events with the retailer before showing a retry or refund outcome.
 |===
 
-Before selling tickets, agree responsibility for payment records, ticket retrieval, disputes, refunds, retention and incidents. Lightning and Nostr alone cannot guarantee anonymity. Report suspected exposures privately to the maintainer. Remove secrets from logs and rotate affected credentials.
+=== Private order records
+
+The retailer needs the route, travel date, applicable service, fare conditions, quantity, amount, payment reference and issuance or refund status. Keep these under an opaque order ID. Require a separate private receipt or equivalent proof for retrieval. Keep orders off public relays and out of logs. Agree retention and recovery with the retailer. Report suspected exposures privately.

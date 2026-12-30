@@ -8,6 +8,8 @@ Follow the [project goals](README.md#our-goals). Keep each clone independently r
 
 **Identity and sharing.** Make guest access the default. Require an external signer for any Nostr authentication or posting on web, iOS and Android. Never ask for, import, scan, store, log or transmit a passenger’s nsec, raw private key or seed phrase. No key-entry fallback. Preserve the guest journey after cancellation. Present an editable preview and require explicit consent before sharing.
 
+**Storage.** Cache public rail data in a database or relay only as the feed licence permits. Keep searches local. For optional sign-in, the only passenger identifier needed is the Nostr public key (`npub`). Verify a fresh signed challenge. Keep private orders separate from that key and from public relays. Store necessary sale facts under an opaque order ID and require separate proof for retrieval. Treat linkable records as sensitive.
+
 ## Choose one feature
 
 When asked to contribute without a specific task, read [the backlog](docs/backlog.md) and list [ready, unassigned issues](https://github.com/BenGWeeks/traincraft/issues?q=is%3Aissue+is%3Aopen+label%3Aready+no%3Aassignee). With GitHub CLI, run `gh issue list --label ready --search "no:assignee"` and `gh issue view NUMBER --comments`. Check for linked pull requests and skip claimed or blocked work.
